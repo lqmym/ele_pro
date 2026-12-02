@@ -1,0 +1,21 @@
+{
+  "selected_queue_variant": "l1_local_current",
+  "selected_queue_formula": "Current L1 context term",
+  "selected_queue_spatial_weight": 0.5,
+  "selected_station_variant": "via_button_path",
+  "selected_station_formula": "Via-button route distance",
+  "selected_station_spatial_weight": 0.2,
+  "confirmation_seed": 20279911,
+  "queue_final_weights_by_variant": {
+    "floor_gap_global": 0.125,
+    "floor_gap_local": 0.1,
+    "l1_global": 0.675,
+    "l1_local_current": 0.5,
+    "l2_global": 0.475,
+    "l2_local": 0.45
+  },
+  "station_final_weights_by_variant": {
+    "via_button_path": 0.2,
+    "direct_door_euclidean": 0.125
+  }
+}

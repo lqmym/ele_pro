@@ -1,0 +1,3 @@
+variant,formula,group_cv_ndcg,final_spatial_weight,development_ndcg,free_spatial_weight,free_development_ndcg
+via_button_path,Via-button route distance,0.8800475376439306,0.2,0.8921991458592962,0.2,0.8921991458592962
+direct_door_euclidean,Direct Euclidean door distance,0.8093585400172921,0.125,0.8224356434142538,0.075,0.8257881925000855

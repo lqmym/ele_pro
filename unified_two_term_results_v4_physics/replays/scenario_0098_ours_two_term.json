@@ -1,0 +1,100 @@
+{
+  "scenario_id": 98,
+  "scenario_hash": "6db37eb75862a361",
+  "strategy": "ours_two_term",
+  "strategy_label": "Ours: unified two-term model",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot boards plus 5.0 seconds",
+  "robot_post_board_delay": 5.0,
+  "simulation_end_time": 506.25,
+  "robots": [
+    {
+      "robot_id": "S0098_R01",
+      "release_time": 0.0,
+      "destination": 12,
+      "chosen_elevator": 1,
+      "board_time": 12.65,
+      "exit_time": 59.65,
+      "station_position": 5
+    },
+    {
+      "robot_id": "S0098_R02",
+      "release_time": 17.75,
+      "destination": 11,
+      "chosen_elevator": 0,
+      "board_time": 33.4,
+      "exit_time": 78.4,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0098_R03",
+      "release_time": 38.5,
+      "destination": 11,
+      "chosen_elevator": 2,
+      "board_time": 105.4,
+      "exit_time": 132.9,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0098_R04",
+      "release_time": 110.5,
+      "destination": 8,
+      "chosen_elevator": 0,
+      "board_time": 215.15,
+      "exit_time": 236.65,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0098_R05",
+      "release_time": 220.25,
+      "destination": -1,
+      "chosen_elevator": 1,
+      "board_time": 295.4,
+      "exit_time": 324.9,
+      "station_position": 3
+    },
+    {
+      "robot_id": "S0098_R06",
+      "release_time": 300.5,
+      "destination": 8,
+      "chosen_elevator": 2,
+      "board_time": 405.15,
+      "exit_time": 418.4,
+      "station_position": 3
+    },
+    {
+      "robot_id": "S0098_R07",
+      "release_time": 410.25,
+      "destination": 11,
+      "chosen_elevator": 0,
+      "board_time": 435.65,
+      "exit_time": 471.9,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0098_R08",
+      "release_time": 440.75,
+      "destination": 3,
+      "chosen_elevator": 2,
+      "board_time": 490.9,
+      "exit_time": 506.15,
+      "station_position": 5
+    }
+  ],
+  "video": "scenario_0098_ours_two_term.mp4",
+  "snapshot": "scenario_0098_ours_two_term_snapshot.png"
+}

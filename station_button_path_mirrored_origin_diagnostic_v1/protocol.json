@@ -1,0 +1,31 @@
+{
+  "station_layouts": 38,
+  "station_scenes": 76,
+  "entry_reachable_candidates": 354,
+  "common_reachable_candidates": 348,
+  "outer_repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "reused_original_fold_groups": true,
+  "path_origin": "button",
+  "button_xy_grid": "(cols-1,-0.5)",
+  "panel_connector": "nearest free front-row cell",
+  "path_metric": "four-neighbour shortest grid path with occupied cells blocked",
+  "eta_P": 1,
+  "full_weight_minimum": 0.1,
+  "grid_step": 0.05,
+  "features": [
+    "access_path_length_grid",
+    "max_access_path_length_grid",
+    "nearest_person_distance_grid",
+    "passenger_count",
+    "nearest_corner_distance_grid",
+    "max_corner_distance_grid",
+    "lateral_distance_to_centerline_grid"
+  ],
+  "primary_weight_objective": "NDCG@3",
+  "queue_unchanged": true,
+  "paper_unchanged": true,
+  "exploratory_reanalysis": true,
+  "common_candidate_controls_refitted": true
+}

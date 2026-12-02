@@ -1,0 +1,70 @@
+{
+  "seed": 20260911,
+  "station_development_geometry_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36
+  ],
+  "station_test_geometry_groups": [
+    5,
+    11,
+    13,
+    17,
+    23,
+    35,
+    37
+  ],
+  "queue_development_scenario_count": 3,
+  "queue_test_scenario_count": 3,
+  "queue_development_seed_stream": 20261911,
+  "queue_test_seed_stream": 20265911,
+  "queue_development_load_counts": {
+    "low": 1,
+    "medium": 1,
+    "high": 1
+  },
+  "queue_test_load_counts": {
+    "low": 1,
+    "medium": 1,
+    "high": 1
+  },
+  "matched_load_design": "Each low/medium/high triple shares elevator state, external passenger flow and robot tasks; only initial onboard load changes.",
+  "queue_development_hashes": [
+    "f3bb9768a775ef48",
+    "23cdd99883c2f914",
+    "1976dbb50890a59a"
+  ],
+  "queue_test_hashes": [
+    "1fd5f42bfc3678c9",
+    "00813c5b6a7b31e4",
+    "bf6e66bd97642e8d"
+  ]
+}

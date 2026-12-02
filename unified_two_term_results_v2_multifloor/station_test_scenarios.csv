@@ -1,0 +1,71 @@
+scenario_id,geometry_group,grid_size,ndcg_at_3,choice_regret,top1_accuracy,weighted_pairwise_accuracy,method_key,method
+Q3,5,2x2,1.0,0.0,1.0,1.0,two_term,Unified two-term formula
+Q5,17,3x2,0.8641961453854924,0.0,1.0,0.7765957446808511,two_term,Unified two-term formula
+Q6,11,2x3,0.924487189900747,0.13235294117647067,0.0,0.894736842105263,two_term,Unified two-term formula
+Q13,35,3x3,0.7346393630113782,0.0,1.0,0.8148148148148149,two_term,Unified two-term formula
+Q14,37,3x3,0.90150351020394,0.0,1.0,0.8984962406015037,two_term,Unified two-term formula
+Q23,13,2x3,0.786091801741752,0.30882352941176483,0.0,0.7307692307692307,two_term,Unified two-term formula
+Q24,23,3x3,0.836726739616463,0.0,1.0,0.8829787234042554,two_term,Unified two-term formula
+Q41,5,2x2,1.0,0.0,1.0,1.0,two_term,Unified two-term formula
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,two_term,Unified two-term formula
+Q44,11,2x3,0.8216904824374385,0.34883720930232576,0.0,0.8333333333333331,two_term,Unified two-term formula
+Q51,35,3x3,0.3908434476577502,0.23255813953488388,0.0,0.6666666666666664,two_term,Unified two-term formula
+Q52,37,3x3,0.8619233899715582,0.0,1.0,0.9052631578947367,two_term,Unified two-term formula
+Q61,13,2x3,0.8612162966480083,0.30232558139534904,0.0,0.8311688311688311,two_term,Unified two-term formula
+Q62,23,3x3,0.9551811312743667,0.0,1.0,0.9320388349514565,two_term,Unified two-term formula
+Q3,5,2x2,1.0,0.0,1.0,1.0,access_only,Ablation: access path only
+Q5,17,3x2,0.6498474805605341,0.13235294117647067,0.0,0.3085106382978723,access_only,Ablation: access path only
+Q6,11,2x3,0.31934947961124927,0.3382352941176472,0.0,0.0,access_only,Ablation: access path only
+Q13,35,3x3,0.5656444824467446,0.044117647058823595,0.0,0.5416666666666665,access_only,Ablation: access path only
+Q14,37,3x3,0.7926317080562221,0.0,1.0,0.7819548872180452,access_only,Ablation: access path only
+Q23,13,2x3,0.9334535935364252,0.0,1.0,0.9326923076923078,access_only,Ablation: access path only
+Q24,23,3x3,0.48080948338088275,0.32352941176470595,0.0,0.6276595744680852,access_only,Ablation: access path only
+Q41,5,2x2,1.0,0.0,1.0,1.0,access_only,Ablation: access path only
+Q43,17,3x2,0.40544037605004546,0.34883720930232565,0.0,0.10975609756097562,access_only,Ablation: access path only
+Q44,11,2x3,0.2542170872022022,0.4651162790697675,0.0,0.0,access_only,Ablation: access path only
+Q51,35,3x3,0.6742203160853989,0.023255813953488413,0.0,0.5380116959064327,access_only,Ablation: access path only
+Q52,37,3x3,0.7707374528374837,0.0,1.0,0.6999999999999997,access_only,Ablation: access path only
+Q61,13,2x3,1.0,0.0,1.0,1.0,access_only,Ablation: access path only
+Q62,23,3x3,0.2849873596521684,0.4651162790697676,0.0,0.38834951456310685,access_only,Ablation: access path only
+Q3,5,2x2,0.9260385882453311,0.17647058823529416,0.5,0.5,social_only,Ablation: social-distance term only
+Q5,17,3x2,0.8641961453854924,0.0,1.0,0.7340425531914895,social_only,Ablation: social-distance term only
+Q6,11,2x3,1.0,0.0,1.0,0.9868421052631579,social_only,Ablation: social-distance term only
+Q13,35,3x3,0.9065978384002052,0.007352941176470618,0.5,0.7708333333333333,social_only,Ablation: social-distance term only
+Q14,37,3x3,0.46183863372225525,0.2205882352941178,0.0,0.6616541353383457,social_only,Ablation: social-distance term only
+Q23,13,2x3,0.676924922430787,0.30882352941176483,0.0,0.4807692307692308,social_only,Ablation: social-distance term only
+Q24,23,3x3,0.8144524114614602,0.0,1.0,0.7686170212765958,social_only,Ablation: social-distance term only
+Q41,5,2x2,0.935966259871646,0.15116279069767447,0.5,0.5,social_only,Ablation: social-distance term only
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,social_only,Ablation: social-distance term only
+Q44,11,2x3,1.0,0.0,1.0,1.0,social_only,Ablation: social-distance term only
+Q51,35,3x3,0.6954217238288752,0.11627906976744196,0.5,0.6403508771929823,social_only,Ablation: social-distance term only
+Q52,37,3x3,0.36322109429888805,0.3333333333333335,0.0,0.6605263157894734,social_only,Ablation: social-distance term only
+Q61,13,2x3,0.6851455417264389,0.30232558139534904,0.0,0.5324675324675323,social_only,Ablation: social-distance term only
+Q62,23,3x3,0.9775905656371833,0.0,1.0,0.9611650485436894,social_only,Ablation: social-distance term only
+Q3,5,2x2,1.0,0.0,1.0,1.0,current_three_term,Current unified three-term formula
+Q5,17,3x2,0.8046548496007817,0.0,1.0,0.7234042553191491,current_three_term,Current unified three-term formula
+Q6,11,2x3,0.924487189900747,0.13235294117647067,0.0,0.9210526315789475,current_three_term,Current unified three-term formula
+Q13,35,3x3,1.0,0.0,1.0,0.9861111111111112,current_three_term,Current unified three-term formula
+Q14,37,3x3,0.93951566547349,0.0,1.0,0.9473684210526315,current_three_term,Current unified three-term formula
+Q23,13,2x3,1.0,0.0,1.0,1.0,current_three_term,Current unified three-term formula
+Q24,23,3x3,1.0,0.0,1.0,0.9680851063829788,current_three_term,Current unified three-term formula
+Q41,5,2x2,1.0,0.0,1.0,1.0,current_three_term,Current unified three-term formula
+Q43,17,3x2,0.7723259123125191,0.0,1.0,0.7560975609756098,current_three_term,Current unified three-term formula
+Q44,11,2x3,0.7733773173183194,0.34883720930232576,0.0,0.7999999999999998,current_three_term,Current unified three-term formula
+Q51,35,3x3,0.782647098171288,0.23255813953488388,0.0,0.8713450292397659,current_three_term,Current unified three-term formula
+Q52,37,3x3,0.8858012945278518,0.0,1.0,0.9315789473684207,current_three_term,Current unified three-term formula
+Q61,13,2x3,0.971074152977862,0.0,1.0,0.9740259740259741,current_three_term,Current unified three-term formula
+Q62,23,3x3,0.9598315090734649,0.0,1.0,0.9320388349514565,current_three_term,Current unified three-term formula
+Q3,5,2x2,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q5,17,3x2,0.8641961453854924,0.0,1.0,0.7765957446808511,learning_ltr,Pairwise learning-to-rank
+Q6,11,2x3,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q13,35,3x3,0.9120102388707332,0.0,1.0,0.9583333333333336,learning_ltr,Pairwise learning-to-rank
+Q14,37,3x3,0.8660621905074072,0.2205882352941178,0.0,0.9097744360902256,learning_ltr,Pairwise learning-to-rank
+Q23,13,2x3,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q24,23,3x3,0.945917654518842,0.0,1.0,0.9148936170212768,learning_ltr,Pairwise learning-to-rank
+Q41,5,2x2,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,learning_ltr,Pairwise learning-to-rank
+Q44,11,2x3,0.9516868348808808,0.0,1.0,0.9666666666666666,learning_ltr,Pairwise learning-to-rank
+Q51,35,3x3,0.6207174590697745,0.2325581395348838,0.0,0.8245614035087718,learning_ltr,Pairwise learning-to-rank
+Q52,37,3x3,0.7885247404441398,0.3333333333333335,0.0,0.8842105263157891,learning_ltr,Pairwise learning-to-rank
+Q61,13,2x3,0.971074152977862,0.0,1.0,0.974025974025974,learning_ltr,Pairwise learning-to-rank
+Q62,23,3x3,0.9775905656371832,0.0,1.0,0.9514563106796116,learning_ltr,Pairwise learning-to-rank

@@ -1,0 +1,12 @@
+{
+  "source_layouts": 7,
+  "training_elevator_count": 3,
+  "training_scenes_per_repeat": 120,
+  "repeats": 10,
+  "methods_per_source": 17,
+  "test_geometric_scenes_per_repeat": 1080,
+  "test_conditions_per_car_count": 60,
+  "common_cross_count_targets": 9,
+  "new_test_based_source_selection": false,
+  "all_original_results_preserved": true
+}

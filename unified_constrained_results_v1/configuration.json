@@ -1,0 +1,10 @@
+{
+  "social_threshold": 0.5,
+  "capacity_queue_anchor": 9,
+  "comfort_sensitivity_queue_anchor": 4,
+  "fallback": [
+    "violation_count",
+    "normalized_violation_magnitude",
+    "access_cost"
+  ]
+}

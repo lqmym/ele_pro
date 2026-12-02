@@ -1,0 +1,46 @@
+{
+  "scenario_id": 230,
+  "scenario_hash": "fcfface854c91df9",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: unified three-term model",
+  "floor_levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot reaches its destination floor",
+  "robot_post_destination_delay": 0.0,
+  "simulation_end_time": 58.25,
+  "robots": [
+    {
+      "robot_id": "S0230_R01",
+      "release_time": 0.0,
+      "destination": 11,
+      "chosen_elevator": 2,
+      "board_time": 23.4,
+      "exit_time": 58.15,
+      "station_position": 4
+    }
+  ],
+  "video": "scenario_0230_ours_three_term.mp4",
+  "snapshot": "scenario_0230_ours_three_term_snapshot.png",
+  "case_slug": "direction_context_conflict",
+  "case_title": "Medium load: direction-context conflict",
+  "selection_reason": "A direction/context-sensitive choice avoids the closest door and illustrates the role of the third interpretable term.",
+  "scenario_content_hash": "4e881a369625726c",
+  "qualitative_display_weights": [
+    0.15,
+    0.4,
+    0.45
+  ],
+  "aggregate_metrics_recomputed_from_video": false
+}

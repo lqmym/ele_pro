@@ -1,0 +1,37 @@
+{
+  "scenario_id": 32,
+  "scenario_hash": "1f84f6e8b01aef41",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: unified three-term model",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot reaches its destination floor",
+  "robot_post_destination_delay": 0.0,
+  "simulation_end_time": 50.5,
+  "robots": [
+    {
+      "robot_id": "S0032_R01",
+      "release_time": 0.0,
+      "destination": 11,
+      "chosen_elevator": 0,
+      "board_time": 11.15,
+      "exit_time": 50.4,
+      "station_position": 2
+    }
+  ],
+  "video": "scenario_0032_ours_three_term.mp4",
+  "snapshot": "scenario_0032_ours_three_term_snapshot.png"
+}

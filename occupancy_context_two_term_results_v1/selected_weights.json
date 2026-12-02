@@ -1,0 +1,15 @@
+{
+  "formula": "J_s = w_occ^s * phi_occ^s + (1-w_occ^s) * phi_ctx^s",
+  "queue": {
+    "occupancy_weight": 0.53,
+    "context_weight": 0.47
+  },
+  "station": {
+    "occupancy_weight": 0.925,
+    "context_weight": 0.07499999999999996
+  },
+  "selection_rule": {
+    "queue": "minimum pooled development+validation mean trip time; test untouched",
+    "station": "maximum development NDCG@3, then regret and pairwise accuracy; held-out groups untouched"
+  }
+}

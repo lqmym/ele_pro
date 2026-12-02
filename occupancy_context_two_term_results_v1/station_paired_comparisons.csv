@@ -1,0 +1,6 @@
+reference_key,method_key,method,delta_ndcg_at_3,ci_low,ci_high,clusters
+new_two_term,occupancy_only,Ablation: occupancy pressure only,-0.06768125396736524,-0.18225259653705186,0.00965756169306393,7
+new_two_term,context_only,Ablation: context conflict only,-0.06676679600534198,-0.1396675636037547,-0.0029565072918052993,7
+new_two_term,equal_two_term,Reference: equal two-term weights,-0.0005365990651941147,-0.04674955853581183,0.037181487703521254,7
+new_two_term,old_three_term,Previous unified three-term formula,0.04278255511262839,-0.048898876534766225,0.123102055436781,7
+new_two_term,learning_ltr,Pairwise learning-to-rank,0.04591776441004564,-0.003538115478567238,0.10220549941606924,7

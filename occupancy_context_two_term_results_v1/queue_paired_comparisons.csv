@@ -1,0 +1,8 @@
+reference_key,method_key,method,delta_realized_total_trip_time,ci_low,ci_high,clusters
+new_two_term,oracle,Full-information one-step oracle,-25.74659090909091,-31.87409090909091,-20.03068181818182,220
+new_two_term,learning_rf_observable,Random Forest (validation-selected observable baseline),-6.7534090909090905,-11.5534375,-2.215880681818182,220
+new_two_term,old_three_term,Previous unified three-term formula,-1.6715909090909091,-5.233039772727273,1.6329829545454542,220
+new_two_term,context_only,Ablation: context conflict only,-1.3954545454545455,-4.767414772727272,1.8738636363636363,220
+new_two_term,equal_two_term,Reference: equal two-term weights,-0.6761363636363636,-1.9874147727272717,0.045454545454545456,220
+new_two_term,occupancy_only,Ablation: occupancy pressure only,11.221590909090908,4.739744318181819,17.68545454545454,220
+new_two_term,random_50,Random choice (50-seed mean),13.419863636363631,7.9851357954545445,18.807519886363636,220

@@ -1,0 +1,5 @@
+method_key,method,delta_cv_ndcg_vs_linear,ci_low,ci_high,bootstrap_unit
+queue_specific_power,Queue-specific power upper bound,-0.01364263444276874,-0.030200725761117774,-0.0011483266981313891,geometry_group
+shared_common_power,Shared common-exponent model,0.0,0.0,0.0,geometry_group
+shared_term_power,Shared term-specific power model,0.0026051081597228635,-0.004941189572835515,0.011179685036831422,geometry_group
+station_specific_power,Station-specific power upper bound,0.003150808494338618,-0.006964858480028806,0.013743115370787365,geometry_group

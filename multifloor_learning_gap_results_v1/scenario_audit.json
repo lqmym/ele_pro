@@ -1,0 +1,36 @@
+{
+  "origins": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "scenarios_by_split": {
+    "development": 352,
+    "test": 220,
+    "validation": 88
+  },
+  "unique_content_hashes_by_split": {
+    "development": 352,
+    "test": 220,
+    "validation": 88
+  },
+  "development_validation_overlap": 0,
+  "development_test_overlap": 0,
+  "validation_test_overlap": 0,
+  "directions_by_split": {
+    "('development', -1)": 176,
+    "('development', 1)": 176,
+    "('test', -1)": 110,
+    "('test', 1)": 110,
+    "('validation', -1)": 44,
+    "('validation', 1)": 44
+  }
+}

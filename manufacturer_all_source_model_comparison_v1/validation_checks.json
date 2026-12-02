@@ -1,0 +1,10 @@
+{
+  "sources": 7,
+  "repeats": 10,
+  "methods": 17,
+  "geometric_test_scenes": 1080,
+  "all_source_model_weights_and_previous_four_methods_reproduced": true,
+  "selected_source_all_seventeen_methods_reproduced": true,
+  "original_results_preserved": true,
+  "total_saved_scenario_outcomes": 1285200
+}

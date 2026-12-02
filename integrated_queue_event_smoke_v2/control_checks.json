@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "scenario_count": 10,
+  "expected_scenario_count": 10,
+  "robot_releases_per_scenario": 8,
+  "post_previous_board_delay_seconds": 5.0,
+  "minimum_observed_post_board_delay_seconds": 5.0,
+  "each_robot_released_after_previous_robot_boarded": true,
+  "episode_row_count": 720,
+  "expected_episode_row_count": 720,
+  "candidate_row_count": 2160,
+  "expected_candidate_row_count": 2160,
+  "run_row_count": 90,
+  "expected_run_row_count": 90,
+  "duplicate_scenario_strategy_robot_rows": 0,
+  "robot_tasks_fixed_across_strategies": true,
+  "scenario_hash_unique_within_scenario": true,
+  "three_candidates_per_robot_decision": true,
+  "initial_floor_6_queue_range": [
+    3,
+    5
+  ],
+  "initial_floor_6_queues_all_between_3_and_5": true,
+  "floor_labels_exactly_minus1_and_1_to_12": true,
+  "movement_leg_count": 3216,
+  "full_minus1_to_12_movement_leg_count": 425,
+  "full_range_movement_leg_fraction": 0.13215174129353233,
+  "elevators_do_not_default_to_full_range_sweeps": true,
+  "formula_components_within_0_1": true,
+  "maximum_time_decomposition_error_seconds": 4.263256414560601e-14,
+  "completed_episode_rate": 1.0,
+  "completed_episodes_have_feasible_station": true,
+  "cabin_numbering_top_to_bottom": [
+    [
+      9,
+      8,
+      7
+    ],
+    [
+      6,
+      5,
+      4
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ]
+}

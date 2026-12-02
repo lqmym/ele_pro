@@ -1,0 +1,111 @@
+repeat,method_key,method,mean_total_trip_time
+0,ours_three_term,Ours: all three terms,64.74166666666669
+0,without_movement,Ablation: without movement,65.64166666666668
+0,without_occupancy,Ablation: without occupancy,65.04166666666669
+0,without_context,Ablation: without context,91.8916666666667
+0,context_only,Context term only,72.77500000000002
+0,minimax,Minimax of three terms,95.53333333333335
+0,shortest_queue,Shortest queue,89.15000000000003
+0,nearest_door,Nearest elevator door,104.23333333333336
+0,nearest_car,Nearest car floor,106.07500000000003
+0,random_50,Random choice (50-seed mean),94.15366666666664
+0,oracle,Full-information oracle,55.225000000000016
+1,ours_three_term,Ours: all three terms,100.60000000000004
+1,without_movement,Ablation: without movement,98.44166666666669
+1,without_occupancy,Ablation: without occupancy,100.60000000000004
+1,without_context,Ablation: without context,111.5416666666667
+1,context_only,Context term only,106.7666666666667
+1,minimax,Minimax of three terms,116.13333333333337
+1,shortest_queue,Shortest queue,119.4916666666667
+1,nearest_door,Nearest elevator door,104.06666666666669
+1,nearest_car,Nearest car floor,123.02500000000003
+1,random_50,Random choice (50-seed mean),111.56383333333336
+1,oracle,Full-information oracle,74.73333333333336
+2,ours_three_term,Ours: all three terms,88.50000000000003
+2,without_movement,Ablation: without movement,94.95833333333336
+2,without_occupancy,Ablation: without occupancy,88.30833333333337
+2,without_context,Ablation: without context,102.90833333333336
+2,context_only,Context term only,93.55000000000003
+2,minimax,Minimax of three terms,103.15000000000003
+2,shortest_queue,Shortest queue,114.2666666666667
+2,nearest_door,Nearest elevator door,101.57500000000003
+2,nearest_car,Nearest car floor,110.00833333333337
+2,random_50,Random choice (50-seed mean),106.60616666666668
+2,oracle,Full-information oracle,68.25833333333335
+3,ours_three_term,Ours: all three terms,75.61666666666669
+3,without_movement,Ablation: without movement,73.04166666666669
+3,without_occupancy,Ablation: without occupancy,75.42500000000001
+3,without_context,Ablation: without context,99.02500000000003
+3,context_only,Context term only,80.76666666666668
+3,minimax,Minimax of three terms,98.98333333333336
+3,shortest_queue,Shortest queue,109.4666666666667
+3,nearest_door,Nearest elevator door,109.05833333333337
+3,nearest_car,Nearest car floor,108.27500000000003
+3,random_50,Random choice (50-seed mean),101.53833333333336
+3,oracle,Full-information oracle,63.69166666666669
+4,ours_three_term,Ours: all three terms,73.59166666666668
+4,without_movement,Ablation: without movement,83.40000000000003
+4,without_occupancy,Ablation: without occupancy,73.89166666666668
+4,without_context,Ablation: without context,108.2916666666667
+4,context_only,Context term only,77.62500000000001
+4,minimax,Minimax of three terms,90.50000000000003
+4,shortest_queue,Shortest queue,112.0916666666667
+4,nearest_door,Nearest elevator door,100.55833333333337
+4,nearest_car,Nearest car floor,103.07500000000003
+4,random_50,Random choice (50-seed mean),106.0295
+4,oracle,Full-information oracle,66.45833333333334
+5,ours_three_term,Ours: all three terms,74.56666666666668
+5,without_movement,Ablation: without movement,80.50833333333335
+5,without_occupancy,Ablation: without occupancy,67.58333333333334
+5,without_context,Ablation: without context,103.37500000000003
+5,context_only,Context term only,71.81666666666668
+5,minimax,Minimax of three terms,89.7166666666667
+5,shortest_queue,Shortest queue,104.73333333333336
+5,nearest_door,Nearest elevator door,97.69166666666669
+5,nearest_car,Nearest car floor,97.50000000000003
+5,random_50,Random choice (50-seed mean),101.39166666666668
+5,oracle,Full-information oracle,61.76666666666668
+6,ours_three_term,Ours: all three terms,73.45833333333334
+6,without_movement,Ablation: without movement,74.80000000000001
+6,without_occupancy,Ablation: without occupancy,73.81666666666668
+6,without_context,Ablation: without context,99.42500000000003
+6,context_only,Context term only,83.97500000000001
+6,minimax,Minimax of three terms,101.7916666666667
+6,shortest_queue,Shortest queue,103.63333333333337
+6,nearest_door,Nearest elevator door,90.70833333333336
+6,nearest_car,Nearest car floor,107.75833333333337
+6,random_50,Random choice (50-seed mean),98.6685
+6,oracle,Full-information oracle,63.53333333333335
+7,ours_three_term,Ours: all three terms,75.2666666666667
+7,without_movement,Ablation: without movement,75.50000000000003
+7,without_occupancy,Ablation: without occupancy,75.2666666666667
+7,without_context,Ablation: without context,88.30000000000003
+7,context_only,Context term only,80.7416666666667
+7,minimax,Minimax of three terms,82.9666666666667
+7,shortest_queue,Shortest queue,100.08333333333336
+7,nearest_door,Nearest elevator door,99.80833333333337
+7,nearest_car,Nearest car floor,100.23333333333336
+7,random_50,Random choice (50-seed mean),99.80283333333333
+7,oracle,Full-information oracle,61.81666666666669
+8,ours_three_term,Ours: all three terms,67.1416666666667
+8,without_movement,Ablation: without movement,68.22500000000004
+8,without_occupancy,Ablation: without occupancy,69.72500000000004
+8,without_context,Ablation: without context,97.60833333333336
+8,context_only,Context term only,75.78333333333336
+8,minimax,Minimax of three terms,88.6666666666667
+8,shortest_queue,Shortest queue,98.70000000000003
+8,nearest_door,Nearest elevator door,92.75000000000003
+8,nearest_car,Nearest car floor,100.10000000000004
+8,random_50,Random choice (50-seed mean),99.951
+8,oracle,Full-information oracle,61.20000000000002
+9,ours_three_term,Ours: all three terms,75.65000000000002
+9,without_movement,Ablation: without movement,82.01666666666668
+9,without_occupancy,Ablation: without occupancy,78.81666666666668
+9,without_context,Ablation: without context,99.40833333333336
+9,context_only,Context term only,84.24166666666669
+9,minimax,Minimax of three terms,95.98333333333336
+9,shortest_queue,Shortest queue,108.2916666666667
+9,nearest_door,Nearest elevator door,83.81666666666668
+9,nearest_car,Nearest car floor,117.13333333333337
+9,random_50,Random choice (50-seed mean),103.20033333333336
+9,oracle,Full-information oracle,64.13333333333335

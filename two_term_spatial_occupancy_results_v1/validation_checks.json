@@ -1,0 +1,63 @@
+{
+  "confirmation_scenarios": 201,
+  "confirmation_unique_content_hashes": 201,
+  "candidates_per_scene": [
+    3
+  ],
+  "prior_content_overlap": [],
+  "old_queue_test_used_for_selection": false,
+  "power_confirmation_used_for_selection": false,
+  "station_group_overlap": [],
+  "simulator_config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 1,
+    "robot_post_destination_delay": 0.0,
+    "elevator_count": 3,
+    "elevator_capacity": 9,
+    "floor_height": 3.3,
+    "elevator_rated_speed": 1.75,
+    "elevator_acceleration": 1.0,
+    "door_open_time": 1.9,
+    "door_dwell_time": 2.0,
+    "door_close_time": 2.6,
+    "passenger_boarding_time": 1.5,
+    "passenger_alighting_time": 1.0,
+    "passenger_boarding_reaction_time": 1.0,
+    "robot_transfer_time": 3.0,
+    "time_step": 0.25,
+    "max_time": 2400.0,
+    "robot_speed": 0.9,
+    "robot_start_y": -3.0,
+    "door_center_spacing": 2.5,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "unified_time_reference": 60.0,
+    "cabin_cell_size": 0.8,
+    "cabin_grid_step_time": 1.0,
+    "station_personal_distance": 1.2,
+    "station_distance_exponent": 1.0,
+    "queue_context_conflict_strength": 1.0,
+    "station_context_conflict_strength": 1.0,
+    "queue_crowding_half_capacity_fraction": 1.0,
+    "station_future_interference_time": 2.0,
+    "future_arrival_horizon": 2400.0,
+    "future_arrival_rate": 0.03,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "queue_formula_weights": [
+      0.1,
+      0.2,
+      0.7
+    ],
+    "station_formula_weights": [
+      0.2,
+      0.7,
+      0.1
+    ],
+    "two_term_queue_interaction_seconds": 3.0,
+    "two_term_station_interaction_seconds": 10.0,
+    "two_term_queue_context_weight": 0.5,
+    "two_term_station_context_weight": 0.5
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "queue_term_features": [
+    "formula_movement_cost",
+    "formula_occupancy_cost",
+    "formula_context_cost"
+  ],
+  "queue_full_features": [
+    "origin_rank_norm",
+    "destination_rank_norm",
+    "robot_trip_distance_norm",
+    "door_distance_norm",
+    "visible_queue_length_norm",
+    "car_floor_rank_norm",
+    "car_signed_offset_norm",
+    "car_floor_distance_norm",
+    "car_direction",
+    "robot_direction",
+    "direction_alignment",
+    "correct_approach_side",
+    "elevator_count_norm",
+    "door_spacing_norm",
+    "candidate_door_x_norm",
+    "formula_movement_cost",
+    "formula_occupancy_cost",
+    "formula_context_cost"
+  ],
+  "station_full_features": [
+    "dist_to_door",
+    "dist_to_button",
+    "min_dist_to_occupied",
+    "avg_dist_to_occupied",
+    "is_corner",
+    "path_length_from_door",
+    "dist_from_button",
+    "rows",
+    "cols",
+    "is_button_pos",
+    "move_cost",
+    "social_cost",
+    "flow_pass_probability",
+    "centrality_mismatch",
+    "flow_conflict_indicator",
+    "context_cost"
+  ],
+  "parameter_count_exclusions": [
+    "input/target standardization statistics",
+    "fixed physical constants"
+  ],
+  "tree_count_interpretation": "Trees, nodes, leaves, thresholds and split-feature indices are structure, not one scalar count comparable to neural weights.",
+  "station_tree_size_availability": "Original fitted trees were not saved; no actual node count is inferred."
+}

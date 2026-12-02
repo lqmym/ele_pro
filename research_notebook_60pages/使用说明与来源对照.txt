@@ -1,0 +1,73 @@
+使用说明与来源对照
+
+一、成稿范围
+本稿共60条研究记录，Word和PDF均按每条独立一页排版，无封面占页。
+用于150页科研记录本的前60页内容整理，其余90页可继续记录后续真实工作。
+整理日期：2026年11月3日（北京时间）。此日期不是各项实验发生日期。
+采用A4纸排版；抄入实际记录本时可根据每页行数调整字数。
+
+二、日期与记录性质
+本地同名会话可核对的讨论日期为2026年8月31日、9月8日、9月10日、
+9月11日、9月14日、9月15日、9月16日、9月17日、9月18日、10月21日。
+这些是聊天发生日期，不一定等于实验、选题或阅读真正发生的日期。
+60页是按研究逻辑拆分的整理条目，不代表原始材料证明了60个不同工作日。
+因此每页只设一个独立日期空栏，由本人核对真实日程后填写；当前没有编造日期。
+如果一天完成多项工作，可在当天原记录中合并；不要为凑60个日期虚构工作经历。
+第1—6页为依据后续材料形成的选题、定题回顾拟稿，没有伪造开题通过或导师意见。
+后续条目整理已存在的讨论、模型和报告；第60页中真实机器人验证属于后续计划。
+旧聊天的提出、生成或运行说明不自动代表本人亲自执行，签署前需核对本人工作。
+
+三、版本与结果
+1. 原201场单机器人结果、350场总体实验的150场同布局子实验，以及M3探索实验
+   属于不同数据与协议；成稿分别记录，不将其混成一组统一成绩。
+2. 原模型权重(0.10,0.20,0.70)是特定开发方案的推荐值；固定布局与M3实验
+   各训练重复独立拟合，不能写成始终采用相同最优权重。
+3. 站位固定7组留出与全部38布局重复分组验证属于两种协议，成绩较高不代表算法提升。
+4. 原13服务层、后续1—12层及不同速度设定按报告版本区分，未重新跑仿真统一参数。
+5. 保留学习方法更优、跨布局下降、二项退化、幂校准无明确收益等不利结果。
+6. 均值接近或区间跨零不等于统计等效；相同客流的几何复用不增加独立客流样本数。
+7. 社交暴露为仿真代理指标，不能替代问卷舒适度或真实用户满意度。
+8. M3来源布局是在看过结果后追加的探索，不写成预先验证选出的确认性方案。
+
+四、文件
+科研记录_60页_日期待核对.docx：可编辑、可填写真实日期的正文。
+科研记录_60页_日期待核对.pdf：固定分页的阅读和打印版本。
+records.txt：60条原始文字，便于检索、修改和复制。
+records.json：结构化正文，date字段为空。
+页码与来源对照.csv：每页对应的项目资料，可用表格软件查看。
+build_notebook.py：从records.txt重新生成Word和配套文件的脚本。
+
+五、资料代号（均相对于项目根目录）
+H：codex_history.md
+F：电梯排队与轿厢站位统一成本模型.md
+D：training_dataset_merge_new_1102.csv
+L：literature_review/RELATED_WORKS_ANNOTATED_REVIEW.md
+S：station_three_term_results/REPORT.md
+R：fixed_layout_all_strategy_results_v1/REPORT.md
+B：integrated_queue_simulation_results_v11_single_robot_reset/REPORT.md
+T：test_elevator_simulation_mechanics.py
+TWO：统一二项电梯排队与站位成本模型.md
+ML：learning_baseline_results_v1/REPORT.md
+PWR：power_calibrated_results_v1/REPORT.md
+MF：multifloor_learning_gap_results_v1/REPORT.md
+DP：direction_penalty_search_results_v1/REPORT.md
+CON：unified_constrained_results_v1/REPORT.md
+SM：small_data_three_term_results_v1/REPORT.md
+C80：queue_canonical_generalization_results_v1/REPORT.md
+C220：queue_canonical_generalization_220_v1/REPORT.md
+C350：queue_canonical_generalization_350_v1/REPORT.md
+CMP：queue_canonical_generalization_220_350_comparison/REPORT.md
+G：frozen_layout_transfer_results_v1/REPORT.md
+RCV：station_repeated_group_cv_results_v1/REPORT.md
+MAN：manufacturer_layout_transfer_results_v1/REPORT.md
+SEARCH：manufacturer_training_layout_search_results_v1/REPORT.md
+ALLSRC：manufacturer_all_source_model_comparison_v1/REPORT.md
+ME：manufacturer_m3_data_efficiency_results_v1/REPORT.md
+PAPER：iros_latex_template_2026/overleaf_ready/README.md
+
+六、会话依据
+项目导出文件：codex_history.md，标题“统一电梯排队与站位公式”。
+本地同名会话ID：01a055bd-def0-7881-86cd-0a32cc11c71e。
+本次同时核对了本地会话时间信息、导出的主要研究过程及相关项目报告。
+来源对照不意味着把各文献在现存目录中的时间，倒填为选题初期已读。
+本稿未新增网页检索结论，未重新执行已有仿真、问卷拟合或实机实验。

@@ -1,0 +1,122 @@
+{
+  "content_sets_disjoint": true,
+  "all_content_unique_within_partition": true,
+  "station_development_groups": 31,
+  "station_test_groups": 7,
+  "queue_partitions": {
+    "development": {
+      "scenarios": 180,
+      "unique_content": 180,
+      "loads": {
+        "medium": 60,
+        "low": 60,
+        "high": 60
+      },
+      "traffic": {
+        "up_peak": 60,
+        "down_peak": 60,
+        "balanced": 60
+      },
+      "first_robot_direction": {
+        "1": 90,
+        "-1": 90
+      },
+      "direction_patterns": {
+        "CXX": 23,
+        "CCX": 23,
+        "XXX": 23,
+        "XCX": 23,
+        "XCC": 22,
+        "XXC": 22,
+        "CXC": 22,
+        "CCC": 22
+      },
+      "phase_patterns": {
+        "MMI": 26,
+        "IIM": 26,
+        "IMI": 26,
+        "MII": 26,
+        "MIM": 26,
+        "IMM": 25,
+        "MMM": 25
+      },
+      "mean_observable_arrival_spread": 22.746403307337946
+    },
+    "formal": {
+      "scenarios": 102,
+      "unique_content": 102,
+      "loads": {
+        "medium": 34,
+        "low": 34,
+        "high": 34
+      },
+      "traffic": {
+        "balanced": 34,
+        "down_peak": 34,
+        "up_peak": 34
+      },
+      "first_robot_direction": {
+        "1": 51,
+        "-1": 51
+      },
+      "direction_patterns": {
+        "XCX": 13,
+        "CXX": 13,
+        "CCX": 13,
+        "CXC": 13,
+        "XXC": 13,
+        "XXX": 13,
+        "XCC": 12,
+        "CCC": 12
+      },
+      "phase_patterns": {
+        "IMI": 15,
+        "MMI": 15,
+        "IIM": 15,
+        "MII": 15,
+        "MIM": 14,
+        "IMM": 14,
+        "MMM": 14
+      },
+      "mean_observable_arrival_spread": 22.622564527996975
+    },
+    "test": {
+      "scenarios": 201,
+      "unique_content": 201,
+      "loads": {
+        "high": 67,
+        "medium": 67,
+        "low": 67
+      },
+      "traffic": {
+        "down_peak": 67,
+        "up_peak": 67,
+        "balanced": 67
+      },
+      "first_robot_direction": {
+        "-1": 101,
+        "1": 100
+      },
+      "direction_patterns": {
+        "XXX": 26,
+        "CCC": 25,
+        "CCX": 25,
+        "XCC": 25,
+        "XCX": 25,
+        "CXC": 25,
+        "XXC": 25,
+        "CXX": 25
+      },
+      "phase_patterns": {
+        "MMI": 29,
+        "IMI": 29,
+        "MII": 29,
+        "IIM": 29,
+        "MIM": 29,
+        "MMM": 28,
+        "IMM": 28
+      },
+      "mean_observable_arrival_spread": 23.01164021767169
+    }
+  }
+}

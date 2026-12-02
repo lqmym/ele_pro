@@ -1,0 +1,182 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@rmstyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand\BIBentrySTDinterwordspacing{\spaceskip=0pt\relax}
+\providecommand\BIBentryALTinterwordstretchfactor{4}
+\providecommand\BIBentryALTinterwordspacing{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand\BIBforeignlanguage[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+
+\bibitem{klingbeil2010autonomous}
+E.~Klingbeil, B.~Carpenter, O.~Russakovsky, and A.~Y. Ng, ``Autonomous
+  operation of novel elevators for robot navigation,'' in \emph{2010 IEEE
+  International Conference on Robotics and Automation}, 2010, pp. 751--758.
+
+\bibitem{ma2022voice}
+\BIBentryALTinterwordspacing
+W.~Ma, X.~Gao, J.~Shi, H.~Hu, C.~Wang, Y.~Liang, and O.~Karakus,
+  ``Reinforcement learning based voice interaction to clear path for robots in
+  elevator environment,'' \emph{arXiv preprint arXiv:2203.09844}, 2022.
+  [Online]. Available: \url{https://arxiv.org/abs/2203.09844}
+\BIBentrySTDinterwordspacing
+
+\bibitem{arlt2025humanoid}
+N.~Arlt, F.~Reister, C.~Dreher, and T.~Asfour, ``A humanoid robot asks humans
+  for help to navigate elevators,'' in \emph{2025 IEEE-RAS 24th International
+  Conference on Humanoid Robots}, 2025, pp. 989--996.
+
+\bibitem{nikovski2003decision}
+\BIBentryALTinterwordspacing
+D.~Nikovski and M.~Brand, ``Decision-theoretic group elevator scheduling,'' in
+  \emph{Proceedings of the International Conference on Automated Planning and
+  Scheduling}, 2003. [Online]. Available:
+  \url{https://aaai.org/papers/icaps-03-014-decision-theoretic-group-elevator-scheduling/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ramalingam2017submodular}
+S.~Ramalingam, A.~U. Raghunathan, and D.~Nikovski, ``Submodular function
+  maximization for group elevator scheduling,'' \emph{Proceedings of the
+  International Conference on Automated Planning and Scheduling}, vol.~27, pp.
+  233--241, 2017.
+
+\bibitem{feng2021elevator}
+Z.~Feng and S.~Redner, ``When will an elevator arrive?'' \emph{Journal of
+  Statistical Mechanics: Theory and Experiment}, vol. 2021, no.~4, p. 043403,
+  2021.
+
+\bibitem{whitt2014retrospective}
+\BIBentryALTinterwordspacing
+W.~Whitt, ``A retrospective: Which queue to join?'' 2014. [Online]. Available:
+  \url{https://www.columbia.edu/~ww2040/Which_Queue_011914.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{adachi2025facility}
+M.~Adachi and M.~Kakio, ``Human-facility interaction improving people's
+  understanding of service robots and elevators: System design and
+  evaluation,'' \emph{Frontiers in Robotics and AI}, vol.~12, p. 1681187, 2025.
+
+\bibitem{mumm2011proxemics}
+J.~Mumm and B.~Mutlu, ``Human-robot proxemics: Physical and psychological
+  distancing in human-robot interaction,'' in \emph{Proceedings of the 6th
+  International Conference on Human-Robot Interaction}, 2011, pp. 331--338.
+
+\bibitem{robal2022cabin}
+T.~Robal, K.~Basov, U.~Reinsalu, and M.~Leier, ``A study into elevator
+  passenger in-cabin behaviour on a smart-elevator platform,'' \emph{Baltic
+  Journal of Modern Computing}, vol.~10, no.~4, pp. 665--688, 2022.
+
+\bibitem{diefenbach2025civil}
+S.~Diefenbach, A.~Riehle, H.~Jannott, J.-S. Vornhagen, J.~Stoll, L.~Markhoff,
+  and P.~von Terzi, ``Psychological needs related to civil inattention: A
+  qualitative and quantitative view on public encounters,'' \emph{British
+  Journal of Social Psychology}, vol.~64, no.~1, p. e12828, 2025.
+
+\bibitem{shiomi2025standing}
+M.~Shiomi, M.~Kakio, and T.~Miyashita, ``Designing standing position and voice
+  cues for a robot riding in a social elevator,'' \emph{Advanced Robotics},
+  vol.~39, no. 19--20, pp. 1247--1259, 2025.
+
+\bibitem{helbing1995social}
+D.~Helbing and P.~Molnar, ``Social force model for pedestrian dynamics,''
+  \emph{Physical Review E}, vol.~51, no.~5, pp. 4282--4286, 1995.
+
+\bibitem{kruse2013human}
+T.~Kruse, A.~K. Pandey, R.~Alami, and A.~Kirsch, ``Human-aware robot
+  navigation: A survey,'' \emph{Robotics and Autonomous Systems}, vol.~61,
+  no.~12, pp. 1726--1743, 2013.
+
+\bibitem{henry2010crowded}
+P.~Henry, C.~Vollmer, B.~Ferris, and D.~Fox, ``Learning to navigate through
+  crowded environments,'' in \emph{2010 IEEE International Conference on
+  Robotics and Automation}, 2010, pp. 981--986.
+
+\bibitem{kretzschmar2016irl}
+H.~Kretzschmar, M.~Spies, C.~Sprunk, and W.~Burgard, ``Socially compliant
+  mobile robot navigation via inverse reinforcement learning,'' \emph{The
+  International Journal of Robotics Research}, vol.~35, no.~11, pp. 1289--1307,
+  2016.
+
+\bibitem{chen2017sociallyaware}
+Y.~F. Chen, M.~Everett, M.~Liu, and J.~P. How, ``Socially aware motion planning
+  with deep reinforcement learning,'' in \emph{2017 IEEE/RSJ International
+  Conference on Intelligent Robots and Systems}, 2017, pp. 1343--1350.
+
+\bibitem{eirale2024socialcost}
+A.~Eirale, M.~Leonetti, and M.~Chiaberge, ``Learning social cost functions for
+  human-aware path planning,'' in \emph{2024 IEEE/RSJ International Conference
+  on Intelligent Robots and Systems}, 2024, pp. 5364--5371.
+
+\bibitem{mavrogiannis2023challenges}
+C.~Mavrogiannis, F.~Baldini, A.~Wang, D.~Zhao, P.~Trautman, A.~Steinfeld, and
+  J.~Oh, ``Core challenges of social robot navigation: A survey,'' \emph{ACM
+  Transactions on Human-Robot Interaction}, vol.~12, no.~3, 2023.
+
+\bibitem{biswas2021socnavbench}
+A.~Biswas, A.~Wang, G.~Silvera, A.~Steinfeld, and H.~Admoni, ``Socnavbench: A
+  grounded simulation testing framework for evaluating social navigation,''
+  \emph{ACM Transactions on Human-Robot Interaction}, 2021.
+
+\bibitem{pirk2022protocol}
+\BIBentryALTinterwordspacing
+S.~Pirk, E.~Lee, X.~Xiao, L.~Takayama, A.~Francis, and A.~Toshev, ``A protocol
+  for validating social navigation policies,'' \emph{arXiv preprint
+  arXiv:2204.05443}, 2022. [Online]. Available:
+  \url{https://arxiv.org/abs/2204.05443}
+\BIBentrySTDinterwordspacing
+
+\bibitem{francis2025guidelines}
+A.~Francis, C.~Perez-D'Arpino, C.~Li, F.~Xia, A.~Alahi, R.~Alami,
+  \emph{et~al.}, ``Principles and guidelines for evaluating social robot
+  navigation algorithms,'' \emph{ACM Transactions on Human-Robot Interaction},
+  vol.~14, no.~2, 2025.
+
+\bibitem{fishburn1967additive}
+P.~C. Fishburn, ``Additive utilities with incomplete product sets: Application
+  to priorities and assignments,'' \emph{Operations Research}, vol.~15, no.~3,
+  pp. 537--542, 1967.
+
+\bibitem{keeney1971utility}
+R.~L. Keeney, ``Utility independence and preferences for multiattributed
+  consequences,'' \emph{Operations Research}, vol.~19, no.~4, pp. 875--893,
+  1971.
+
+\bibitem{mitsubishi2015diamondtrac}
+\BIBentryALTinterwordspacing
+{Mitsubishi Electric US, Inc.}, \emph{{Diamond-Trac} Passenger Elevators: Basic
+  Specifications and Layouts}, Elevator/Escalator Division, June 2015, planning
+  brochure, publication L-170-6-C7567-G, pp. 13--16. Geometry source, not a
+  reproduction of product service capacity. [Online]. Available:
+  \url{https://www.mitsubishielevator.com/uploads/files/pdf/elevators/machine-room-less/2015_DT_brochure.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{breiman2001random}
+L.~Breiman, ``Random forests,'' \emph{Machine Learning}, vol.~45, no.~1, pp.
+  5--32, 2001.
+
+\bibitem{friedman2001gradient}
+J.~H. Friedman, ``Greedy function approximation: A gradient boosting machine,''
+  \emph{The Annals of Statistics}, vol.~29, no.~5, pp. 1189--1232, 2001.
+
+\bibitem{burges2005ranknet}
+C.~J.~C. Burges, T.~Shaked, E.~Renshaw, A.~Lazier, M.~Deeds, N.~Hamilton, and
+  G.~Hullender, ``Learning to rank using gradient descent,'' in
+  \emph{Proceedings of the 22nd International Conference on Machine Learning},
+  2005, pp. 89--96.
+
+\bibitem{jarvelin2002cumulated}
+K.~J{"a}rvelin and J.~Kek{"a}l{"a}inen, ``Cumulated gain-based evaluation of
+  {IR} techniques,'' \emph{ACM Transactions on Information Systems}, vol.~20,
+  no.~4, pp. 422--446, 2002.
+
+\end{thebibliography}

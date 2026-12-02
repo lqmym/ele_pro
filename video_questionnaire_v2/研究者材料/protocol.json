@@ -1,0 +1,85 @@
+{
+  "status": "materials for piloting; no participant responses",
+  "generated_on": "2026-11-05",
+  "source_script": "generate_video_questionnaire.py",
+  "dimensions_are_hypothetical": true,
+  "parameters": {
+    "cabin_width_m": 3.0,
+    "cabin_depth_m": 3.0,
+    "candidate_pitch_m": 1.0,
+    "robot_width_m": 0.9,
+    "robot_length_m": 0.9,
+    "human_radius_m": 0.2,
+    "clearance_m": 0.03,
+    "door_clear_width_m": 1.1,
+    "cabin_button_x_m": 2.6,
+    "cabin_button_y_m": 0.0,
+    "training_grid_scale_m": 0.8,
+    "personal_space_m": 1.2,
+    "queue_capacity_anchor": 9,
+    "queue_door_pitch_m": 3.0226,
+    "queue_person_pitch_m": 0.8,
+    "robot_speed_m_s": 0.9,
+    "human_speed_m_s": 1.0,
+    "planning_step_m": 0.05,
+    "observation_duration_s": 2.0,
+    "flow_start_s": 8.0,
+    "duration_s": 16.0,
+    "fps": 15
+  },
+  "frozen_queue_model": "unified_framework_rerun60_v1/queue_models/repeat_00.joblib",
+  "frozen_station_model": "station_button_euclidean_results_v1/model_folds/repeat_00_fold_0.joblib",
+  "station_weight_source": "station_button_euclidean_results_v1/formula_folds/repeat_00_fold_0.json",
+  "formula_weights": {
+    "Q": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "P": [
+      0.15,
+      0.75,
+      0.1
+    ]
+  },
+  "queue_features": [
+    "current_floor",
+    "target_floor",
+    "door_distance_m",
+    "visible_queue_count",
+    "elevator_floor",
+    "elevator_direction"
+  ],
+  "station_features": [
+    "button_distance_grid",
+    "max_button_distance_grid",
+    "nearest_person_distance_grid",
+    "passenger_count",
+    "nearest_corner_distance_grid",
+    "max_corner_distance_grid",
+    "lateral_distance_to_centerline_grid"
+  ],
+  "scene_selection": "four fixed queue conditions and four fixed station conditions; no policy/outcome rejection",
+  "historical_layout_overlap_not_exhaustively_excluded": true,
+  "main_clips": 24,
+  "practice_clips": 2,
+  "per_participant_main_clips": 12,
+  "form_count": 12,
+  "primary_endpoint": "appropriateness (ordinal 1-7)",
+  "secondary_endpoints": [
+    "anticipated_comfort",
+    "space_preservation",
+    "preference"
+  ],
+  "items_are_adapted_draft_not_validated_scale": true,
+  "human_responses_generated": false,
+  "no_existing_results_or_latex_changed": true,
+  "restrictions": [
+    "not a full elevator trip-time replay",
+    "not a physical safety certificate",
+    "no turn/acceleration model",
+    "observer ratings are not real copresence comfort",
+    "eight controlled scenes do not establish population-wide scene generalization",
+    "complete team contacts, consent details and institutional review before distribution"
+  ]
+}

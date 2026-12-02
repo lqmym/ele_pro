@@ -1,0 +1,12 @@
+{
+  "layout": {
+    "elevators": 3,
+    "door_spacing_m": 2.5
+  },
+  "scenes": 150,
+  "training_per_repeat": 120,
+  "testing_per_repeat": 30,
+  "repeats": 10,
+  "observable_features": 18,
+  "layout_generalization_included": false
+}

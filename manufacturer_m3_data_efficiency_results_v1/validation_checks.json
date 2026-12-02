@@ -1,0 +1,21 @@
+{
+  "repeats": 10,
+  "fractions": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "training_sizes": [
+    12,
+    24,
+    60,
+    120
+  ],
+  "all_subsets_nested": true,
+  "all_subsets_cover_six_load_direction_strata": true,
+  "train_test_case_disjoint": true,
+  "full_data_all_17_policies_per_scene_match_previous_outputs_atol": 1e-10,
+  "old_outputs_unchanged": true,
+  "paper_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "training_sources": 7,
+  "unique_methods": 17,
+  "joint_summary_rows": 119,
+  "per_target_detail_rows": 833,
+  "displayed_test_spacings": 7,
+  "aggregate_recomputed_from_target_details": true,
+  "maximum_allowed_roundtrip_error": 1e-10,
+  "no_missing_values": true,
+  "previous_results_unchanged": true
+}

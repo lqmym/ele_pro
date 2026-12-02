@@ -1,0 +1,12 @@
+{
+  "geometry_scenes": 720,
+  "manufacturer_scenes": 600,
+  "independent_conditions": 120,
+  "layouts": 18,
+  "matched_exogenous_states": true,
+  "all_candidates_complete": true,
+  "no_training_seed_overlap": true,
+  "frozen_models": 10,
+  "fitted_on_new_layouts": false,
+  "model_files_unchanged": true
+}

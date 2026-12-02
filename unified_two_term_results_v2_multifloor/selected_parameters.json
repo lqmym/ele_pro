@@ -1,0 +1,10 @@
+{
+  "queue_rho": 1.4,
+  "queue_access_weight": 0.35,
+  "queue_occupancy_weight": 0.65,
+  "queue_free_access_weight": 0.35,
+  "queue_rho_1_access_weight": 0.45,
+  "station_access_weight": 0.2,
+  "station_social_weight": 0.8,
+  "station_free_access_weight": 0.2
+}

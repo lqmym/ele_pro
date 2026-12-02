@@ -1,0 +1,7 @@
+method_key,method,mean_total_trip_time,p95_total_trip_time,mean_oracle_regret,oracle_choice_accuracy,test_scenarios
+oracle,Full-information one-step oracle,64.79431818181817,135.175,0.0,1.0,220
+best_learning_observable,Random Forest (full observable; validation-selected),83.78749999999998,210.13749999999993,18.993181818181817,0.5772727272727273,220
+current_rho_1,Current formula ($\rho_D=1$),88.86931818181819,214.83749999999995,24.075,0.5681818181818182,220
+tuned_direction,Tuned formula ($\rho_D=5$),89.7056818181818,209.4249999999999,24.911363636363635,0.5545454545454546,220
+no_direction,Ablation: no direction penalty ($\rho_D=0$),102.86590909090911,194.08749999999995,38.07159090909091,0.38636363636363635,220
+random,Random choice (50-seed mean),103.96077272727274,177.50099999999998,39.16645454545454,,220

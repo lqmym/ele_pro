@@ -1,0 +1,15 @@
+{
+  "robot_speed_is_0_9_mps": true,
+  "queue_lambda_within_declared_search_range": true,
+  "station_lambda_within_declared_search_range": true,
+  "station_gamma_fixed_to_one": true,
+  "queue_half_response_is_capacity": true,
+  "nine_human_full_boarding_stop_is_19_seconds": true,
+  "boarding_slower_than_alighting": true,
+  "continuous_motion_avoids_repeated_start_stop": true,
+  "all_formal_tasks_complete": true,
+  "controlled_checks_passed": true,
+  "station_future_flow_excluded_from_score": true,
+  "queue_door_distance_excluded_from_score": true,
+  "passed": true
+}

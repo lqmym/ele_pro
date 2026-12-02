@@ -1,0 +1,27 @@
+{
+  "source": "M3",
+  "pitch": 3.0226,
+  "training_car_count": 3,
+  "repeats": 10,
+  "fractions": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "training_sizes": [
+    12,
+    24,
+    60,
+    120
+  ],
+  "nested": true,
+  "strata": "load_level x robot_direction",
+  "post_hoc_exploratory": true,
+  "original_validation_selected_source": "M2",
+  "full_data_reproduces_archive": true,
+  "scoring_benchmark_excludes": "perception, feature extraction, I/O, loading, planning and control",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.12.2",
+  "logical_cpus": 32
+}

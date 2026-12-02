@@ -1,0 +1,26 @@
+{
+  "source": "formula_observation_baseline_results_v1",
+  "test_scope": "historical_60",
+  "independent_conditions": 60,
+  "training_repeats": 10,
+  "queue_input_fields": [
+    "current_floor",
+    "target_floor",
+    "door_distance_m",
+    "visible_queue_count",
+    "elevator_floor",
+    "elevator_direction"
+  ],
+  "ours_changed": false,
+  "cabin_changed": false,
+  "old_assets_preserved": true,
+  "figure_names": [
+    "lobby_policy_observables",
+    "lobby_ablation_observables"
+  ],
+  "paired_plot_sign": "comparator minus Ours; source CSV sign reversed",
+  "bootstrap_draws": 20000,
+  "holm_correction": true,
+  "post_hoc_source": true,
+  "additional_120_results_disclosed": true
+}

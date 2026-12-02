@@ -1,0 +1,45 @@
+{
+  "seed": 20261104,
+  "queue_cases": 120,
+  "source": "M3",
+  "pitch": 3.0226,
+  "queue_model_repeats": 10,
+  "queue_original_models": "manufacturer_all_source_model_comparison_v1/models",
+  "queue_case_mix": {
+    "low": 48,
+    "medium": 48,
+    "high": 24,
+    "up": 60,
+    "down": 60
+  },
+  "station_outer_repeats": 10,
+  "station_outer_folds": 5,
+  "station_group": "geometry_group",
+  "pair_grid_steps": {
+    "station": 0.025,
+    "queue": 0.05
+  },
+  "retained_weight_minimum": 0.1,
+  "free_boundary_pairs": true,
+  "lambdamart_grid": [
+    {
+      "num_leaves": 3,
+      "min_child_samples": 5
+    },
+    {
+      "num_leaves": 7,
+      "min_child_samples": 5
+    },
+    {
+      "num_leaves": 7,
+      "min_child_samples": 10
+    }
+  ],
+  "lightgbm_version": "4.7.0",
+  "new_queue_labels_used_for_training": false,
+  "primary_metrics": {
+    "queue": "trip_time",
+    "station": "ndcg_at_3"
+  },
+  "hashes_or_smoke_tests": false
+}

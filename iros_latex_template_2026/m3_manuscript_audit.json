@@ -1,0 +1,518 @@
+{
+  "source": "M3",
+  "door_pitch_m": 3.0226,
+  "primary_source_training_pool": 150,
+  "train_per_repeat": 120,
+  "repeats": 10,
+  "independent_same_layout_test_conditions": 60,
+  "spacing_transfer_targets": [
+    1.8,
+    1.95,
+    2.25,
+    2.3876,
+    2.6924
+  ],
+  "post_hoc_source_qualification": true,
+  "stale_lobby_values_and_figures_removed_from_tex": true,
+  "old_figures_not_deleted": true,
+  "station_results_unchanged": true,
+  "figure_count": 8,
+  "bibliography_citations": 29,
+  "checked_plot_means": [
+    {
+      "scope": "same_layout",
+      "method": "ours_three_term",
+      "metric": "trip_time",
+      "mean": 71.94666666666667,
+      "printed": "71.947"
+    },
+    {
+      "scope": "same_layout",
+      "method": "ours_three_term",
+      "metric": "social_exposure",
+      "mean": 4.372646383018346,
+      "printed": "4.373"
+    },
+    {
+      "scope": "same_layout",
+      "method": "rf_terms",
+      "metric": "trip_time",
+      "mean": 72.0375,
+      "printed": "72.038"
+    },
+    {
+      "scope": "same_layout",
+      "method": "rf_terms",
+      "metric": "social_exposure",
+      "mean": 3.4838044577961464,
+      "printed": "3.484"
+    },
+    {
+      "scope": "same_layout",
+      "method": "rf_observable",
+      "metric": "trip_time",
+      "mean": 73.45041666666667,
+      "printed": "73.450"
+    },
+    {
+      "scope": "same_layout",
+      "method": "rf_observable",
+      "metric": "social_exposure",
+      "mean": 4.584276855398451,
+      "printed": "4.584"
+    },
+    {
+      "scope": "same_layout",
+      "method": "ridge_observable",
+      "metric": "trip_time",
+      "mean": 72.6525,
+      "printed": "72.653"
+    },
+    {
+      "scope": "same_layout",
+      "method": "ridge_observable",
+      "metric": "social_exposure",
+      "mean": 4.478735820641591,
+      "printed": "4.479"
+    },
+    {
+      "scope": "same_layout",
+      "method": "gradient_boosting_observable",
+      "metric": "trip_time",
+      "mean": 75.11666666666666,
+      "printed": "75.117"
+    },
+    {
+      "scope": "same_layout",
+      "method": "gradient_boosting_observable",
+      "metric": "social_exposure",
+      "mean": 4.990604033557705,
+      "printed": "4.991"
+    },
+    {
+      "scope": "same_layout",
+      "method": "mlp_observable",
+      "metric": "trip_time",
+      "mean": 77.97958333333332,
+      "printed": "77.980"
+    },
+    {
+      "scope": "same_layout",
+      "method": "mlp_observable",
+      "metric": "social_exposure",
+      "mean": 5.1761894220361615,
+      "printed": "5.176"
+    },
+    {
+      "scope": "same_layout",
+      "method": "pairwise_ltr_observable",
+      "metric": "trip_time",
+      "mean": 71.08208333333333,
+      "printed": "71.082"
+    },
+    {
+      "scope": "same_layout",
+      "method": "pairwise_ltr_observable",
+      "metric": "social_exposure",
+      "mean": 4.092934101949679,
+      "printed": "4.093"
+    },
+    {
+      "scope": "same_layout",
+      "method": "context_only",
+      "metric": "trip_time",
+      "mean": 73.9625,
+      "printed": "73.963"
+    },
+    {
+      "scope": "same_layout",
+      "method": "context_only",
+      "metric": "social_exposure",
+      "mean": 3.8420229233020753,
+      "printed": "3.842"
+    },
+    {
+      "scope": "same_layout",
+      "method": "occupancy_only",
+      "metric": "trip_time",
+      "mean": 95.58333333333331,
+      "printed": "95.583"
+    },
+    {
+      "scope": "same_layout",
+      "method": "occupancy_only",
+      "metric": "social_exposure",
+      "mean": 7.284095693297076,
+      "printed": "7.284"
+    },
+    {
+      "scope": "same_layout",
+      "method": "movement_only",
+      "metric": "trip_time",
+      "mean": 101.55,
+      "printed": "101.550"
+    },
+    {
+      "scope": "same_layout",
+      "method": "movement_only",
+      "metric": "social_exposure",
+      "mean": 9.83915663843478,
+      "printed": "9.839"
+    },
+    {
+      "scope": "same_layout",
+      "method": "nearest_car",
+      "metric": "trip_time",
+      "mean": 97.6375,
+      "printed": "97.638"
+    },
+    {
+      "scope": "same_layout",
+      "method": "nearest_car",
+      "metric": "social_exposure",
+      "mean": 8.483666130388292,
+      "printed": "8.484"
+    },
+    {
+      "scope": "same_layout",
+      "method": "minimax",
+      "metric": "trip_time",
+      "mean": 91.05416666666666,
+      "printed": "91.054"
+    },
+    {
+      "scope": "same_layout",
+      "method": "minimax",
+      "metric": "social_exposure",
+      "mean": 7.163690280392335,
+      "printed": "7.164"
+    },
+    {
+      "scope": "same_layout",
+      "method": "random_50",
+      "metric": "trip_time",
+      "mean": 100.795125,
+      "printed": "100.795"
+    },
+    {
+      "scope": "same_layout",
+      "method": "random_50",
+      "metric": "social_exposure",
+      "mean": 8.573486018859976,
+      "printed": "8.573"
+    },
+    {
+      "scope": "same_layout",
+      "method": "oracle",
+      "metric": "trip_time",
+      "mean": 62.8375,
+      "printed": "62.838"
+    },
+    {
+      "scope": "same_layout",
+      "method": "oracle",
+      "metric": "social_exposure",
+      "mean": 2.588309495592046,
+      "printed": "2.588"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "ours_three_term",
+      "metric": "trip_time",
+      "mean": 71.64708333333333,
+      "printed": "71.647"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "ours_three_term",
+      "metric": "social_exposure",
+      "mean": 4.41794383978716,
+      "printed": "4.418"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "rf_terms",
+      "metric": "trip_time",
+      "mean": 72.0375,
+      "printed": "72.038"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "rf_terms",
+      "metric": "social_exposure",
+      "mean": 3.592931077499261,
+      "printed": "3.593"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "rf_observable",
+      "metric": "trip_time",
+      "mean": 73.45041666666667,
+      "printed": "73.450"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "rf_observable",
+      "metric": "social_exposure",
+      "mean": 4.692739971090456,
+      "printed": "4.693"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "ridge_observable",
+      "metric": "trip_time",
+      "mean": 72.3015,
+      "printed": "72.302"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "ridge_observable",
+      "metric": "social_exposure",
+      "mean": 4.577013039719233,
+      "printed": "4.577"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "gradient_boosting_observable",
+      "metric": "trip_time",
+      "mean": 75.11666666666666,
+      "printed": "75.117"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "gradient_boosting_observable",
+      "metric": "social_exposure",
+      "mean": 5.1067775916795295,
+      "printed": "5.107"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "mlp_observable",
+      "metric": "trip_time",
+      "mean": 78.8005,
+      "printed": "78.801"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "mlp_observable",
+      "metric": "social_exposure",
+      "mean": 5.41584930657623,
+      "printed": "5.416"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "pairwise_ltr_observable",
+      "metric": "trip_time",
+      "mean": 71.0075,
+      "printed": "71.008"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "pairwise_ltr_observable",
+      "metric": "social_exposure",
+      "mean": 4.185719389070216,
+      "printed": "4.186"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "context_only",
+      "metric": "trip_time",
+      "mean": 71.94166666666666,
+      "printed": "71.942"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "context_only",
+      "metric": "social_exposure",
+      "mean": 3.9571934983921015,
+      "printed": "3.957"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "occupancy_only",
+      "metric": "trip_time",
+      "mean": 93.5625,
+      "printed": "93.563"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "occupancy_only",
+      "metric": "social_exposure",
+      "mean": 7.391524984324165,
+      "printed": "7.392"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "movement_only",
+      "metric": "trip_time",
+      "mean": 101.55,
+      "printed": "101.550"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "movement_only",
+      "metric": "social_exposure",
+      "mean": 9.93415860221886,
+      "printed": "9.934"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "nearest_car",
+      "metric": "trip_time",
+      "mean": 95.61666666666666,
+      "printed": "95.617"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "nearest_car",
+      "metric": "social_exposure",
+      "mean": 8.59676450330095,
+      "printed": "8.597"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "minimax",
+      "metric": "trip_time",
+      "mean": 96.36666666666666,
+      "printed": "96.367"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "minimax",
+      "metric": "social_exposure",
+      "mean": 7.608458011240482,
+      "printed": "7.608"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "random_50",
+      "metric": "trip_time",
+      "mean": 99.63272166666664,
+      "printed": "99.633"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "random_50",
+      "metric": "social_exposure",
+      "mean": 8.705464372785972,
+      "printed": "8.705"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "oracle",
+      "metric": "trip_time",
+      "mean": 62.675,
+      "printed": "62.675"
+    },
+    {
+      "scope": "same_count_unseen_spacing",
+      "method": "oracle",
+      "metric": "social_exposure",
+      "mean": 2.643482317173531,
+      "printed": "2.643"
+    },
+    {
+      "scope": "same_layout",
+      "method": "ours_three_term",
+      "metric": "trip_time",
+      "mean": 71.94666666666667,
+      "printed": "71.947"
+    },
+    {
+      "scope": "same_layout",
+      "method": "ours_three_term",
+      "metric": "social_exposure",
+      "mean": 4.372646383018346,
+      "printed": "4.373"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_movement",
+      "metric": "trip_time",
+      "mean": 74.17583333333333,
+      "printed": "74.176"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_movement",
+      "metric": "social_exposure",
+      "mean": 4.430811061033911,
+      "printed": "4.431"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_occupancy",
+      "metric": "trip_time",
+      "mean": 73.58708333333334,
+      "printed": "73.587"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_occupancy",
+      "metric": "social_exposure",
+      "mean": 3.964247413925931,
+      "printed": "3.964"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_context",
+      "metric": "trip_time",
+      "mean": 100.52125,
+      "printed": "100.521"
+    },
+    {
+      "scope": "same_layout",
+      "method": "without_context",
+      "metric": "social_exposure",
+      "mean": 8.641992649181418,
+      "printed": "8.642"
+    },
+    {
+      "scope": "same_layout",
+      "method": "movement_only",
+      "metric": "trip_time",
+      "mean": 101.55,
+      "printed": "101.550"
+    },
+    {
+      "scope": "same_layout",
+      "method": "movement_only",
+      "metric": "social_exposure",
+      "mean": 9.83915663843478,
+      "printed": "9.839"
+    },
+    {
+      "scope": "same_layout",
+      "method": "occupancy_only",
+      "metric": "trip_time",
+      "mean": 95.58333333333331,
+      "printed": "95.583"
+    },
+    {
+      "scope": "same_layout",
+      "method": "occupancy_only",
+      "metric": "social_exposure",
+      "mean": 7.284095693297076,
+      "printed": "7.284"
+    },
+    {
+      "scope": "same_layout",
+      "method": "context_only",
+      "metric": "trip_time",
+      "mean": 73.9625,
+      "printed": "73.963"
+    },
+    {
+      "scope": "same_layout",
+      "method": "context_only",
+      "metric": "social_exposure",
+      "mean": 3.8420229233020753,
+      "printed": "3.842"
+    }
+  ],
+  "missing_references": [],
+  "missing_figures": [],
+  "missing_citations": [],
+  "root_sha256": "fc43eafeda19f6591085d71340ab5f056da68b65a17b54971597ea20e64599b3",
+  "archive": "iros_latex_template_2026/IROS_PaperPlaza_Overleaf_M3.zip"
+}

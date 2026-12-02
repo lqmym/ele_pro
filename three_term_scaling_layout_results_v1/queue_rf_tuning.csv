@@ -1,0 +1,9 @@
+parameters,validation_mean_trip_time,validation_mean_regret,model_key
+"{""max_depth"": 5, ""min_samples_leaf"": 8}",80.06805555555555,15.377777777777778,rf_terms
+"{""max_depth"": null, ""min_samples_leaf"": 8}",80.19444444444443,15.504166666666666,rf_terms
+"{""max_depth"": null, ""min_samples_leaf"": 3}",80.25555555555555,15.565277777777778,rf_terms
+"{""max_depth"": 5, ""min_samples_leaf"": 3}",80.32291666666666,15.63263888888889,rf_terms
+"{""max_depth"": 5, ""min_samples_leaf"": 8}",75.99999999999999,11.309722222222222,rf_observable
+"{""max_depth"": null, ""min_samples_leaf"": 8}",76.15416666666665,11.463888888888889,rf_observable
+"{""max_depth"": null, ""min_samples_leaf"": 3}",76.19930555555554,11.509027777777778,rf_observable
+"{""max_depth"": 5, ""min_samples_leaf"": 3}",76.61805555555554,11.927777777777777,rf_observable

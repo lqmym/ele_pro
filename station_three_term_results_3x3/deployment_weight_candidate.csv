@@ -1,0 +1,2 @@
+weight_accessibility,weight_social,weight_future_flow,training_ndcg,training_top1,warning
+0.4,0.25,0.35,0.943217963091,0.7,"Fit on all data; use as deployment candidate, not test performance."

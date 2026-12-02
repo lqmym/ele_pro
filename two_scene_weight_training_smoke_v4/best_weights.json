@@ -1,0 +1,88 @@
+{
+  "formula_term_order": [
+    "movement_time",
+    "current_occupancy_service_time",
+    "future_event_arrival_time"
+  ],
+  "shared_dimensionless_form": "phi_k = equivalent_duration_k / T_ref",
+  "unified_time_reference_seconds": 60.0,
+  "queue_recommended_weights": {
+    "movement_time": 0.5,
+    "current_occupancy": 0.4,
+    "elevator_arrival": 0.1
+  },
+  "queue_training_candidate_weights": {
+    "movement_time": 0.5,
+    "current_occupancy": 0.4,
+    "elevator_arrival": 0.1
+  },
+  "queue_training_candidate_accepted": true,
+  "queue_acceptance_rule": "Candidate is selected on development scenarios and retained only if its held-out mean trip time does not reverse against equal weights. The sensor-assisted baseline is reported but is not a deployment gate.",
+  "queue_unconstrained_time_weights": {
+    "movement_time": 0.5,
+    "current_occupancy": 0.4,
+    "elevator_arrival": 0.1
+  },
+  "station_recommended_weights": {
+    "movement_time": 0.3333333333333333,
+    "current_occupancy": 0.3333333333333333,
+    "future_flow": 0.3333333333333333
+  },
+  "station_training_candidate_weights": {
+    "movement_time": 0.15,
+    "current_occupancy": 0.8,
+    "future_flow": 0.05
+  },
+  "station_training_candidate_accepted": false,
+  "selection_protocol": {
+    "queue": "Minimum development mean trip time with every term weight at least 0.10; social exposure is reported secondarily.",
+    "station": "Maximum development questionnaire NDCG@3, then minimum choice regret; retain equal weights if the candidate fails the held-out NDCG/regret safeguard."
+  },
+  "queue_base_config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 8,
+    "robot_post_board_delay": 5.0,
+    "elevator_count": 3,
+    "elevator_capacity": 9,
+    "floor_travel_time": 2.5,
+    "door_open_time": 1.9,
+    "door_dwell_time": 2.0,
+    "door_close_time": 2.6,
+    "passenger_transfer_time": 1.0,
+    "robot_transfer_time": 3.0,
+    "time_step": 0.25,
+    "max_time": 1200.0,
+    "robot_speed": 1.0,
+    "robot_start_y": -3.0,
+    "door_center_spacing": 2.5,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "unified_time_reference": 60.0,
+    "cabin_grid_step_time": 1.0,
+    "station_personal_space_delay": 2.0,
+    "station_future_interference_time": 2.0,
+    "future_arrival_horizon": 600.0,
+    "future_arrival_rate": 0.12,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "queue_formula_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "station_formula_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "nominal_stop_time": 6.5,
+    "full_batch_boarding_time": 13.5,
+    "robot_observation_x": 1.25,
+    "door_centers_x": [
+      -2.5,
+      0.0,
+      2.5
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+method_key,method,mean_total_trip_time,median_total_trip_time,p95_total_trip_time,mean_wait_after_join,mean_social_exposure,mean_oracle_regret,oracle_choice_accuracy,completion_rate,test_scenarios,heldout_floors,training_scenarios
+random_forest_terms_heldout_floor,Random Forest (three formula terms only),96.48749999999997,62.4,210.2,65.12033859142382,7.719593277908761,20.85,0.5333333333333333,1.0,60,"2,6,10",320
+random_forest_observable_heldout_floor,Random Forest (full observable features),96.61249999999997,62.4,218.425,65.21054640454425,8.331197551849671,20.975,0.5166666666666667,1.0,60,"2,6,10",320
+ours_heldout_floor,"Ours: three-term formula w=(0.15, 0.1, 0.75)",101.69999999999997,62.4,218.425,70.27359426615774,8.713551526739225,26.0625,0.45,1.0,60,"2,6,10",320

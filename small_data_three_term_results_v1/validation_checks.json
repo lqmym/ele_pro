@@ -1,0 +1,44 @@
+{
+  "seed": 20260917,
+  "repeats": 10,
+  "fractions": [
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "queue_bank_scenarios": 117,
+  "queue_unique_content_hashes": 117,
+  "queue_completion_rate": 1.0,
+  "queue_all_splits_disjoint": true,
+  "queue_fraction_sizes_valid": true,
+  "queue_layout_counts": {
+    "2cars_2.0m": 13,
+    "2cars_2.5m": 13,
+    "2cars_3.0m": 13,
+    "3cars_2.0m": 13,
+    "3cars_2.5m": 13,
+    "3cars_3.0m": 13,
+    "4cars_2.0m": 13,
+    "4cars_2.5m": 13,
+    "4cars_3.0m": 13
+  },
+  "queue_load_counts": {
+    "high": 21,
+    "low": 49,
+    "medium": 47
+  },
+  "queue_traffic_counts": {
+    "balanced": 58,
+    "down_peak": 29,
+    "up_peak": 30
+  },
+  "queue_direction_counts": {
+    "-1": 56,
+    "1": 61
+  },
+  "station_scenarios": 76,
+  "station_geometry_groups": 38,
+  "station_all_splits_disjoint": true,
+  "station_fraction_sizes_valid": true
+}

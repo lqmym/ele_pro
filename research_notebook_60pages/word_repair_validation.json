@@ -1,0 +1,16 @@
+{
+  "word_roundtrip_open_save": true,
+  "body_text_unchanged": true,
+  "rendered_pages": 80,
+  "one_record_per_page": true,
+  "date_fields": 80,
+  "literature_notes": 16,
+  "package_xml_and_relationships_parse": true,
+  "repair": "Reordered updateFields according to CT_Settings; added field result; removed manual package rewriting; resaved with LibreOffice Writer",
+  "word_files": [
+    "/media/wenke/SanDisk/elevator/research_notebook_60pages/research_notebook_80pages_fixed.docx",
+    "/media/wenke/SanDisk/elevator/research_notebook_60pages/科研记录_80页_含选题与文献阅读.docx"
+  ],
+  "sha256": "4947b1c1c6223a3c5a20aec02814bbdebac34827377cd7eec33aac7d2bdee75c",
+  "bytes": 72998
+}

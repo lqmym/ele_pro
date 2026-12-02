@@ -1,0 +1,13 @@
+method_key,method,delta_seconds_vs_ours,ci_low,ci_high
+oracle,Full-information one-step oracle,-24.075,-30.078494318181818,-18.5965625
+mlp_observable,MLP (full observable features),-8.059090909090909,-12.69559659090909,-3.827017045454549
+hist_gradient_boosting_terms,HistGradientBoosting (three formula terms only),-5.125,-9.443210227272727,-1.0795454545454544
+random_forest_observable,Random Forest (full observable features),-5.081818181818182,-9.25346590909091,-1.1363636363636365
+ridge_observable,Ridge (full observable features),-4.9193181818181815,-8.704545454545455,-1.3793465909090938
+hist_gradient_boosting_observable,HistGradientBoosting (full observable features),-4.85,-9.42403409090909,-0.4181534090909095
+mlp_terms,MLP (three formula terms only),-4.736363636363636,-8.6534375,-1.2032670454545475
+random_forest_terms,Random Forest (three formula terms only),-4.113636363636363,-8.827301136363637,0.46826704545454423
+pairwise_ltr_observable,Pairwise linear LTR (full observable features),-2.9625,-6.1659375,0.06255681818181735
+pairwise_ltr_terms,Pairwise linear LTR (three formula terms only),3.368181818181818,-0.6785227272727272,7.858039772727272
+ridge_terms,Ridge (three formula terms only),4.319318181818182,0.26798295454545473,8.701249999999998
+random,Random choice (50-seed mean),15.091454545454543,9.500738636363636,20.626923295454542

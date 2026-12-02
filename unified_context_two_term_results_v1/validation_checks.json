@@ -1,0 +1,13 @@
+{
+  "queue_formula_matches_implementation": true,
+  "all_formula_terms_in_unit_interval": true,
+  "queue_weights_sum_to_one": true,
+  "station_weights_sum_to_one": true,
+  "beta_values_nonnegative": true,
+  "all_formal_tasks_complete": true,
+  "scenario_content_sets_disjoint": true,
+  "scenario_content_unique": true,
+  "robot_speed_is_0_9_mps": true,
+  "movement_not_in_two_term_score": true,
+  "passed": true
+}

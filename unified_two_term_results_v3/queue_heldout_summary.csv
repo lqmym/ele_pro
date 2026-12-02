@@ -1,0 +1,6 @@
+method,mean_total_trip_time,p95_total_trip_time,mean_social_exposure,capacity_denial_rate,completion_rate,method_label
+legacy_three_term,80.53075248756218,177.2249999999999,3.405475810217663,0.056592039800995024,1.0,Legacy additive three-term model
+minimax_two_term,80.39642412935322,178.22499999999994,3.708958046970889,0.061567164179104475,1.0,Minimax of the two unified terms
+ours_two_term,80.39642412935322,178.22499999999994,3.708958046970889,0.061567164179104475,1.0,Ours: unified two-term model
+two_term_execution_only,80.39642412935322,178.22499999999994,3.708958046970889,0.061567164179104475,1.0,Ablation: term 1 only (access time)
+two_term_social_only,97.77981965174128,182.87499999999977,3.455137397973648,0.04415422885572139,1.0,Ablation: term 2 only (human interaction)

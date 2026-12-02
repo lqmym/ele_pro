@@ -1,0 +1,22 @@
+{
+  "cpu": "Intel(R) Core(TM) i9-14900KF",
+  "python": "3.12.2",
+  "numpy": "1.26.4",
+  "scikit_learn": "1.5.1",
+  "lightgbm": "4.7.0",
+  "numeric_threads": 1,
+  "warmup": 5,
+  "versions": 10,
+  "decisions_per_version": 60,
+  "candidates": 3,
+  "exclusions": [
+    "perception",
+    "geometry and cost construction",
+    "model loading",
+    "navigation",
+    "control"
+  ],
+  "ours_precomputed_inputs": 3,
+  "learning_precomputed_inputs": 6,
+  "implementation_wrappers_included": true
+}

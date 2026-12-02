@@ -1,0 +1,284 @@
+{
+  "development": {
+    "scenario_count": 180,
+    "unique_seed_count": 180,
+    "unique_content_hash_count": 180,
+    "load_counts": {
+      "high": 36,
+      "low": 72,
+      "medium": 72
+    },
+    "traffic_counts": {
+      "balanced": 90,
+      "down_peak": 45,
+      "up_peak": 45
+    },
+    "floor6_queue_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 3.7222222222222223,
+        "mean_per_door": 1.2407407407407407,
+        "minimum_total": 1,
+        "maximum_total": 7
+      },
+      "down_peak": {
+        "mean_per_scenario": 9.355555555555556,
+        "mean_per_door": 3.1185185185185187,
+        "minimum_total": 4,
+        "maximum_total": 14
+      },
+      "up_peak": {
+        "mean_per_scenario": 8.777777777777779,
+        "mean_per_door": 2.925925925925926,
+        "minimum_total": 4,
+        "maximum_total": 13
+      }
+    },
+    "onboard_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 8.333333333333334,
+        "mean_per_car": 2.777777777777778,
+        "maximum_total": 18
+      },
+      "down_peak": {
+        "mean_per_scenario": 11.933333333333334,
+        "mean_per_car": 3.977777777777778,
+        "maximum_total": 23
+      },
+      "up_peak": {
+        "mean_per_scenario": 11.022222222222222,
+        "mean_per_car": 3.674074074074074,
+        "maximum_total": 23
+      }
+    },
+    "future_arrivals_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 53.422222222222224,
+        "configured_rate_per_second": 0.0225
+      },
+      "down_peak": {
+        "mean_per_scenario": 106.77777777777777,
+        "configured_rate_per_second": 0.045
+      },
+      "up_peak": {
+        "mean_per_scenario": 108.31111111111112,
+        "configured_rate_per_second": 0.045
+      }
+    },
+    "all_robot_destinations_unique": true,
+    "first_robot_direction_counts": {
+      "-1": 90,
+      "1": 90
+    },
+    "direction_pattern_counts": {
+      "CCC": 22,
+      "CCX": 23,
+      "CXC": 22,
+      "CXX": 23,
+      "XCC": 22,
+      "XCX": 23,
+      "XXC": 22,
+      "XXX": 23
+    },
+    "phase_pattern_counts": {
+      "IIM": 26,
+      "IMI": 26,
+      "IMM": 25,
+      "MII": 26,
+      "MIM": 26,
+      "MMI": 26,
+      "MMM": 25
+    },
+    "mean_initial_arrival_diagnostic_spread": 22.623471429080737,
+    "median_initial_arrival_diagnostic_spread": 26.17316019859971
+  },
+  "selection": {
+    "scenario_count": 180,
+    "unique_seed_count": 180,
+    "unique_content_hash_count": 180,
+    "load_counts": {
+      "high": 36,
+      "low": 72,
+      "medium": 72
+    },
+    "traffic_counts": {
+      "balanced": 90,
+      "down_peak": 45,
+      "up_peak": 45
+    },
+    "floor6_queue_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 3.9,
+        "mean_per_door": 1.3,
+        "minimum_total": 0,
+        "maximum_total": 8
+      },
+      "down_peak": {
+        "mean_per_scenario": 9.0,
+        "mean_per_door": 3.0,
+        "minimum_total": 6,
+        "maximum_total": 14
+      },
+      "up_peak": {
+        "mean_per_scenario": 8.511111111111111,
+        "mean_per_door": 2.837037037037037,
+        "minimum_total": 4,
+        "maximum_total": 13
+      }
+    },
+    "onboard_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 7.611111111111111,
+        "mean_per_car": 2.5370370370370368,
+        "maximum_total": 17
+      },
+      "down_peak": {
+        "mean_per_scenario": 11.733333333333333,
+        "mean_per_car": 3.911111111111111,
+        "maximum_total": 23
+      },
+      "up_peak": {
+        "mean_per_scenario": 13.066666666666666,
+        "mean_per_car": 4.355555555555555,
+        "maximum_total": 23
+      }
+    },
+    "future_arrivals_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 53.733333333333334,
+        "configured_rate_per_second": 0.0225
+      },
+      "down_peak": {
+        "mean_per_scenario": 106.02222222222223,
+        "configured_rate_per_second": 0.045
+      },
+      "up_peak": {
+        "mean_per_scenario": 108.42222222222222,
+        "configured_rate_per_second": 0.045
+      }
+    },
+    "all_robot_destinations_unique": true,
+    "first_robot_direction_counts": {
+      "-1": 90,
+      "1": 90
+    },
+    "direction_pattern_counts": {
+      "CCC": 22,
+      "CCX": 23,
+      "CXC": 22,
+      "CXX": 23,
+      "XCC": 22,
+      "XCX": 23,
+      "XXC": 22,
+      "XXX": 23
+    },
+    "phase_pattern_counts": {
+      "IIM": 26,
+      "IMI": 26,
+      "IMM": 25,
+      "MII": 26,
+      "MIM": 26,
+      "MMI": 26,
+      "MMM": 25
+    },
+    "mean_initial_arrival_diagnostic_spread": 22.905602651697436,
+    "median_initial_arrival_diagnostic_spread": 26.286650950362628
+  },
+  "test": {
+    "scenario_count": 201,
+    "unique_seed_count": 201,
+    "unique_content_hash_count": 201,
+    "load_counts": {
+      "high": 40,
+      "low": 81,
+      "medium": 80
+    },
+    "traffic_counts": {
+      "balanced": 101,
+      "down_peak": 50,
+      "up_peak": 50
+    },
+    "floor6_queue_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 3.495049504950495,
+        "mean_per_door": 1.165016501650165,
+        "minimum_total": 1,
+        "maximum_total": 7
+      },
+      "down_peak": {
+        "mean_per_scenario": 8.54,
+        "mean_per_door": 2.8466666666666662,
+        "minimum_total": 4,
+        "maximum_total": 12
+      },
+      "up_peak": {
+        "mean_per_scenario": 9.28,
+        "mean_per_door": 3.0933333333333333,
+        "minimum_total": 6,
+        "maximum_total": 14
+      }
+    },
+    "onboard_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 7.425742574257426,
+        "mean_per_car": 2.4752475247524752,
+        "maximum_total": 17
+      },
+      "down_peak": {
+        "mean_per_scenario": 10.84,
+        "mean_per_car": 3.6133333333333333,
+        "maximum_total": 23
+      },
+      "up_peak": {
+        "mean_per_scenario": 13.06,
+        "mean_per_car": 4.3533333333333335,
+        "maximum_total": 23
+      }
+    },
+    "future_arrivals_by_traffic": {
+      "balanced": {
+        "mean_per_scenario": 53.475247524752476,
+        "configured_rate_per_second": 0.0225
+      },
+      "down_peak": {
+        "mean_per_scenario": 106.48,
+        "configured_rate_per_second": 0.045
+      },
+      "up_peak": {
+        "mean_per_scenario": 107.66,
+        "configured_rate_per_second": 0.045
+      }
+    },
+    "all_robot_destinations_unique": true,
+    "first_robot_direction_counts": {
+      "-1": 101,
+      "1": 100
+    },
+    "direction_pattern_counts": {
+      "CCC": 25,
+      "CCX": 25,
+      "CXC": 25,
+      "CXX": 25,
+      "XCC": 25,
+      "XCX": 25,
+      "XXC": 25,
+      "XXX": 26
+    },
+    "phase_pattern_counts": {
+      "IIM": 29,
+      "IMI": 29,
+      "IMM": 28,
+      "MII": 29,
+      "MIM": 29,
+      "MMI": 29,
+      "MMM": 28
+    },
+    "mean_initial_arrival_diagnostic_spread": 22.99955844546001,
+    "median_initial_arrival_diagnostic_spread": 26.711693694425108
+  },
+  "development_test_content_hash_overlap": 0,
+  "all_pairwise_content_hash_overlaps": {
+    "development_selection": 0,
+    "development_test": 0,
+    "selection_test": 0
+  }
+}

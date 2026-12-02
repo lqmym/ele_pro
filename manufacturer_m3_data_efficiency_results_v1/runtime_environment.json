@@ -1,0 +1,21 @@
+{
+  "cpu": "Intel(R) Core(TM) i9-14900KF",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.12.2",
+  "numpy": "1.26.4",
+  "scikit_learn": "1.5.1",
+  "logical_cpus": 32,
+  "numeric_threads": 1,
+  "warmup_decisions_per_model": 5,
+  "measured_decisions_per_model_version": 60,
+  "fitted_versions": 10,
+  "candidates_per_decision": 3,
+  "resident_models": true,
+  "exclusions": [
+    "perception",
+    "feature extraction",
+    "model loading",
+    "planning",
+    "control"
+  ]
+}

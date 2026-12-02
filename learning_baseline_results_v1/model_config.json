@@ -1,0 +1,135 @@
+{
+  "seed": 20260911,
+  "simulator_config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 1,
+    "robot_post_destination_delay": 0.0,
+    "elevator_count": 3,
+    "elevator_capacity": 9,
+    "floor_height": 3.3,
+    "elevator_rated_speed": 1.75,
+    "elevator_acceleration": 1.0,
+    "door_open_time": 1.9,
+    "door_dwell_time": 2.0,
+    "door_close_time": 2.6,
+    "passenger_boarding_time": 1.5,
+    "passenger_alighting_time": 1.0,
+    "passenger_boarding_reaction_time": 1.0,
+    "robot_transfer_time": 3.0,
+    "time_step": 0.25,
+    "max_time": 2400.0,
+    "robot_speed": 0.9,
+    "robot_start_y": -3.0,
+    "door_center_spacing": 2.5,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "unified_time_reference": 60.0,
+    "cabin_cell_size": 0.8,
+    "cabin_grid_step_time": 1.0,
+    "station_personal_distance": 1.2,
+    "station_distance_exponent": 1.0,
+    "queue_context_conflict_strength": 1.0,
+    "station_context_conflict_strength": 1.0,
+    "queue_crowding_half_capacity_fraction": 1.0,
+    "station_future_interference_time": 2.0,
+    "future_arrival_horizon": 2400.0,
+    "future_arrival_rate": 0.03,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "queue_formula_weights": [
+      0.1,
+      0.2,
+      0.7
+    ],
+    "station_formula_weights": [
+      0.2,
+      0.7,
+      0.1
+    ],
+    "two_term_queue_interaction_seconds": 3.0,
+    "two_term_station_interaction_seconds": 10.0,
+    "two_term_queue_context_weight": 0.5,
+    "two_term_station_context_weight": 0.5
+  },
+  "queue_features": [
+    "door_distance_norm",
+    "visible_queue_length",
+    "car_signed_offset_norm",
+    "car_floor_distance_norm",
+    "car_direction",
+    "robot_direction",
+    "direction_alignment",
+    "correct_approach_side",
+    "robot_trip_distance_norm",
+    "formula_movement_cost",
+    "formula_occupancy_cost",
+    "formula_context_cost"
+  ],
+  "station_features": [
+    "dist_to_door",
+    "dist_to_button",
+    "min_dist_to_occupied",
+    "avg_dist_to_occupied",
+    "is_corner",
+    "path_length_from_door",
+    "dist_from_button",
+    "rows",
+    "cols",
+    "is_button_pos",
+    "move_cost",
+    "social_cost",
+    "flow_pass_probability",
+    "centrality_mismatch",
+    "flow_conflict_indicator",
+    "context_cost"
+  ],
+  "queue_selected_hyperparameters": {
+    "ridge": {
+      "alpha": 0.01
+    },
+    "random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 3
+    },
+    "hist_gradient_boosting": {
+      "l2_regularization": 0.0,
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 15
+    },
+    "mlp": {
+      "alpha": 0.01,
+      "hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "pairwise_ltr": {
+      "C": 10.0
+    }
+  },
+  "station_selected_hyperparameters": {
+    "ridge": {
+      "alpha": 100.0
+    },
+    "random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 3
+    },
+    "hist_gradient_boosting": {
+      "l2_regularization": 1.0,
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 15
+    },
+    "mlp": {
+      "alpha": 0.01,
+      "hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "pairwise_ltr": {
+      "C": 0.1
+    }
+  }
+}

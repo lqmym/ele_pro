@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "case_count": 1752,
+  "maximum_robot_speed_mps": 0.9,
+  "near_physically_faster_count": 552,
+  "ours_near_choice_count": 0,
+  "legacy_near_choice_count": 1106,
+  "ours_oracle_accuracy": 0.6575342465753424,
+  "legacy_oracle_accuracy": 0.4394977168949772,
+  "mean_gain_vs_legacy_seconds": -1.56763698630137,
+  "gain_vs_legacy_ci": [
+    -1.8563356164383562,
+    -1.2852275970319635
+  ],
+  "best_gain_vs_legacy_seconds": 2.0,
+  "worst_gain_vs_legacy_seconds": -28.250000000000007
+}

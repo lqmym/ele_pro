@@ -1,0 +1,104 @@
+{
+  "formula": "J_s(c)=w_A^s phi_A^s(c)+w_S^s phi_S^s(c)",
+  "queue_terms": [
+    "former third term: compatible elevator arrival",
+    "former second term: visible queue crowding"
+  ],
+  "station_terms": [
+    "former first term: path time",
+    "former second term: current nearest-person proximity"
+  ],
+  "queue_weights": {
+    "accessibility_time": 0.5,
+    "human_interaction": 0.5
+  },
+  "station_weights": {
+    "accessibility_time": 0.85,
+    "human_interaction": 0.15000000000000002
+  },
+  "station_distance_exponent": 2.0,
+  "queue_half_response_count": 4.5,
+  "queue_development_coverage": {
+    "scenario_count": 180,
+    "independent_matched_groups": 60,
+    "representative_scenarios": 120,
+    "stress_scenarios": 60,
+    "queue_min": 0,
+    "queue_max": 18,
+    "queue_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      14,
+      18
+    ],
+    "both_robot_directions": true,
+    "all_load_levels": true,
+    "empty_queue_present": true,
+    "capacity_boundary_present": true,
+    "over_capacity_queue_present": true,
+    "door_phase_present": true,
+    "moving_phase_present": true,
+    "idle_phase_present": true,
+    "all_building_floors_present": true,
+    "exhaustive_all_states": false
+  },
+  "config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 8,
+    "robot_post_board_delay": 5.0,
+    "elevator_count": 3,
+    "elevator_capacity": 9,
+    "floor_travel_time": 2.5,
+    "door_open_time": 1.9,
+    "door_dwell_time": 2.0,
+    "door_close_time": 2.6,
+    "passenger_transfer_time": 1.0,
+    "robot_transfer_time": 3.0,
+    "time_step": 0.25,
+    "max_time": 1200.0,
+    "robot_speed": 0.9,
+    "robot_start_y": -3.0,
+    "door_center_spacing": 2.5,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "unified_time_reference": 60.0,
+    "cabin_cell_size": 0.8,
+    "cabin_grid_step_time": 1.0,
+    "station_personal_distance": 1.2,
+    "station_distance_exponent": 2.0,
+    "queue_crowding_half_capacity_fraction": 0.5,
+    "station_future_interference_time": 2.0,
+    "future_arrival_horizon": 600.0,
+    "future_arrival_rate": 0.12,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "queue_formula_weights": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "station_formula_weights": [
+      0.7,
+      0.125,
+      0.175
+    ],
+    "two_term_queue_weights": [
+      0.5,
+      0.5
+    ],
+    "two_term_station_weights": [
+      0.85,
+      0.15000000000000002
+    ]
+  }
+}

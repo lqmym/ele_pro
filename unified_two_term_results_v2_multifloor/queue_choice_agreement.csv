@@ -1,0 +1,8 @@
+comparison_method_key,comparison_method,same_choice_rate,different_choice_scenarios,two_term_faster_scenarios,two_term_slower_scenarios,equal_time_scenarios,mean_two_term_minus_comparison_seconds
+two_term_rho_1,Unified two-term ($\rho_D=1$),0.9272727272727272,16,8,8,204,-1.071590909090909
+access_only,Ablation: access term only,0.8,44,19,25,176,-0.035227272727272725
+occupancy_only,Ablation: occupancy term only,0.5363636363636364,102,72,30,118,-12.652272727272727
+current_three_term,Current three-term formula,0.8,44,22,22,176,0.2409090909090909
+learning_observable,Random Forest (full observable; validation-selected),0.7090909090909091,64,30,34,156,5.322727272727272
+oracle,Full-information one-step oracle,0.5545454545454546,98,0,97,123,24.31590909090909
+random,Random choice (50-seed mean),0.0,220,159,61,0,-14.850545454545454

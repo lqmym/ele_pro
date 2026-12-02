@@ -1,0 +1,17 @@
+{
+  "tuned_minus_current": {
+    "mean_delta_seconds": 0.8363636363636363,
+    "ci_low": -1.1,
+    "ci_high": 3.1489772727272713
+  },
+  "no_direction_minus_current": {
+    "mean_delta_seconds": 13.996590909090909,
+    "ci_low": 6.7088920454545455,
+    "ci_high": 21.479744318181815
+  },
+  "tuned_minus_validation_selected_learning": {
+    "mean_delta_seconds": 5.918181818181818,
+    "ci_low": 1.624971590909091,
+    "ci_high": 10.456931818181816
+  }
+}

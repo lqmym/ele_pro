@@ -1,0 +1,221 @@
+{
+  "passed": true,
+  "scenario_count": 102,
+  "expected_scenario_count": 102,
+  "robot_releases_per_scenario": 8,
+  "post_previous_destination_delay_seconds": 0.0,
+  "minimum_observed_post_destination_delay_seconds": 0.09999999999999432,
+  "each_robot_released_after_previous_reached_destination": true,
+  "robot_destinations_unique_within_each_scenario": true,
+  "episode_row_count": 8976,
+  "expected_episode_row_count": 8976,
+  "candidate_row_count": 26928,
+  "expected_candidate_row_count": 26928,
+  "run_row_count": 1122,
+  "expected_run_row_count": 1122,
+  "duplicate_scenario_strategy_robot_rows": 0,
+  "robot_tasks_fixed_across_strategies": true,
+  "scenario_hash_unique_within_scenario": true,
+  "three_candidates_per_robot_decision": true,
+  "sensor_assisted_strategy_removed": true,
+  "all_three_two_term_ablations_present": true,
+  "full_information_oracle_selects_minimum_counterfactual": true,
+  "initial_floor_6_queue_range": [
+    0,
+    5
+  ],
+  "initial_floor_6_queue_by_traffic": {
+    "up_peak": {
+      "range": [
+        1,
+        5
+      ],
+      "mean": 2.92
+    },
+    "balanced": {
+      "range": [
+        0,
+        3
+      ],
+      "mean": 1.3269230769230769
+    },
+    "down_peak": {
+      "range": [
+        1,
+        5
+      ],
+      "mean": 2.76
+    }
+  },
+  "normal_floor_6_queues_all_between_0_and_3": true,
+  "peak_floor_6_queues_all_between_1_and_5": true,
+  "load_level_scenario_counts": {
+    "low": 42,
+    "medium": 40,
+    "high": 20
+  },
+  "initial_onboard_range_by_load": {
+    "low": [
+      0,
+      3
+    ],
+    "medium": [
+      2,
+      6
+    ],
+    "high": [
+      4,
+      8
+    ]
+  },
+  "initial_onboard_by_traffic_and_load": {
+    "up_peak:low": {
+      "range": [
+        1,
+        3
+      ],
+      "mean": 1.8148148148148149
+    },
+    "up_peak:medium": {
+      "range": [
+        3,
+        6
+      ],
+      "mean": 4.366666666666666
+    },
+    "up_peak:high": {
+      "range": [
+        6,
+        8
+      ],
+      "mean": 6.944444444444445
+    },
+    "balanced:low": {
+      "range": [
+        0,
+        2
+      ],
+      "mean": 1.0533333333333332
+    },
+    "balanced:medium": {
+      "range": [
+        2,
+        4
+      ],
+      "mean": 2.9
+    },
+    "balanced:high": {
+      "range": [
+        4,
+        6
+      ],
+      "mean": 5.190476190476191
+    },
+    "down_peak:low": {
+      "range": [
+        1,
+        3
+      ],
+      "mean": 2.0416666666666665
+    },
+    "down_peak:medium": {
+      "range": [
+        3,
+        6
+      ],
+      "mean": 4.833333333333333
+    },
+    "down_peak:high": {
+      "range": [
+        6,
+        8
+      ],
+      "mean": 7.285714285714286
+    }
+  },
+  "low_medium_high_load_levels_present": true,
+  "initial_load_ranges_valid": true,
+  "initially_full_car_count": 0,
+  "no_elevator_starts_full": true,
+  "unique_scenario_seed_count": 102,
+  "unique_scenario_content_count": 102,
+  "all_scenarios_independent": true,
+  "first_robot_direction_counts": {
+    "-1": 51,
+    "1": 51
+  },
+  "first_robot_directions_balanced": true,
+  "traffic_regime_counts": {
+    "up_peak": 25,
+    "balanced": 52,
+    "down_peak": 25
+  },
+  "all_traffic_regimes_present": true,
+  "normal_period_is_most_common": true,
+  "direction_pattern_counts": {
+    "CCC": 12,
+    "CCX": 13,
+    "CXC": 13,
+    "CXX": 13,
+    "XCC": 12,
+    "XCX": 13,
+    "XXC": 13,
+    "XXX": 13
+  },
+  "all_direction_patterns_present": true,
+  "phase_pattern_counts": {
+    "IIM": 15,
+    "IMI": 15,
+    "IMM": 14,
+    "MII": 15,
+    "MIM": 14,
+    "MMI": 15,
+    "MMM": 14
+  },
+  "all_nonstatic_phase_patterns_present": true,
+  "capacity_denial_rate_by_load": {
+    "low": 0.0,
+    "medium": 0.008522727272727272,
+    "high": 0.02784090909090909
+  },
+  "high_load_capacity_stress_present": true,
+  "minimum_robot_boarding_service_time_seconds": 3.0,
+  "robot_boarding_time_at_least_configured_transfer_time": true,
+  "passenger_transfer_time_is_nonzero": true,
+  "upward_car_boards_only_upward_agents": true,
+  "door_closing_waits_for_last_accepted_boarder": true,
+  "floor_labels_exactly_minus1_and_1_to_12": true,
+  "movement_leg_count": 29200,
+  "full_minus1_to_12_movement_leg_count": 4904,
+  "full_range_movement_leg_fraction": 0.16794520547945205,
+  "elevators_do_not_default_to_full_range_sweeps": true,
+  "formula_components_nonnegative_finite": true,
+  "maximum_direct_move_ratio_error": 0.0,
+  "maximum_queue_ratio_error": 0.0,
+  "maximum_arrival_ratio_error": 0.0,
+  "queue_formula_uses_latest_dimensionless_terms": true,
+  "maximum_time_decomposition_error_seconds": 3.552713678800501e-14,
+  "completed_episode_rate": 1.0,
+  "capacity_denial_event_count": 79,
+  "capacity_denial_task_count": 79,
+  "capacity_denial_scenario_count": 14,
+  "capacity_limit_cases_present": true,
+  "completed_episodes_have_feasible_station": true,
+  "cabin_numbering_top_to_bottom": [
+    [
+      9,
+      8,
+      7
+    ],
+    [
+      6,
+      5,
+      4
+    ],
+    [
+      3,
+      2,
+      1
+    ]
+  ]
+}

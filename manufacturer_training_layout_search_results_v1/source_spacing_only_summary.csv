@@ -1,0 +1,15 @@
+source,split,mean_trip_time,target_geometries
+K1,validation,72.908125,5
+K2,validation,72.016375,5
+M1,validation,71.8,5
+M2,validation,71.316,5
+M3,validation,71.350125,5
+O1,validation,72.38625,5
+R,validation,71.56541666666666,6
+K1,test,74.06349999999999,5
+K2,test,73.15033333333332,5
+M1,test,73.04549999999999,5
+M2,test,72.36833333333331,5
+M3,test,71.64708333333331,5
+O1,test,74.12808333333332,5
+R,test,72.95736111111111,6

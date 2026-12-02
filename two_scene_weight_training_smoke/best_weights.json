@@ -1,0 +1,51 @@
+{
+  "formula_term_order": [
+    "move",
+    "social",
+    "future"
+  ],
+  "queue_recommended_weights": {
+    "move": 0.0,
+    "social": 0.05,
+    "future": 0.95
+  },
+  "queue_unconstrained_time_weights": {
+    "move": 0.0,
+    "social": 0.05,
+    "future": 0.95
+  },
+  "station_recommended_weights": {
+    "move": 0.15,
+    "social": 0.6,
+    "future": 0.25
+  },
+  "selection_protocol": {
+    "queue": "Minimum development mean trip time subject to social exposure not exceeding equal weights.",
+    "station": "Maximum development questionnaire NDCG@3, then minimum choice regret."
+  },
+  "queue_base_config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 8,
+    "robot_post_board_delay": 5.0,
+    "elevator_count": 3,
+    "elevator_capacity": 8,
+    "floor_travel_time": 2.5,
+    "door_dwell_time": 4.0,
+    "time_step": 0.25,
+    "max_time": 1200.0,
+    "robot_speed": 1.0,
+    "robot_start_y": -6.0,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "future_arrival_horizon": 600.0,
+    "future_arrival_rate": 0.12,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "formula_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  }
+}

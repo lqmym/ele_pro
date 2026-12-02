@@ -1,0 +1,10 @@
+method_key,method,delta_time_vs_proposed,ci_low,ci_high
+two_term_floor_gap_global,Two-term: Floor gap / total building intervals,17.968905472636816,11.228451492537314,24.97639925373134
+two_term_floor_gap_local,Two-term: Floor gap / maximum gap from waiting floor,18.039800995024876,11.203824626865671,24.756281094527363
+two_term_l1_global,Two-term: L1: global floor gap + direction conflict,0.23756218905472634,-0.5074626865671643,1.2201492537313432
+two_term_l2_global,Two-term: L2: global floor gap + direction conflict,-0.4639303482587065,-2.819776119402985,1.5298818407960195
+two_term_l2_local,Two-term: L2: local floor gap + direction conflict,0.6927860696517413,-0.7885883084577114,2.3296019900497513
+current_three_term,Current unified three-term Ours,1.5733830845771144,-0.42786069651741293,3.9900808457711436
+spatial_only,Ablation: spatial term only,1.2810945273631842,-0.7848569651741295,3.669185323383084
+occupancy_only,Ablation: occupancy term only,16.190298507462686,9.156716417910447,23.070118159203975
+oracle,Full-information one-step oracle,-18.187810945273633,-23.569651741293534,-13.276119402985074

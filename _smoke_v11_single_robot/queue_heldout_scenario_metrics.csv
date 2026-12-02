@@ -1,0 +1,316 @@
+scenario_id,matched_group_id,load_level,traffic_regime,direction_pattern,phase_pattern,mean_total_trip_time,mean_social_exposure,p95_total_trip_time,makespan,completion_rate,random_policy_replicates,method
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Ours: learned unified three-term model
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ours: learned unified three-term model
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Ours: learned unified three-term model
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Ours: learned unified three-term model
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ours: learned unified three-term model
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ours: learned unified three-term model
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Ours: learned unified three-term model
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ours: learned unified three-term model
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ours: learned unified three-term model
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Ours: learned unified three-term model
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Ours: learned unified three-term model
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Ours: learned unified three-term model
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.15,0.41863399487520847,37.15,37.15,1.0,1,Ours: learned unified three-term model
+54,3559242705778577920,low,balanced,CXX,IMI,48.9,2.1018147009503623,48.9,48.9,1.0,1,Ours: learned unified three-term model
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ours: learned unified three-term model
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Ours: learned unified three-term model
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ours: learned unified three-term model
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ours: learned unified three-term model
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ours: learned unified three-term model
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ours: learned unified three-term model
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ours: learned unified three-term model
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Diagnostic: development-only time-minimum weights
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Diagnostic: development-only time-minimum weights
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Diagnostic: development-only time-minimum weights
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Diagnostic: development-only time-minimum weights
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Diagnostic: development-only time-minimum weights
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Diagnostic: development-only time-minimum weights
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Diagnostic: development-only time-minimum weights
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Diagnostic: development-only time-minimum weights
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Diagnostic: development-only time-minimum weights
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Diagnostic: development-only time-minimum weights
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Diagnostic: development-only time-minimum weights
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Diagnostic: development-only time-minimum weights
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Diagnostic: development-only time-minimum weights
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Diagnostic: development-only time-minimum weights
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Diagnostic: development-only time-minimum weights
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Diagnostic: development-only time-minimum weights
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Diagnostic: development-only time-minimum weights
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Diagnostic: development-only time-minimum weights
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Diagnostic: development-only time-minimum weights
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Diagnostic: development-only time-minimum weights
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Diagnostic: development-only time-minimum weights
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Reference: equal weights
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Reference: equal weights
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Reference: equal weights
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Reference: equal weights
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Reference: equal weights
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Reference: equal weights
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Reference: equal weights
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Reference: equal weights
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Reference: equal weights
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Reference: equal weights
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Reference: equal weights
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Reference: equal weights
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Reference: equal weights
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Reference: equal weights
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Reference: equal weights
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Reference: equal weights
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Reference: equal weights
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Reference: equal weights
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Reference: equal weights
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Reference: equal weights
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Reference: equal weights
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Ablation: terms 2+3 (without movement)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: terms 2+3 (without movement)
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Ablation: terms 2+3 (without movement)
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Ablation: terms 2+3 (without movement)
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ablation: terms 2+3 (without movement)
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ablation: terms 2+3 (without movement)
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Ablation: terms 2+3 (without movement)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: terms 2+3 (without movement)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: terms 2+3 (without movement)
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Ablation: terms 2+3 (without movement)
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Ablation: terms 2+3 (without movement)
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Ablation: terms 2+3 (without movement)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.15,0.41863399487520847,37.15,37.15,1.0,1,Ablation: terms 2+3 (without movement)
+54,3559242705778577920,low,balanced,CXX,IMI,48.9,2.1018147009503623,48.9,48.9,1.0,1,Ablation: terms 2+3 (without movement)
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ablation: terms 2+3 (without movement)
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Ablation: terms 2+3 (without movement)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: terms 2+3 (without movement)
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ablation: terms 2+3 (without movement)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: terms 2+3 (without movement)
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ablation: terms 2+3 (without movement)
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ablation: terms 2+3 (without movement)
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.15,0.41863399487520847,37.15,37.15,1.0,1,Ablation: terms 1+3 (without occupancy)
+54,3559242705778577920,low,balanced,CXX,IMI,48.9,2.1018147009503623,48.9,48.9,1.0,1,Ablation: terms 1+3 (without occupancy)
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Ablation: terms 1+3 (without occupancy)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ablation: terms 1+3 (without occupancy)
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ablation: terms 1+3 (without occupancy)
+41,5484639558676924416,medium,balanced,XCX,MII,147.9,7.530606815064554,147.9,147.9,1.0,1,Ablation: terms 1+2 (without context)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: terms 1+2 (without context)
+43,1871839060348911616,medium,balanced,XCC,IIM,83.65,0.4802245113397909,83.65,83.65,1.0,1,Ablation: terms 1+2 (without context)
+44,3896856860321468416,medium,balanced,XXC,IIM,148.15,7.280606815064555,148.15,148.15,1.0,1,Ablation: terms 1+2 (without context)
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ablation: terms 1+2 (without context)
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ablation: terms 1+2 (without context)
+47,978658845252401152,medium,up_peak,XXC,MIM,136.4,8.130606815064555,136.4,136.4,1.0,1,Ablation: terms 1+2 (without context)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: terms 1+2 (without context)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: terms 1+2 (without context)
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Ablation: terms 1+2 (without context)
+51,157584198817002272,low,balanced,CXX,MMM,86.65,10.480606815064588,86.65,86.65,1.0,1,Ablation: terms 1+2 (without context)
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Ablation: terms 1+2 (without context)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Ablation: terms 1+2 (without context)
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Ablation: terms 1+2 (without context)
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ablation: terms 1+2 (without context)
+56,5291476941720556544,high,balanced,XXX,MMI,171.65,11.98060681506461,171.65,171.65,1.0,1,Ablation: terms 1+2 (without context)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: terms 1+2 (without context)
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ablation: terms 1+2 (without context)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: terms 1+2 (without context)
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ablation: terms 1+2 (without context)
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ablation: terms 1+2 (without context)
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Ablation: term 1 only (movement)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: term 1 only (movement)
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Ablation: term 1 only (movement)
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Ablation: term 1 only (movement)
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ablation: term 1 only (movement)
+46,2572862125792747520,low,down_peak,XCX,IMM,115.9,0.27237621342537754,115.9,115.9,1.0,1,Ablation: term 1 only (movement)
+47,978658845252401152,medium,up_peak,XXC,MIM,136.4,8.130606815064555,136.4,136.4,1.0,1,Ablation: term 1 only (movement)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: term 1 only (movement)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: term 1 only (movement)
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Ablation: term 1 only (movement)
+51,157584198817002272,low,balanced,CXX,MMM,86.65,10.480606815064588,86.65,86.65,1.0,1,Ablation: term 1 only (movement)
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Ablation: term 1 only (movement)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Ablation: term 1 only (movement)
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Ablation: term 1 only (movement)
+55,3443877142688242176,low,down_peak,CCX,IIM,164.15,21.678458126920294,164.15,164.15,1.0,1,Ablation: term 1 only (movement)
+56,5291476941720556544,high,balanced,XXX,MMI,171.65,11.98060681506461,171.65,171.65,1.0,1,Ablation: term 1 only (movement)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: term 1 only (movement)
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ablation: term 1 only (movement)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: term 1 only (movement)
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ablation: term 1 only (movement)
+61,2160279065455020032,high,down_peak,XCX,MMI,126.9,19.072376213425514,126.9,126.9,1.0,1,Ablation: term 1 only (movement)
+41,5484639558676924416,medium,balanced,XCX,MII,71.15,8.139815665927367,71.15,71.15,1.0,1,Ablation: term 2 only (occupancy)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: term 2 only (occupancy)
+43,1871839060348911616,medium,balanced,XCC,IIM,83.65,0.4802245113397909,83.65,83.65,1.0,1,Ablation: term 2 only (occupancy)
+44,3896856860321468416,medium,balanced,XXC,IIM,148.15,7.280606815064555,148.15,148.15,1.0,1,Ablation: term 2 only (occupancy)
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Ablation: term 2 only (occupancy)
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ablation: term 2 only (occupancy)
+47,978658845252401152,medium,up_peak,XXC,MIM,136.4,8.130606815064555,136.4,136.4,1.0,1,Ablation: term 2 only (occupancy)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: term 2 only (occupancy)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: term 2 only (occupancy)
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Ablation: term 2 only (occupancy)
+51,157584198817002272,low,balanced,CXX,MMM,86.65,10.480606815064588,86.65,86.65,1.0,1,Ablation: term 2 only (occupancy)
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Ablation: term 2 only (occupancy)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Ablation: term 2 only (occupancy)
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Ablation: term 2 only (occupancy)
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ablation: term 2 only (occupancy)
+56,5291476941720556544,high,balanced,XXX,MMI,171.65,11.98060681506461,171.65,171.65,1.0,1,Ablation: term 2 only (occupancy)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: term 2 only (occupancy)
+58,7916289099411238912,low,balanced,CCX,IMM,71.15,0.0,71.15,71.15,1.0,1,Ablation: term 2 only (occupancy)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: term 2 only (occupancy)
+60,8956615520208242688,medium,balanced,CXC,MMI,161.9,22.792802357733915,161.9,161.9,1.0,1,Ablation: term 2 only (occupancy)
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ablation: term 2 only (occupancy)
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Ablation: term 3 only (context)
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Ablation: term 3 only (context)
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Ablation: term 3 only (context)
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Ablation: term 3 only (context)
+45,2021639038604881920,high,balanced,XXX,MII,158.15,0.6518147009503616,158.15,158.15,1.0,1,Ablation: term 3 only (context)
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Ablation: term 3 only (context)
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Ablation: term 3 only (context)
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Ablation: term 3 only (context)
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Ablation: term 3 only (context)
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Ablation: term 3 only (context)
+51,157584198817002272,low,balanced,CXX,MMM,46.9,1.6685616717611609,46.9,46.9,1.0,1,Ablation: term 3 only (context)
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Ablation: term 3 only (context)
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.15,0.41863399487520847,37.15,37.15,1.0,1,Ablation: term 3 only (context)
+54,3559242705778577920,low,balanced,CXX,IMI,48.9,2.1018147009503623,48.9,48.9,1.0,1,Ablation: term 3 only (context)
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Ablation: term 3 only (context)
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Ablation: term 3 only (context)
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Ablation: term 3 only (context)
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Ablation: term 3 only (context)
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Ablation: term 3 only (context)
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Ablation: term 3 only (context)
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Ablation: term 3 only (context)
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Baseline: minimax of three terms
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Baseline: minimax of three terms
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Baseline: minimax of three terms
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Baseline: minimax of three terms
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Baseline: minimax of three terms
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Baseline: minimax of three terms
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Baseline: minimax of three terms
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Baseline: minimax of three terms
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Baseline: minimax of three terms
+50,2965110548238137344,low,down_peak,CCX,IMI,60.15,1.3223762134253785,60.15,60.15,1.0,1,Baseline: minimax of three terms
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Baseline: minimax of three terms
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Baseline: minimax of three terms
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Baseline: minimax of three terms
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Baseline: minimax of three terms
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Baseline: minimax of three terms
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Baseline: minimax of three terms
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Baseline: minimax of three terms
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Baseline: minimax of three terms
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Baseline: minimax of three terms
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Baseline: minimax of three terms
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Baseline: minimax of three terms
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Baseline: nearest elevator door
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Baseline: nearest elevator door
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Baseline: nearest elevator door
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Baseline: nearest elevator door
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Baseline: nearest elevator door
+46,2572862125792747520,low,down_peak,XCX,IMM,115.9,0.27237621342537754,115.9,115.9,1.0,1,Baseline: nearest elevator door
+47,978658845252401152,medium,up_peak,XXC,MIM,136.4,8.130606815064555,136.4,136.4,1.0,1,Baseline: nearest elevator door
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Baseline: nearest elevator door
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Baseline: nearest elevator door
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Baseline: nearest elevator door
+51,157584198817002272,low,balanced,CXX,MMM,86.65,10.480606815064588,86.65,86.65,1.0,1,Baseline: nearest elevator door
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Baseline: nearest elevator door
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Baseline: nearest elevator door
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Baseline: nearest elevator door
+55,3443877142688242176,low,down_peak,CCX,IIM,164.15,21.678458126920294,164.15,164.15,1.0,1,Baseline: nearest elevator door
+56,5291476941720556544,high,balanced,XXX,MMI,171.65,11.98060681506461,171.65,171.65,1.0,1,Baseline: nearest elevator door
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Baseline: nearest elevator door
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Baseline: nearest elevator door
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Baseline: nearest elevator door
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Baseline: nearest elevator door
+61,2160279065455020032,high,down_peak,XCX,MMI,126.9,19.072376213425514,126.9,126.9,1.0,1,Baseline: nearest elevator door
+41,5484639558676924416,medium,balanced,XCX,MII,71.15,8.139815665927367,71.15,71.15,1.0,1,Baseline: shortest visible queue
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Baseline: shortest visible queue
+43,1871839060348911616,medium,balanced,XCC,IIM,83.65,0.4802245113397909,83.65,83.65,1.0,1,Baseline: shortest visible queue
+44,3896856860321468416,medium,balanced,XXC,IIM,148.15,7.280606815064555,148.15,148.15,1.0,1,Baseline: shortest visible queue
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Baseline: shortest visible queue
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Baseline: shortest visible queue
+47,978658845252401152,medium,up_peak,XXC,MIM,136.4,8.130606815064555,136.4,136.4,1.0,1,Baseline: shortest visible queue
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Baseline: shortest visible queue
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Baseline: shortest visible queue
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Baseline: shortest visible queue
+51,157584198817002272,low,balanced,CXX,MMM,86.65,10.480606815064588,86.65,86.65,1.0,1,Baseline: shortest visible queue
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Baseline: shortest visible queue
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.9,1.972376213425379,37.9,37.9,1.0,1,Baseline: shortest visible queue
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Baseline: shortest visible queue
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Baseline: shortest visible queue
+56,5291476941720556544,high,balanced,XXX,MMI,171.65,11.98060681506461,171.65,171.65,1.0,1,Baseline: shortest visible queue
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Baseline: shortest visible queue
+58,7916289099411238912,low,balanced,CCX,IMM,71.15,0.0,71.15,71.15,1.0,1,Baseline: shortest visible queue
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Baseline: shortest visible queue
+60,8956615520208242688,medium,balanced,CXC,MMI,161.9,22.792802357733915,161.9,161.9,1.0,1,Baseline: shortest visible queue
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Baseline: shortest visible queue
+41,5484639558676924416,medium,balanced,XCX,MII,71.15,8.139815665927367,71.15,71.15,1.0,1,Baseline: nearest car floor
+42,1291144995506855936,low,down_peak,XXC,MIM,141.4,19.595461833658526,141.4,141.4,1.0,1,Baseline: nearest car floor
+43,1871839060348911616,medium,balanced,XCC,IIM,47.4,0.49280235773373177,47.4,47.4,1.0,1,Baseline: nearest car floor
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Baseline: nearest car floor
+45,2021639038604881920,high,balanced,XXX,MII,158.15,0.6518147009503616,158.15,158.15,1.0,1,Baseline: nearest car floor
+46,2572862125792747520,low,down_peak,XCX,IMM,115.9,0.27237621342537754,115.9,115.9,1.0,1,Baseline: nearest car floor
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Baseline: nearest car floor
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Baseline: nearest car floor
+49,7272826129640570880,medium,up_peak,CCC,IMI,45.4,2.7723762134253764,45.4,45.4,1.0,1,Baseline: nearest car floor
+50,2965110548238137344,low,down_peak,CCX,IMI,151.65,0.49280235773373177,151.65,151.65,1.0,1,Baseline: nearest car floor
+51,157584198817002272,low,balanced,CXX,MMM,143.65,10.780606815064592,143.65,143.65,1.0,1,Baseline: nearest car floor
+52,3728654584361583104,high,balanced,CXX,MIM,126.15,13.292802357733782,126.15,126.15,1.0,1,Baseline: nearest car floor
+53,4545495422368483328,medium,up_peak,CXC,MMM,181.9,30.272376213425673,181.9,181.9,1.0,1,Baseline: nearest car floor
+54,3559242705778577920,low,balanced,CXX,IMI,89.4,6.299999999999986,89.4,89.4,1.0,1,Baseline: nearest car floor
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Baseline: nearest car floor
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Baseline: nearest car floor
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Baseline: nearest car floor
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Baseline: nearest car floor
+59,6801933513999333376,low,up_peak,XCC,MII,65.65,2.322376213425378,65.65,65.65,1.0,1,Baseline: nearest car floor
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Baseline: nearest car floor
+61,2160279065455020032,high,down_peak,XCX,MMI,122.65,18.051136361736077,122.65,122.65,1.0,1,Baseline: nearest car floor
+41,5484639558676924416,medium,balanced,XCX,MII,87.90000000000002,4.9949761368951044,147.9,87.90000000000002,1.0,20,Baseline: random choice
+42,1291144995506855936,low,down_peak,XXC,MIM,116.00000000000003,14.605630939892379,187.15,116.00000000000003,1.0,20,Baseline: random choice
+43,1871839060348911616,medium,balanced,XCC,IIM,59.83750000000001,0.6377712191761553,83.65,59.83750000000001,1.0,20,Baseline: random choice
+44,3896856860321468416,medium,balanced,XXC,IIM,118.70000000000002,10.383837643410544,148.15,118.70000000000002,1.0,20,Baseline: random choice
+45,2021639038604881920,high,balanced,XXX,MII,155.8,2.1821966884755843,158.15,155.8,1.0,20,Baseline: random choice
+46,2572862125792747520,low,down_peak,XCX,IMM,71.20000000000002,3.707923615864876,115.9,71.20000000000002,1.0,20,Baseline: random choice
+47,978658845252401152,medium,up_peak,XXC,MIM,115.35000000000002,10.265598774252767,173.4,115.35000000000002,1.0,20,Baseline: random choice
+48,1444409845958512640,medium,up_peak,CCC,IMM,63.987500000000026,2.265229534389447,91.9,63.987500000000026,1.0,20,Baseline: random choice
+49,7272826129640570880,medium,up_peak,CCC,IMI,43.37499999999999,1.7212535478603272,51.4,43.37499999999999,1.0,20,Baseline: random choice
+50,2965110548238137344,low,down_peak,CCX,IMI,70.35000000000002,1.2818115180921241,151.65,70.35000000000002,1.0,20,Baseline: random choice
+51,157584198817002272,low,balanced,CXX,MMM,87.85000000000002,7.0457887577432174,143.65,87.85000000000002,1.0,20,Baseline: random choice
+52,3728654584361583104,high,balanced,CXX,MIM,140.32500000000002,17.81924218624073,201.9,140.32500000000002,1.0,20,Baseline: random choice
+53,4545495422368483328,medium,up_peak,CXC,MMM,73.52500000000002,8.270505104150368,181.9,73.52500000000002,1.0,20,Baseline: random choice
+54,3559242705778577920,low,balanced,CXX,IMI,86.40000000000002,4.434998659947025,140.15,86.40000000000002,1.0,20,Baseline: random choice
+55,3443877142688242176,low,down_peak,CCX,IIM,134.07500000000002,8.832823258746357,212.65,134.07500000000002,1.0,20,Baseline: random choice
+56,5291476941720556544,high,balanced,XXX,MMI,142.425,10.700095529238768,171.65,142.425,1.0,20,Baseline: random choice
+57,3257006471068318720,low,balanced,XXX,MMM,119.40000000000002,17.843159454842706,125.4,119.40000000000002,1.0,20,Baseline: random choice
+58,7916289099411238912,low,balanced,CCX,IMM,69.40000000000002,0.32447524268507577,141.15,69.40000000000002,1.0,20,Baseline: random choice
+59,6801933513999333376,low,up_peak,XCC,MII,66.16250000000002,5.350693041579579,99.9,66.16250000000002,1.0,20,Baseline: random choice
+60,8956615520208242688,medium,balanced,CXC,MMI,101.62500000000003,9.545530151942021,161.9,101.62500000000003,1.0,20,Baseline: random choice
+61,2160279065455020032,high,down_peak,XCX,MMI,97.73750000000003,13.351070108626676,126.9,97.73750000000003,1.0,20,Baseline: random choice
+41,5484639558676924416,medium,balanced,XCX,MII,40.15,1.6928023577337288,40.15,40.15,1.0,1,Lower bound: full-information one-step oracle
+42,1291144995506855936,low,down_peak,XXC,MIM,36.15,1.6723762134253788,36.15,36.15,1.0,1,Lower bound: full-information one-step oracle
+43,1871839060348911616,medium,balanced,XCC,IIM,39.15,1.092802357733731,39.15,39.15,1.0,1,Lower bound: full-information one-step oracle
+44,3896856860321468416,medium,balanced,XXC,IIM,53.15,0.9928023577337312,53.15,53.15,1.0,1,Lower bound: full-information one-step oracle
+45,2021639038604881920,high,balanced,XXX,MII,153.15,0.0,153.15,153.15,1.0,1,Lower bound: full-information one-step oracle
+46,2572862125792747520,low,down_peak,XCX,IMM,41.4,1.042802357733731,41.4,41.4,1.0,1,Lower bound: full-information one-step oracle
+47,978658845252401152,medium,up_peak,XXC,MIM,51.4,0.2223762134253775,51.4,51.4,1.0,1,Lower bound: full-information one-step oracle
+48,1444409845958512640,medium,up_peak,CCC,IMM,48.15,0.6428023577337316,48.15,48.15,1.0,1,Lower bound: full-information one-step oracle
+49,7272826129640570880,medium,up_peak,CCC,IMI,36.9,0.8723762134253781,36.9,36.9,1.0,1,Lower bound: full-information one-step oracle
+50,2965110548238137344,low,down_peak,CCX,IMI,42.15,1.6009319374366557,42.15,42.15,1.0,1,Lower bound: full-information one-step oracle
+51,157584198817002272,low,balanced,CXX,MMM,46.9,1.6685616717611609,46.9,46.9,1.0,1,Lower bound: full-information one-step oracle
+52,3728654584361583104,high,balanced,CXX,MIM,61.65,0.9185616717611633,61.65,61.65,1.0,1,Lower bound: full-information one-step oracle
+53,4545495422368483328,medium,up_peak,CXC,MMM,37.15,0.41863399487520847,37.15,37.15,1.0,1,Lower bound: full-information one-step oracle
+54,3559242705778577920,low,balanced,CXX,IMI,48.9,2.1018147009503623,48.9,48.9,1.0,1,Lower bound: full-information one-step oracle
+55,3443877142688242176,low,down_peak,CCX,IIM,36.65,0.3806068150645727,36.65,36.65,1.0,1,Lower bound: full-information one-step oracle
+56,5291476941720556544,high,balanced,XXX,MMI,110.9,2.180606815064573,110.9,110.9,1.0,1,Lower bound: full-information one-step oracle
+57,3257006471068318720,low,balanced,XXX,MMM,112.4,14.08060681506464,112.4,112.4,1.0,1,Lower bound: full-information one-step oracle
+58,7916289099411238912,low,balanced,CCX,IMM,39.65,0.0,39.65,39.65,1.0,1,Lower bound: full-information one-step oracle
+59,6801933513999333376,low,up_peak,XCC,MII,40.15,1.1784581269201209,40.15,40.15,1.0,1,Lower bound: full-information one-step oracle
+60,8956615520208242688,medium,balanced,CXC,MMI,54.4,1.892802357733728,54.4,54.4,1.0,1,Lower bound: full-information one-step oracle
+61,2160279065455020032,high,down_peak,XCX,MMI,34.65,1.1928023577337306,34.65,34.65,1.0,1,Lower bound: full-information one-step oracle

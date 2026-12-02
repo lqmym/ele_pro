@@ -1,0 +1,2 @@
+reference,method,delta_ndcg_at_3,delta_ndcg_at_3_ci_low,delta_ndcg_at_3_ci_high,delta_choice_regret,delta_choice_regret_ci_low,delta_choice_regret_ci_high,delta_top1_accuracy,delta_top1_accuracy_ci_low,delta_top1_accuracy_ci_high
+Learned station weights,Equal weights,0.05179962860217819,-0.030211914094011704,0.135056421937122,-0.08321933424532608,-0.17461403165917538,0.0,0.2857142857142857,0.0,0.5714285714285714

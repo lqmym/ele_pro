@@ -1,0 +1,81 @@
+repeat,training_fraction,training_groups,training_scenarios,test_groups,test_scenarios,method_key,method,ndcg_at_3,top1_accuracy,choice_regret
+0,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8511525953498551,0.625,0.13235294117647062
+0,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.9076196434811291,0.8125,0.06512910396716828
+0,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.9250166869992096,0.8125,0.06512910396716828
+0,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.8856481259244688,0.625,0.13235294117647062
+0,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9093967244847858,0.8125,0.06512910396716828
+0,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.91256627703084,0.8125,0.06512910396716828
+0,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9250166869992096,0.8125,0.06512910396716828
+0,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9173620007785311,0.8125,0.06512910396716828
+1,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8885195200184884,0.75,0.019918287082274777
+1,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.9231334159265346,0.6875,0.02650173441469613
+1,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.8885195200184884,0.75,0.019918287082274777
+1,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.8975819249735396,0.75,0.036847151651358226
+1,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9239379984618113,0.75,0.019918287082274777
+1,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9399447129880514,0.75,0.019918287082274777
+1,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9239379984618113,0.75,0.019918287082274777
+1,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9244566064040962,0.6875,0.02650173441469613
+2,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8844686978072196,0.6875,0.06053351573187416
+2,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.871843270584105,0.8125,0.04170229138166895
+2,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.8901530082146897,0.6875,0.07177667578659372
+2,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.8854728033510475,0.6875,0.07177667578659372
+2,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9046378473599775,0.75,0.05478368673050618
+2,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9243439851078639,0.875,0.024709302325581405
+2,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9046378473599775,0.75,0.05478368673050618
+2,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9199414524904727,0.875,0.024709302325581405
+3,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8728367045943025,0.5625,0.128609292554231
+3,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.8919357818945499,0.6875,0.05308489674939746
+3,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.8879404186923725,0.6875,0.05308489674939746
+3,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.9234974296267925,0.8125,0.01846479871018175
+3,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9270736251489947,0.8125,0.01846479871018175
+3,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.8970210818671008,0.6875,0.05308489674939746
+3,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9270736251489947,0.8125,0.01846479871018175
+3,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.928446523473079,0.8125,0.01846479871018175
+4,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.9661845202669529,0.9375,0.014534883720930244
+4,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.9515282484839948,0.9375,0.014534883720930244
+4,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.9314160906270924,0.8125,0.07883036935704517
+4,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.9126828140232793,0.8125,0.043690150478796194
+4,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9612794457517781,0.9375,0.014534883720930244
+4,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9630225449497131,0.9375,0.014534883720930244
+4,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9612794457517781,0.9375,0.014534883720930244
+4,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9490667751029325,0.8125,0.043690150478796194
+5,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.9290454885720874,0.875,0.028620896032831737
+5,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.8938447332206588,0.6875,0.07540327177382583
+5,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.9415369284966032,0.875,0.028620896032831737
+5,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.893017198978598,0.6875,0.08028385772913818
+5,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9290454885720874,0.875,0.028620896032831737
+5,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9250121038360242,0.8125,0.040783173734610136
+5,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9559807376857448,0.9375,0.01162790697674419
+5,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9095664975269162,0.8125,0.040783173734610136
+6,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8049320486939189,0.6875,0.08793604651162791
+6,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.7984518668969638,0.6875,0.10569852941176472
+6,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.8420498765656734,0.5625,0.12512824897400823
+6,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.8184319159726301,0.4375,0.18040355677154585
+6,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9083743532101543,0.75,0.07094305745554036
+6,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.8592666546967894,0.5625,0.12512824897400823
+6,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9083743532101543,0.75,0.07094305745554036
+6,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9019094567351409,0.625,0.10009832421340631
+7,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.9675648305510962,1.0,0.0
+7,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.8305489835746647,0.375,0.13565891472868222
+7,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.9345372295103362,0.75,0.05015959872321024
+7,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.9557805122303552,0.875,0.029155266757865946
+7,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9446905473299734,0.875,0.015539500683994536
+7,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9417132725990238,0.875,0.015539500683994536
+7,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9446905473299734,0.875,0.015539500683994536
+7,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9607891875710971,0.875,0.015539500683994536
+8,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.9449444221955139,0.8125,0.037961696306429565
+8,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.8676205827881914,0.5625,0.09131326949384408
+8,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.9182993686565228,0.625,0.03819681942544462
+8,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.9369545323691972,0.6875,0.04852086183310536
+8,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9449444221955139,0.8125,0.037961696306429565
+8,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9033896624178646,0.6875,0.04852086183310536
+8,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9449444221955139,0.8125,0.037961696306429565
+8,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.8949482978278713,0.8125,0.037961696306429565
+9,0.1,3,6,8,16,ours_three_term,Ours: unified three-term formula,0.8410112825031436,0.625,0.11300566738323238
+9,0.1,3,6,8,16,learning_ltr,Pairwise learning-to-rank,0.9448224977627968,0.75,0.01594256888802033
+9,0.2,6,12,8,16,ours_three_term,Ours: unified three-term formula,0.890864402570743,0.625,0.03753114617940201
+9,0.2,6,12,8,16,learning_ltr,Pairwise learning-to-rank,0.868456668964615,0.625,0.09808603674027751
+9,0.5,15,30,8,16,ours_three_term,Ours: unified three-term formula,0.9229919916811797,0.75,0.03545778776626931
+9,0.5,15,30,8,16,learning_ltr,Pairwise learning-to-rank,0.9142568741259911,0.75,0.01594256888802033
+9,1.0,30,60,8,16,ours_three_term,Ours: unified three-term formula,0.9229919916811797,0.75,0.03545778776626931
+9,1.0,30,60,8,16,learning_ltr,Pairwise learning-to-rank,0.9136940960293157,0.875,0.005383403361344538

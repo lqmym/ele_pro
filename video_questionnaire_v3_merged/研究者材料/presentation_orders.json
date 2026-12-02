@@ -1,0 +1,1946 @@
+{
+  "A1": [
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q01_ABC.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.866666666666667,
+          "pause_s": 12.066666666666666,
+          "end_s": 13.866666666666667
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 13.866666666666667,
+          "action_start_s": 15.866666666666667,
+          "action_end_s": 25.733333333333334,
+          "pause_s": 25.933333333333334,
+          "end_s": 27.733333333333334
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 27.733333333333334,
+          "action_start_s": 29.733333333333334,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/Q03_BCA.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.933333333333334,
+          "pause_s": 8.133333333333333,
+          "end_s": 9.933333333333334
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.933333333333334,
+          "action_start_s": 11.933333333333334,
+          "action_end_s": 20.533333333333335,
+          "pause_s": 20.733333333333334,
+          "end_s": 22.533333333333335
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 22.533333333333335,
+          "action_start_s": 24.533333333333335,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P01_CAB.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 8.066666666666666,
+          "pause_s": 8.266666666666667,
+          "end_s": 10.066666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 10.066666666666666,
+          "action_start_s": 12.066666666666666,
+          "action_end_s": 19.533333333333335,
+          "pause_s": 19.733333333333334,
+          "end_s": 21.533333333333335
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.533333333333335,
+          "action_start_s": 23.533333333333335,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/P03_ABC.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/P01_ACB.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 19.533333333333335,
+          "pause_s": 19.733333333333334,
+          "end_s": 21.533333333333335
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.533333333333335,
+          "action_start_s": 23.533333333333335,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P03_CBA.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/Q01_BAC.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.866666666666667,
+          "pause_s": 12.066666666666666,
+          "end_s": 13.866666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 13.866666666666667,
+          "action_start_s": 15.866666666666667,
+          "action_end_s": 25.733333333333334,
+          "pause_s": 25.933333333333334,
+          "end_s": 27.733333333333334
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 27.733333333333334,
+          "action_start_s": 29.733333333333334,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q03_ACB.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.2,
+          "pause_s": 7.4,
+          "end_s": 9.2
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.2,
+          "action_start_s": 11.2,
+          "action_end_s": 19.8,
+          "pause_s": 20.0,
+          "end_s": 21.8
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.8,
+          "action_start_s": 23.8,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    }
+  ],
+  "A3": [
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/Q01_BAC.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.866666666666667,
+          "pause_s": 12.066666666666666,
+          "end_s": 13.866666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 13.866666666666667,
+          "action_start_s": 15.866666666666667,
+          "action_end_s": 25.733333333333334,
+          "pause_s": 25.933333333333334,
+          "end_s": 27.733333333333334
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 27.733333333333334,
+          "action_start_s": 29.733333333333334,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q03_ACB.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.2,
+          "pause_s": 7.4,
+          "end_s": 9.2
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.2,
+          "action_start_s": 11.2,
+          "action_end_s": 19.8,
+          "pause_s": 20.0,
+          "end_s": 21.8
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.8,
+          "action_start_s": 23.8,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P01_CBA.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 8.066666666666666,
+          "pause_s": 8.266666666666667,
+          "end_s": 10.066666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 10.066666666666666,
+          "action_start_s": 12.066666666666666,
+          "action_end_s": 18.133333333333333,
+          "pause_s": 18.333333333333332,
+          "end_s": 20.133333333333333
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 20.133333333333333,
+          "action_start_s": 22.133333333333333,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/P03_BAC.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    }
+  ],
+  "A4": [
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/P03_BCA.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P01_CAB.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 8.066666666666666,
+          "pause_s": 8.266666666666667,
+          "end_s": 10.066666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 10.066666666666666,
+          "action_start_s": 12.066666666666666,
+          "action_end_s": 19.533333333333335,
+          "pause_s": 19.733333333333334,
+          "end_s": 21.533333333333335
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.533333333333335,
+          "action_start_s": 23.533333333333335,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q03_ABC.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.2,
+          "pause_s": 7.4,
+          "end_s": 9.2
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 9.2,
+          "action_start_s": 11.2,
+          "action_end_s": 17.133333333333333,
+          "pause_s": 17.333333333333332,
+          "end_s": 19.133333333333333
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 19.133333333333333,
+          "action_start_s": 21.133333333333333,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/Q01_BCA.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.866666666666667,
+          "pause_s": 12.066666666666666,
+          "end_s": 13.866666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 13.866666666666667,
+          "action_start_s": 15.866666666666667,
+          "action_end_s": 21.4,
+          "pause_s": 21.6,
+          "end_s": 23.4
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 23.4,
+          "action_start_s": 25.4,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    }
+  ],
+  "A5": [
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/Q03_CAB.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 10.6,
+          "pause_s": 10.8,
+          "end_s": 12.6
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 12.6,
+          "action_start_s": 14.6,
+          "action_end_s": 19.8,
+          "pause_s": 20.0,
+          "end_s": 21.8
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.8,
+          "action_start_s": 23.8,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q01_ABC.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.866666666666667,
+          "pause_s": 12.066666666666666,
+          "end_s": 13.866666666666667
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 13.866666666666667,
+          "action_start_s": 15.866666666666667,
+          "action_end_s": 25.733333333333334,
+          "pause_s": 25.933333333333334,
+          "end_s": 27.733333333333334
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 27.733333333333334,
+          "action_start_s": 29.733333333333334,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/P03_BCA.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P01_CAB.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 8.066666666666666,
+          "pause_s": 8.266666666666667,
+          "end_s": 10.066666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 10.066666666666666,
+          "action_start_s": 12.066666666666666,
+          "action_end_s": 19.533333333333335,
+          "pause_s": 19.733333333333334,
+          "end_s": 21.533333333333335
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.533333333333335,
+          "action_start_s": 23.533333333333335,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    }
+  ],
+  "A6": [
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P03_CBA.mp4",
+      "duration_s": 43.8,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 12.6,
+          "pause_s": 12.8,
+          "end_s": 14.6
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 14.6,
+          "action_start_s": 16.6,
+          "action_end_s": 27.2,
+          "pause_s": 27.4,
+          "end_s": 29.2
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 29.2,
+          "action_start_s": 31.2,
+          "action_end_s": 41.8,
+          "pause_s": 42.0,
+          "end_s": 43.8
+        }
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/P01_BAC.mp4",
+      "duration_s": 31.6,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 8.066666666666666,
+          "pause_s": 8.266666666666667,
+          "end_s": 10.066666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 10.066666666666666,
+          "action_start_s": 12.066666666666666,
+          "action_end_s": 19.533333333333335,
+          "pause_s": 19.733333333333334,
+          "end_s": 21.533333333333335
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 21.533333333333335,
+          "action_start_s": 23.533333333333335,
+          "action_end_s": 29.6,
+          "pause_s": 29.8,
+          "end_s": 31.6
+        }
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q03_ACB.mp4",
+      "duration_s": 31.733333333333334,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.2,
+          "pause_s": 7.4,
+          "end_s": 9.2
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.2,
+          "action_start_s": 11.2,
+          "action_end_s": 19.8,
+          "pause_s": 20.0,
+          "end_s": 21.8
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 21.8,
+          "action_start_s": 23.8,
+          "action_end_s": 29.733333333333334,
+          "pause_s": 29.933333333333334,
+          "end_s": 31.733333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/Q01_CBA.mp4",
+      "duration_s": 37.266666666666666,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.533333333333333,
+          "pause_s": 7.733333333333333,
+          "end_s": 9.533333333333333
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 9.533333333333333,
+          "action_start_s": 11.533333333333333,
+          "action_end_s": 21.4,
+          "pause_s": 21.6,
+          "end_s": 23.4
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 23.4,
+          "action_start_s": 25.4,
+          "action_end_s": 35.266666666666666,
+          "pause_s": 35.46666666666667,
+          "end_s": 37.266666666666666
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q02_ABC.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.933333333333334,
+          "pause_s": 8.133333333333333,
+          "end_s": 9.933333333333334
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 9.933333333333334,
+          "action_start_s": 11.933333333333334,
+          "action_end_s": 20.6,
+          "pause_s": 20.8,
+          "end_s": 22.6
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 22.6,
+          "action_start_s": 24.6,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/Q04_BCA.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.266666666666667,
+          "pause_s": 7.466666666666667,
+          "end_s": 9.266666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.266666666666667,
+          "action_start_s": 11.266666666666667,
+          "action_end_s": 20.266666666666666,
+          "pause_s": 20.466666666666665,
+          "end_s": 22.266666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 22.266666666666666,
+          "action_start_s": 24.266666666666666,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P02_CAB.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 18.466666666666665,
+          "pause_s": 18.666666666666668,
+          "end_s": 20.466666666666665
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 20.466666666666665,
+          "action_start_s": 22.466666666666665,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/P04_ABC.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/P02_ACB.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.0,
+          "pause_s": 7.2,
+          "end_s": 9.0
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.0,
+          "action_start_s": 11.0,
+          "action_end_s": 18.466666666666665,
+          "pause_s": 18.666666666666668,
+          "end_s": 20.466666666666665
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 20.466666666666665,
+          "action_start_s": 22.466666666666665,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P04_CBA.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/Q02_BAC.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 10.666666666666666,
+          "pause_s": 10.866666666666667,
+          "end_s": 12.666666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 12.666666666666666,
+          "action_start_s": 14.666666666666666,
+          "action_end_s": 20.6,
+          "pause_s": 20.8,
+          "end_s": 22.6
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 22.6,
+          "action_start_s": 24.6,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q04_ACB.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.266666666666667,
+          "pause_s": 7.466666666666667,
+          "end_s": 9.266666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.266666666666667,
+          "action_start_s": 11.266666666666667,
+          "action_end_s": 20.266666666666666,
+          "pause_s": 20.466666666666665,
+          "end_s": 22.266666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 22.266666666666666,
+          "action_start_s": 24.266666666666666,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    }
+  ],
+  "B3": [
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/Q02_BAC.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 10.666666666666666,
+          "pause_s": 10.866666666666667,
+          "end_s": 12.666666666666666
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 12.666666666666666,
+          "action_start_s": 14.666666666666666,
+          "action_end_s": 20.6,
+          "pause_s": 20.8,
+          "end_s": 22.6
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 22.6,
+          "action_start_s": 24.6,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q04_ACB.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.266666666666667,
+          "pause_s": 7.466666666666667,
+          "end_s": 9.266666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.266666666666667,
+          "action_start_s": 11.266666666666667,
+          "action_end_s": 20.266666666666666,
+          "pause_s": 20.466666666666665,
+          "end_s": 22.266666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 22.266666666666666,
+          "action_start_s": 24.266666666666666,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P02_CBA.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 20.933333333333334,
+          "pause_s": 21.133333333333333,
+          "end_s": 22.933333333333334
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 22.933333333333334,
+          "action_start_s": 24.933333333333334,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/P04_BAC.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    }
+  ],
+  "B4": [
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/P04_BCA.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P02_CAB.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 18.466666666666665,
+          "pause_s": 18.666666666666668,
+          "end_s": 20.466666666666665
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 20.466666666666665,
+          "action_start_s": 22.466666666666665,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q04_ABC.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.266666666666667,
+          "pause_s": 7.466666666666667,
+          "end_s": 9.266666666666667
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 9.266666666666667,
+          "action_start_s": 11.266666666666667,
+          "action_end_s": 16.533333333333335,
+          "pause_s": 16.733333333333334,
+          "end_s": 18.533333333333335
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 18.533333333333335,
+          "action_start_s": 20.533333333333335,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/Q02_BCA.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 10.666666666666666,
+          "pause_s": 10.866666666666667,
+          "end_s": 12.666666666666666
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 12.666666666666666,
+          "action_start_s": 14.666666666666666,
+          "action_end_s": 23.333333333333332,
+          "pause_s": 23.533333333333335,
+          "end_s": 25.333333333333332
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 25.333333333333332,
+          "action_start_s": 27.333333333333332,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    }
+  ],
+  "B5": [
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/Q04_CAB.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.0,
+          "pause_s": 11.2,
+          "end_s": 13.0
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 13.0,
+          "action_start_s": 15.0,
+          "action_end_s": 20.266666666666666,
+          "pause_s": 20.466666666666665,
+          "end_s": 22.266666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 22.266666666666666,
+          "action_start_s": 24.266666666666666,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "video_file": "videos/Q02_ABC.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.933333333333334,
+          "pause_s": 8.133333333333333,
+          "end_s": 9.933333333333334
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 9.933333333333334,
+          "action_start_s": 11.933333333333334,
+          "action_end_s": 20.6,
+          "pause_s": 20.8,
+          "end_s": 22.6
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 22.6,
+          "action_start_s": 24.6,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ],
+      "video_file": "videos/P04_BCA.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ],
+      "video_file": "videos/P02_CAB.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 18.466666666666665,
+          "pause_s": 18.666666666666668,
+          "end_s": 20.466666666666665
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 20.466666666666665,
+          "action_start_s": 22.466666666666665,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    }
+  ],
+  "B6": [
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/P04_CBA.mp4",
+      "duration_s": 40.2,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 11.4,
+          "pause_s": 11.6,
+          "end_s": 13.4
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 13.4,
+          "action_start_s": 15.4,
+          "action_end_s": 24.8,
+          "pause_s": 25.0,
+          "end_s": 26.8
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 26.8,
+          "action_start_s": 28.8,
+          "action_end_s": 38.2,
+          "pause_s": 38.4,
+          "end_s": 40.2
+        }
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ],
+      "video_file": "videos/P02_BAC.mp4",
+      "duration_s": 31.933333333333334,
+      "segments": [
+        {
+          "version": "B",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 9.466666666666667,
+          "pause_s": 9.666666666666666,
+          "end_s": 11.466666666666667
+        },
+        {
+          "version": "A",
+          "segment_number": 2,
+          "start_s": 11.466666666666667,
+          "action_start_s": 13.466666666666667,
+          "action_end_s": 18.466666666666665,
+          "pause_s": 18.666666666666668,
+          "end_s": 20.466666666666665
+        },
+        {
+          "version": "C",
+          "segment_number": 3,
+          "start_s": 20.466666666666665,
+          "action_start_s": 22.466666666666665,
+          "action_end_s": 29.933333333333334,
+          "pause_s": 30.133333333333333,
+          "end_s": 31.933333333333334
+        }
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ],
+      "video_file": "videos/Q04_ACB.mp4",
+      "duration_s": 31.533333333333335,
+      "segments": [
+        {
+          "version": "A",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 7.266666666666667,
+          "pause_s": 7.466666666666667,
+          "end_s": 9.266666666666667
+        },
+        {
+          "version": "C",
+          "segment_number": 2,
+          "start_s": 9.266666666666667,
+          "action_start_s": 11.266666666666667,
+          "action_end_s": 20.266666666666666,
+          "pause_s": 20.466666666666665,
+          "end_s": 22.266666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 3,
+          "start_s": 22.266666666666666,
+          "action_start_s": 24.266666666666666,
+          "action_end_s": 29.533333333333335,
+          "pause_s": 29.733333333333334,
+          "end_s": 31.533333333333335
+        }
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "video_file": "videos/Q02_CBA.mp4",
+      "duration_s": 35.266666666666666,
+      "segments": [
+        {
+          "version": "C",
+          "segment_number": 1,
+          "start_s": 0.0,
+          "action_start_s": 2.0,
+          "action_end_s": 10.666666666666666,
+          "pause_s": 10.866666666666667,
+          "end_s": 12.666666666666666
+        },
+        {
+          "version": "B",
+          "segment_number": 2,
+          "start_s": 12.666666666666666,
+          "action_start_s": 14.666666666666666,
+          "action_end_s": 23.333333333333332,
+          "pause_s": 23.533333333333335,
+          "end_s": 25.333333333333332
+        },
+        {
+          "version": "A",
+          "segment_number": 3,
+          "start_s": 25.333333333333332,
+          "action_start_s": 27.333333333333332,
+          "action_end_s": 33.266666666666666,
+          "pause_s": 33.46666666666667,
+          "end_s": 35.266666666666666
+        }
+      ]
+    }
+  ]
+}

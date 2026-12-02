@@ -1,0 +1,13 @@
+scene,method_key,input_dim,coefficients_min,coefficients_max,trees_min,trees_max,leaves_min,leaves_max
+queue,gradient_boosting_observable,6,,,300.0,300.0,3945.0,4068.0
+queue,lambdamart,6,,,100.0,100.0,700.0,700.0
+queue,mlp_observable,6,769.0,769.0,,,,
+queue,pairwise_ltr_observable,6,7.0,7.0,,,,
+queue,rf_observable,6,,,300.0,300.0,6725.0,7585.0
+queue,ridge_observable,6,7.0,7.0,,,,
+station,hist_gradient_boosting,7,,,300.0,300.0,2100.0,3474.0
+station,lambdamart,7,,,100.0,100.0,300.0,700.0
+station,mlp,7,145.0,801.0,,,,
+station,pairwise_ltr,7,8.0,8.0,,,,
+station,random_forest,7,,,400.0,400.0,3590.0,17492.0
+station,ridge,7,8.0,8.0,,,,

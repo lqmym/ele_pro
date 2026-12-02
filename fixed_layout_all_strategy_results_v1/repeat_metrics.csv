@@ -1,0 +1,171 @@
+repeat,method_key,method,category,mean_total_trip_time,mean_social_exposure
+0,ours_three_term,Ours: three terms,Ours,64.74166666666669,3.436771121684719
+0,without_movement,Ablation: terms 2+3,Ablation,65.64166666666668,3.4606930226691976
+0,without_occupancy,Ablation: terms 1+3,Ablation,65.04166666666669,3.4346263139909317
+0,without_context,Ablation: terms 1+2,Ablation,91.8916666666667,6.524100274117986
+0,movement_only,Term 1 only / nearest door,Single-term / heuristic,94.33333333333336,9.510083060363232
+0,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,83.85833333333336,3.811921591798647
+0,context_only,Term 3 only / min. context cost,Single-term / heuristic,72.77500000000002,4.6806764059075805
+0,minimax,Minimax of three terms,Single-term / heuristic,95.53333333333335,8.511112667146245
+0,nearest_car,Nearest car floor,Single-term / heuristic,106.07500000000003,9.609807556017461
+0,ridge_observable,Ridge: all observables,Learning baseline,61.908333333333346,3.1794401609568883
+0,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,63.80000000000002,3.4610724621264173
+0,mlp_observable,MLP: all observables,Learning baseline,64.76666666666668,3.2184578125126015
+0,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,73.30833333333335,5.261306744134392
+0,rf_terms,Random forest: three terms,Learning baseline,61.77500000000001,3.0022644551281377
+0,rf_observable,Random forest: all observables,Learning baseline,60.14166666666668,2.915409188644424
+0,random_50,Random choice (50-seed mean),Reference,94.15366666666664,8.336069563887264
+0,oracle,Full-information oracle,Reference,55.225000000000016,2.3884752108908573
+1,ours_three_term,Ours: three terms,Ours,100.60000000000004,8.626943511506267
+1,without_movement,Ablation: terms 2+3,Ablation,98.44166666666669,7.157636077015204
+1,without_occupancy,Ablation: terms 1+3,Ablation,100.60000000000004,8.626943511506267
+1,without_context,Ablation: terms 1+2,Ablation,111.5416666666667,10.419165431975594
+1,movement_only,Term 1 only / nearest door,Single-term / heuristic,110.6666666666667,10.861953831225161
+1,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,112.32500000000003,9.247802528018548
+1,context_only,Term 3 only / min. context cost,Single-term / heuristic,106.7666666666667,9.672297216073794
+1,minimax,Minimax of three terms,Single-term / heuristic,116.13333333333337,11.492880928189125
+1,nearest_car,Nearest car floor,Single-term / heuristic,123.02500000000003,12.269732979499398
+1,ridge_observable,Ridge: all observables,Learning baseline,99.4666666666667,8.790414377690613
+1,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,95.1666666666667,8.37721716300534
+1,mlp_observable,MLP: all observables,Learning baseline,95.5166666666667,8.197805242428958
+1,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,99.58333333333336,9.272518601859076
+1,rf_terms,Random forest: three terms,Learning baseline,95.94166666666668,7.896038717490106
+1,rf_observable,Random forest: all observables,Learning baseline,93.40000000000003,8.148892619182435
+1,random_50,Random choice (50-seed mean),Reference,111.56383333333336,11.05007313537263
+1,oracle,Full-information oracle,Reference,74.73333333333336,5.416196366054123
+2,ours_three_term,Ours: three terms,Ours,88.50000000000003,6.84047322516751
+2,without_movement,Ablation: terms 2+3,Ablation,94.95833333333336,7.073371293179603
+2,without_occupancy,Ablation: terms 1+3,Ablation,88.30833333333337,6.854213076589814
+2,without_context,Ablation: terms 1+2,Ablation,102.90833333333336,7.126300704627659
+2,movement_only,Term 1 only / nearest door,Single-term / heuristic,107.03333333333336,8.780976041904198
+2,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,111.70000000000003,6.955828210610849
+2,context_only,Term 3 only / min. context cost,Single-term / heuristic,93.55000000000003,6.976097253376953
+2,minimax,Minimax of three terms,Single-term / heuristic,103.15000000000003,8.832236190481899
+2,nearest_car,Nearest car floor,Single-term / heuristic,110.00833333333337,7.899921546670134
+2,ridge_observable,Ridge: all observables,Learning baseline,94.43333333333337,6.422189552915782
+2,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,85.57500000000003,5.829632808305296
+2,mlp_observable,MLP: all observables,Learning baseline,97.2916666666667,6.969762257872905
+2,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,84.94166666666668,5.90506827807898
+2,rf_terms,Random forest: three terms,Learning baseline,88.0416666666667,5.7971872606523975
+2,rf_observable,Random forest: all observables,Learning baseline,89.94166666666669,6.344899372555688
+2,random_50,Random choice (50-seed mean),Reference,106.60616666666668,8.846786464077807
+2,oracle,Full-information oracle,Reference,68.25833333333335,4.112941167748375
+3,ours_three_term,Ours: three terms,Ours,75.61666666666669,3.630944711681207
+3,without_movement,Ablation: terms 2+3,Ablation,73.04166666666669,3.7974699169348205
+3,without_occupancy,Ablation: terms 1+3,Ablation,75.42500000000001,3.644684563103512
+3,without_context,Ablation: terms 1+2,Ablation,99.02500000000003,5.919007708315686
+3,movement_only,Term 1 only / nearest door,Single-term / heuristic,106.78333333333336,6.902574302915223
+3,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,103.05000000000003,5.770202556173649
+3,context_only,Term 3 only / min. context cost,Single-term / heuristic,80.76666666666668,5.772694631118757
+3,minimax,Minimax of three terms,Single-term / heuristic,98.98333333333336,7.998225202954135
+3,nearest_car,Nearest car floor,Single-term / heuristic,108.27500000000003,10.595446650529082
+3,ridge_observable,Ridge: all observables,Learning baseline,75.00000000000001,3.5910684163245716
+3,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,77.03333333333335,4.2796273411996815
+3,mlp_observable,MLP: all observables,Learning baseline,73.00833333333335,3.197729146893498
+3,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,83.0916666666667,5.194006861401664
+3,rf_terms,Random forest: three terms,Learning baseline,75.57500000000002,4.39980258848695
+3,rf_observable,Random forest: all observables,Learning baseline,73.51666666666668,3.861664434922995
+3,random_50,Random choice (50-seed mean),Reference,101.53833333333336,8.679531549316023
+3,oracle,Full-information oracle,Reference,63.69166666666669,3.5272644275050293
+4,ours_three_term,Ours: three terms,Ours,73.59166666666668,4.543893429851872
+4,without_movement,Ablation: terms 2+3,Ablation,83.40000000000003,4.887242387582199
+4,without_occupancy,Ablation: terms 1+3,Ablation,73.89166666666668,4.541748622158085
+4,without_context,Ablation: terms 1+2,Ablation,108.2916666666667,8.65330238933721
+4,movement_only,Term 1 only / nearest door,Single-term / heuristic,100.60833333333336,9.428455744748817
+4,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,108.85833333333336,7.606038734736611
+4,context_only,Term 3 only / min. context cost,Single-term / heuristic,77.62500000000001,4.676906694985348
+4,minimax,Minimax of three terms,Single-term / heuristic,90.50000000000003,8.535836657682212
+4,nearest_car,Nearest car floor,Single-term / heuristic,103.07500000000003,8.041111171766428
+4,ridge_observable,Ridge: all observables,Learning baseline,75.21666666666668,4.61896610687103
+4,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,78.44166666666668,4.949992556355579
+4,mlp_observable,MLP: all observables,Learning baseline,80.15000000000003,5.247543939961032
+4,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,77.49166666666669,4.475920169267147
+4,rf_terms,Random forest: three terms,Learning baseline,78.65000000000002,5.637552390029983
+4,rf_observable,Random forest: all observables,Learning baseline,75.23333333333335,4.526780889682969
+4,random_50,Random choice (50-seed mean),Reference,106.0295,9.9581550149417
+4,oracle,Full-information oracle,Reference,66.45833333333334,4.94941259585037
+5,ours_three_term,Ours: three terms,Ours,74.56666666666668,4.571931453580019
+5,without_movement,Ablation: terms 2+3,Ablation,80.50833333333335,5.139880333318107
+5,without_occupancy,Ablation: terms 1+3,Ablation,67.58333333333334,4.5495559793421565
+5,without_context,Ablation: terms 1+2,Ablation,103.37500000000003,7.922571558587885
+5,movement_only,Term 1 only / nearest door,Single-term / heuristic,96.42500000000003,9.178969233197892
+5,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,103.32500000000003,7.428700817855371
+5,context_only,Term 3 only / min. context cost,Single-term / heuristic,71.81666666666668,4.597896847907967
+5,minimax,Minimax of three terms,Single-term / heuristic,89.7166666666667,8.43039492126636
+5,nearest_car,Nearest car floor,Single-term / heuristic,97.50000000000003,8.184201209214713
+5,ridge_observable,Ridge: all observables,Learning baseline,75.19166666666668,5.292368782877054
+5,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,69.64166666666668,4.709866339902082
+5,mlp_observable,MLP: all observables,Learning baseline,78.41666666666669,6.03533498523088
+5,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,73.55833333333335,4.837910393699091
+5,rf_terms,Random forest: three terms,Learning baseline,70.90833333333335,4.873762182833983
+5,rf_observable,Random forest: all observables,Learning baseline,74.53333333333335,5.242108290110646
+5,random_50,Random choice (50-seed mean),Reference,101.39166666666668,9.33597951228614
+5,oracle,Full-information oracle,Reference,61.76666666666668,3.521927014841551
+6,ours_three_term,Ours: three terms,Ours,73.45833333333334,3.1621846322433926
+6,without_movement,Ablation: terms 2+3,Ablation,74.80000000000001,3.1628915617729185
+6,without_occupancy,Ablation: terms 1+3,Ablation,73.81666666666668,3.349205276752751
+6,without_context,Ablation: terms 1+2,Ablation,99.42500000000003,9.010587225624777
+6,movement_only,Term 1 only / nearest door,Single-term / heuristic,98.95833333333336,8.196824567250557
+6,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,100.06666666666669,8.005397126691024
+6,context_only,Term 3 only / min. context cost,Single-term / heuristic,83.97500000000001,4.822319831705358
+6,minimax,Minimax of three terms,Single-term / heuristic,101.7916666666667,7.599488754883553
+6,nearest_car,Nearest car floor,Single-term / heuristic,107.75833333333337,9.342138003836924
+6,ridge_observable,Ridge: all observables,Learning baseline,79.29166666666669,4.838212275677421
+6,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,76.16666666666669,5.294612169337452
+6,mlp_observable,MLP: all observables,Learning baseline,76.41666666666669,4.85795141554076
+6,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,78.04166666666669,4.323857755661082
+6,rf_terms,Random forest: three terms,Learning baseline,79.17500000000001,5.012650306515129
+6,rf_observable,Random forest: all observables,Learning baseline,74.83333333333334,4.640472231409513
+6,random_50,Random choice (50-seed mean),Reference,98.6685,8.85642730857474
+6,oracle,Full-information oracle,Reference,63.53333333333335,3.664331920071176
+7,ours_three_term,Ours: three terms,Ours,75.2666666666667,4.707183636475934
+7,without_movement,Ablation: terms 2+3,Ablation,75.50000000000003,4.710504226351775
+7,without_occupancy,Ablation: terms 1+3,Ablation,75.2666666666667,4.707183636475934
+7,without_context,Ablation: terms 1+2,Ablation,88.30000000000003,5.980202823760673
+7,movement_only,Term 1 only / nearest door,Single-term / heuristic,99.30833333333337,9.13780608796845
+7,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,99.1166666666667,7.333388273261763
+7,context_only,Term 3 only / min. context cost,Single-term / heuristic,80.7416666666667,5.894153004966423
+7,minimax,Minimax of three terms,Single-term / heuristic,82.9666666666667,6.256077177977809
+7,nearest_car,Nearest car floor,Single-term / heuristic,100.23333333333336,8.655272799526127
+7,ridge_observable,Ridge: all observables,Learning baseline,76.60833333333336,4.589722215143253
+7,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,75.38333333333335,4.409769766613189
+7,mlp_observable,MLP: all observables,Learning baseline,72.06666666666668,4.04254586076503
+7,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,87.44166666666669,6.785680815778445
+7,rf_terms,Random forest: three terms,Learning baseline,74.95833333333334,4.27433077784951
+7,rf_observable,Random forest: all observables,Learning baseline,79.4916666666667,4.915714084257159
+7,random_50,Random choice (50-seed mean),Reference,99.80283333333333,8.902120875590583
+7,oracle,Full-information oracle,Reference,61.81666666666669,3.4293534190623656
+8,ours_three_term,Ours: three terms,Ours,67.1416666666667,3.5053212044815276
+8,without_movement,Ablation: terms 2+3,Ablation,68.22500000000004,4.198253395257078
+8,without_occupancy,Ablation: terms 1+3,Ablation,69.72500000000004,4.444888868146207
+8,without_context,Ablation: terms 1+2,Ablation,97.60833333333336,7.334449862133855
+8,movement_only,Term 1 only / nearest door,Single-term / heuristic,98.40833333333336,8.453889287834851
+8,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,97.28333333333336,6.789627478774845
+8,context_only,Term 3 only / min. context cost,Single-term / heuristic,75.78333333333336,5.982624009911818
+8,minimax,Minimax of three terms,Single-term / heuristic,88.6666666666667,7.1947074291551525
+8,nearest_car,Nearest car floor,Single-term / heuristic,100.10000000000004,10.506476728288767
+8,ridge_observable,Ridge: all observables,Learning baseline,69.57500000000002,3.763033811295715
+8,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,80.92500000000003,5.81995225507969
+8,mlp_observable,MLP: all observables,Learning baseline,70.58333333333336,3.878613057130539
+8,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,82.8916666666667,6.626540323352566
+8,rf_terms,Random forest: three terms,Learning baseline,69.4666666666667,4.478277757241745
+8,rf_observable,Random forest: all observables,Learning baseline,76.60833333333336,5.059477947067281
+8,random_50,Random choice (50-seed mean),Reference,99.951,8.950843231293712
+8,oracle,Full-information oracle,Reference,61.20000000000002,3.6016559993372748
+9,ours_three_term,Ours: three terms,Ours,75.65000000000002,4.381332029733657
+9,without_movement,Ablation: terms 2+3,Ablation,82.01666666666668,5.250530266934464
+9,without_occupancy,Ablation: terms 1+3,Ablation,78.81666666666668,5.305999438374455
+9,without_context,Ablation: terms 1+2,Ablation,99.40833333333336,8.39534114188421
+9,movement_only,Term 1 only / nearest door,Single-term / heuristic,107.87500000000003,9.511547454882642
+9,occupancy_only,Term 2 only / shortest queue,Single-term / heuristic,100.83333333333336,7.2712830383047615
+9,context_only,Term 3 only / min. context cost,Single-term / heuristic,84.24166666666669,5.732886892492957
+9,minimax,Minimax of three terms,Single-term / heuristic,95.98333333333336,7.874988544923837
+9,nearest_car,Nearest car floor,Single-term / heuristic,117.13333333333337,12.731768464894646
+9,ridge_observable,Ridge: all observables,Learning baseline,74.80000000000001,4.526867265778185
+9,gradient_boosting_observable,Gradient boosting: all observables,Learning baseline,71.17500000000001,3.828031327548295
+9,mlp_observable,MLP: all observables,Learning baseline,76.71666666666668,4.33008174900561
+9,pairwise_ltr_observable,Pairwise linear LTR: all observables,Learning baseline,82.51666666666668,6.19720307637188
+9,rf_terms,Random forest: three terms,Learning baseline,77.74166666666669,4.704813143538885
+9,rf_observable,Random forest: all observables,Learning baseline,71.41666666666669,3.893294011035976
+9,random_50,Random choice (50-seed mean),Reference,103.20033333333336,9.520506596920566
+9,oracle,Full-information oracle,Reference,64.13333333333335,3.5709336551553994

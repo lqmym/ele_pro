@@ -1,0 +1,18 @@
+{
+  "selected_rho": 5.0,
+  "selected_weights": [
+    0.1,
+    0.25,
+    0.65
+  ],
+  "current_rho_1_weights": [
+    0.15,
+    0.1,
+    0.75
+  ],
+  "no_direction_weights": [
+    0.1,
+    0.8,
+    0.1
+  ]
+}

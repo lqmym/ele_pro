@@ -1,0 +1,107 @@
+{
+  "status": "illustrative preview, not formal experiment or site reconstruction",
+  "assumptions": {
+    "width_m": 2.4,
+    "depth_m": 2.4,
+    "robot_width_m": 0.9,
+    "robot_length_m": 0.9,
+    "human_radius_m": 0.2,
+    "clearance_m": 0.04,
+    "door_width_m": 1.1,
+    "button_x_m": 2.15,
+    "button_y_m": 0.0,
+    "training_grid_scale_m": 0.8,
+    "personal_space_m": 1.2,
+    "navigation_step_m": 0.05,
+    "robot_speed_m_s": 0.9
+  },
+  "human_grid": "3x3 physical references at 0.4/1.2/2.0 m",
+  "robot_candidates_user_numbering": {
+    "1": [
+      0.6,
+      0.6
+    ],
+    "2": [
+      1.8,
+      0.6
+    ],
+    "3": [
+      0.6,
+      1.8
+    ],
+    "4": [
+      1.8,
+      1.8
+    ]
+  },
+  "user_confirmed": [
+    "door centered between 1 and 2",
+    "button to right of door",
+    "1/2 front, 3/4 rear",
+    "robot 2x2 candidates, people finer 3x3"
+  ],
+  "model_source": "station_button_euclidean_results_v1/model_folds/repeat_00_fold_0.joblib",
+  "formula_weight_source": "station_button_euclidean_results_v1/formula_folds/repeat_00_fold_0.json",
+  "frozen_training_fold": "repeat_00_fold_0 chosen by index before examining these scenes",
+  "model_features": [
+    "button_distance_grid",
+    "max_button_distance_grid",
+    "nearest_person_distance_grid",
+    "passenger_count",
+    "nearest_corner_distance_grid",
+    "max_corner_distance_grid",
+    "lateral_distance_to_centerline_grid"
+  ],
+  "weights": [
+    0.15,
+    0.75,
+    0.1
+  ],
+  "context_cost_all_candidates": 0.5,
+  "plans_selected_without_questionnaire_or_outcome_labels": true,
+  "unchanged_files": "existing simulator, formulas, experiment results and LaTeX",
+  "identical_decisions_by_scene": {
+    "C01": {
+      "2": [
+        "nearest_button",
+        "ours"
+      ],
+      "4": [
+        "linear_ltr"
+      ]
+    },
+    "C02": {
+      "1": [
+        "nearest_button"
+      ],
+      "3": [
+        "ours",
+        "linear_ltr"
+      ]
+    },
+    "C03": {
+      "1": [
+        "ours",
+        "linear_ltr",
+        "nearest_button"
+      ]
+    }
+  },
+  "fps": 15,
+  "duration_s": 12,
+  "missing_site_measurements": [
+    "cabin width/depth",
+    "door clear opening",
+    "button position",
+    "robot footprint/turning envelope",
+    "real passenger positions"
+  ],
+  "limitations": [
+    "static humans and open door",
+    "axis-aligned translation, no turning model",
+    "no button pressing or arm reach",
+    "no HRI preference or comfort outcomes",
+    "2x2 context term is constant; cannot validate term3 effectiveness",
+    "continuous footprint feasibility differs from old coarse-grid benchmark filter"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "scenario_id": 3,
+  "scenario_hash": "e5d709bc9a21dc4c",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: three-term formula",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot boards plus 5.0 seconds",
+  "robot_post_board_delay": 5.0,
+  "simulation_end_time": 326.25,
+  "robots": [
+    {
+      "robot_id": "S0003_R01",
+      "release_time": 0.0,
+      "destination": 4,
+      "chosen_elevator": 1,
+      "board_time": 72.5,
+      "exit_time": 85.5,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R02",
+      "release_time": 77.5,
+      "destination": 2,
+      "chosen_elevator": 0,
+      "board_time": 89.5,
+      "exit_time": 107.5,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0003_R03",
+      "release_time": 94.5,
+      "destination": 8,
+      "chosen_elevator": 0,
+      "board_time": 143.5,
+      "exit_time": 156.5,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R04",
+      "release_time": 148.5,
+      "destination": 8,
+      "chosen_elevator": 2,
+      "board_time": 159.5,
+      "exit_time": 168.5,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R05",
+      "release_time": 164.5,
+      "destination": 4,
+      "chosen_elevator": 0,
+      "board_time": 196.5,
+      "exit_time": 205.5,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R06",
+      "release_time": 201.5,
+      "destination": 11,
+      "chosen_elevator": 2,
+      "board_time": 262.5,
+      "exit_time": 279.0,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R07",
+      "release_time": 267.5,
+      "destination": 9,
+      "chosen_elevator": 1,
+      "board_time": 289.5,
+      "exit_time": 305.0,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0003_R08",
+      "release_time": 294.5,
+      "destination": 11,
+      "chosen_elevator": 2,
+      "board_time": 309.75,
+      "exit_time": 326.25,
+      "station_position": 1
+    }
+  ],
+  "video": "scenario_0003_ours_three_term.mp4",
+  "snapshot": "scenario_0003_ours_three_term_snapshot.png"
+}

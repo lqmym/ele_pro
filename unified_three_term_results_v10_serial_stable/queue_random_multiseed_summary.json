@@ -1,0 +1,80 @@
+{
+  "physical_scenarios": 201,
+  "robots_per_scenario": 8,
+  "random_policy_replicates": 20,
+  "simulated_robot_tasks": 32160,
+  "selection_rule": "Independent uniform draw over the three elevators for every robot release.",
+  "seed_rule": "scenario.seed + 99173 + decision_key*104729 + replicate*1000003",
+  "mean_total_trip_time": 59.62876243781094,
+  "p95_total_trip_time": 140.4,
+  "mean_social_exposure": 1.6672272727373372,
+  "mean_makespan": 477.73009950248746,
+  "completion_rate": 1.0,
+  "mean_walk_time": 3.329643703269836,
+  "mean_wait_after_join": 35.50567967981473,
+  "mean_boarding_service_time": 5.296587375621878,
+  "mean_ride_time": 20.793439054726367,
+  "choice_counts_one_based": {
+    "1": 10645,
+    "2": 10753,
+    "3": 10762
+  },
+  "by_release_order": [
+    {
+      "robot_release_order": 1,
+      "mean_total_trip_time": 101.67767412935324,
+      "mean_wait_after_join": 67.54014311710023,
+      "mean_walk_time": 2.684794693845049,
+      "mean_ride_time": 31.45273631840796
+    },
+    {
+      "robot_release_order": 2,
+      "mean_total_trip_time": 91.84981343283582,
+      "mean_wait_after_join": 65.21642505788311,
+      "mean_walk_time": 3.1590724545547024,
+      "mean_ride_time": 23.47431592039801
+    },
+    {
+      "robot_release_order": 3,
+      "mean_total_trip_time": 57.51766169154228,
+      "mean_wait_after_join": 34.81700948940539,
+      "mean_walk_time": 3.4359631474105297,
+      "mean_ride_time": 19.264689054726365
+    },
+    {
+      "robot_release_order": 4,
+      "mean_total_trip_time": 47.148320895522374,
+      "mean_wait_after_join": 25.34945798603263,
+      "mean_walk_time": 3.442345496554426,
+      "mean_ride_time": 18.356517412935318
+    },
+    {
+      "robot_release_order": 5,
+      "mean_total_trip_time": 44.701803482587046,
+      "mean_wait_after_join": 22.987016929954425,
+      "mean_walk_time": 3.477721876015709,
+      "mean_ride_time": 18.237064676616914
+    },
+    {
+      "robot_release_order": 6,
+      "mean_total_trip_time": 44.8132462686567,
+      "mean_wait_after_join": 22.96254626830844,
+      "mean_walk_time": 3.479866667014927,
+      "mean_ride_time": 18.370833333333334
+    },
+    {
+      "robot_release_order": 7,
+      "mean_total_trip_time": 44.34931592039799,
+      "mean_wait_after_join": 22.353434955429833,
+      "mean_walk_time": 3.4738660395950305,
+      "mean_ride_time": 18.522014925373135
+    },
+    {
+      "robot_release_order": 8,
+      "mean_total_trip_time": 44.97226368159202,
+      "mean_wait_after_join": 22.819403634403805,
+      "mean_walk_time": 3.4835192511683193,
+      "mean_ride_time": 18.6693407960199
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+scenario_id,geometry_group,grid_size,ndcg_at_3,method_key,method
+Q1,2,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q2,0,2x2,0.9569336971571388,recalibrated_linear,Recalibrated linear model
+Q4,15,3x2,0.9083601332567841,recalibrated_linear,Recalibrated linear model
+Q7,6,2x3,0.9371096695873569,recalibrated_linear,Recalibrated linear model
+Q8,9,2x3,0.9950065146419299,recalibrated_linear,Recalibrated linear model
+Q9,22,3x3,0.9215584960005739,recalibrated_linear,Recalibrated linear model
+Q10,32,3x3,0.9781077991934963,recalibrated_linear,Recalibrated linear model
+Q11,21,3x2,1.0,recalibrated_linear,Recalibrated linear model
+Q12,14,2x3,0.9869597299707499,recalibrated_linear,Recalibrated linear model
+Q15,7,2x3,0.7124675965469155,recalibrated_linear,Recalibrated linear model
+Q16,1,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q17,16,3x2,1.0,recalibrated_linear,Recalibrated linear model
+Q18,3,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q19,4,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q20,18,3x2,0.8593864199092641,recalibrated_linear,Recalibrated linear model
+Q21,29,3x3,1.0,recalibrated_linear,Recalibrated linear model
+Q22,12,2x3,0.9761165899132894,recalibrated_linear,Recalibrated linear model
+Q25,8,2x3,1.0,recalibrated_linear,Recalibrated linear model
+Q26,24,3x3,0.9962153426028991,recalibrated_linear,Recalibrated linear model
+Q27,25,3x3,1.0,recalibrated_linear,Recalibrated linear model
+Q28,26,3x3,0.9367487055387045,recalibrated_linear,Recalibrated linear model
+Q29,10,2x3,1.0,recalibrated_linear,Recalibrated linear model
+Q30,19,3x2,0.9614013110521522,recalibrated_linear,Recalibrated linear model
+Q31,27,3x3,0.9439267008033502,recalibrated_linear,Recalibrated linear model
+Q32,28,3x3,0.9118960602919732,recalibrated_linear,Recalibrated linear model
+Q33,30,3x3,0.8346068651433516,recalibrated_linear,Recalibrated linear model
+Q34,20,3x2,1.0,recalibrated_linear,Recalibrated linear model
+Q35,31,3x3,0.9012044787320515,recalibrated_linear,Recalibrated linear model
+Q36,33,3x3,0.9899231326626597,recalibrated_linear,Recalibrated linear model
+Q37,34,3x3,1.0,recalibrated_linear,Recalibrated linear model
+Q38,36,3x3,0.8979538474574106,recalibrated_linear,Recalibrated linear model
+Q39,2,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q40,0,2x2,0.8837084890712308,recalibrated_linear,Recalibrated linear model
+Q42,15,3x2,0.7964007940230049,recalibrated_linear,Recalibrated linear model
+Q45,6,2x3,0.8578658121343502,recalibrated_linear,Recalibrated linear model
+Q46,9,2x3,1.0,recalibrated_linear,Recalibrated linear model
+Q47,22,3x3,0.7394415685091108,recalibrated_linear,Recalibrated linear model
+Q48,32,3x3,0.9669917254354639,recalibrated_linear,Recalibrated linear model
+Q49,21,3x2,0.8730961323379468,recalibrated_linear,Recalibrated linear model
+Q50,14,2x3,0.9626509427286387,recalibrated_linear,Recalibrated linear model
+Q53,7,2x3,0.7229361182172147,recalibrated_linear,Recalibrated linear model
+Q54,1,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q55,16,3x2,1.0,recalibrated_linear,Recalibrated linear model
+Q56,3,2x2,1.0,recalibrated_linear,Recalibrated linear model
+Q57,4,2x2,0.9689148115734144,recalibrated_linear,Recalibrated linear model
+Q58,18,3x2,0.7721822635804639,recalibrated_linear,Recalibrated linear model
+Q59,29,3x3,0.9323665287394267,recalibrated_linear,Recalibrated linear model
+Q60,12,2x3,1.0,recalibrated_linear,Recalibrated linear model
+Q63,8,2x3,0.9962386556799336,recalibrated_linear,Recalibrated linear model
+Q64,24,3x3,0.9522378500082113,recalibrated_linear,Recalibrated linear model
+Q65,25,3x3,0.9567184116265498,recalibrated_linear,Recalibrated linear model
+Q66,26,3x3,0.5654211418035703,recalibrated_linear,Recalibrated linear model
+Q67,10,2x3,1.0,recalibrated_linear,Recalibrated linear model
+Q68,19,3x2,0.8808313382551188,recalibrated_linear,Recalibrated linear model
+Q69,27,3x3,0.7393768739713007,recalibrated_linear,Recalibrated linear model
+Q70,28,3x3,0.8501989739418063,recalibrated_linear,Recalibrated linear model
+Q71,30,3x3,0.9451213151956336,recalibrated_linear,Recalibrated linear model
+Q72,20,3x2,1.0,recalibrated_linear,Recalibrated linear model
+Q73,31,3x3,0.9421412127063461,recalibrated_linear,Recalibrated linear model
+Q74,33,3x3,1.0,recalibrated_linear,Recalibrated linear model
+Q75,34,3x3,0.9958497500350779,recalibrated_linear,Recalibrated linear model
+Q76,36,3x3,0.8605299289338717,recalibrated_linear,Recalibrated linear model
+Q1,2,2x2,1.0,shared_common_power,Shared common-exponent model
+Q2,0,2x2,0.9569336971571388,shared_common_power,Shared common-exponent model
+Q4,15,3x2,0.9083601332567841,shared_common_power,Shared common-exponent model
+Q7,6,2x3,0.9371096695873569,shared_common_power,Shared common-exponent model
+Q8,9,2x3,0.9950065146419299,shared_common_power,Shared common-exponent model
+Q9,22,3x3,0.9215584960005739,shared_common_power,Shared common-exponent model
+Q10,32,3x3,0.9781077991934963,shared_common_power,Shared common-exponent model
+Q11,21,3x2,1.0,shared_common_power,Shared common-exponent model
+Q12,14,2x3,0.9869597299707499,shared_common_power,Shared common-exponent model
+Q15,7,2x3,0.7124675965469155,shared_common_power,Shared common-exponent model
+Q16,1,2x2,1.0,shared_common_power,Shared common-exponent model
+Q17,16,3x2,1.0,shared_common_power,Shared common-exponent model
+Q18,3,2x2,1.0,shared_common_power,Shared common-exponent model
+Q19,4,2x2,1.0,shared_common_power,Shared common-exponent model
+Q20,18,3x2,0.8593864199092641,shared_common_power,Shared common-exponent model
+Q21,29,3x3,1.0,shared_common_power,Shared common-exponent model
+Q22,12,2x3,0.9761165899132894,shared_common_power,Shared common-exponent model
+Q25,8,2x3,1.0,shared_common_power,Shared common-exponent model
+Q26,24,3x3,0.9962153426028991,shared_common_power,Shared common-exponent model
+Q27,25,3x3,1.0,shared_common_power,Shared common-exponent model
+Q28,26,3x3,0.9367487055387045,shared_common_power,Shared common-exponent model
+Q29,10,2x3,1.0,shared_common_power,Shared common-exponent model
+Q30,19,3x2,0.9614013110521522,shared_common_power,Shared common-exponent model
+Q31,27,3x3,0.9439267008033502,shared_common_power,Shared common-exponent model
+Q32,28,3x3,0.9118960602919732,shared_common_power,Shared common-exponent model
+Q33,30,3x3,0.8346068651433516,shared_common_power,Shared common-exponent model
+Q34,20,3x2,1.0,shared_common_power,Shared common-exponent model
+Q35,31,3x3,0.9012044787320515,shared_common_power,Shared common-exponent model
+Q36,33,3x3,0.9899231326626597,shared_common_power,Shared common-exponent model
+Q37,34,3x3,1.0,shared_common_power,Shared common-exponent model
+Q38,36,3x3,0.8979538474574106,shared_common_power,Shared common-exponent model
+Q39,2,2x2,1.0,shared_common_power,Shared common-exponent model
+Q40,0,2x2,0.8837084890712308,shared_common_power,Shared common-exponent model
+Q42,15,3x2,0.7964007940230049,shared_common_power,Shared common-exponent model
+Q45,6,2x3,0.8578658121343502,shared_common_power,Shared common-exponent model
+Q46,9,2x3,1.0,shared_common_power,Shared common-exponent model
+Q47,22,3x3,0.7394415685091108,shared_common_power,Shared common-exponent model
+Q48,32,3x3,0.9669917254354639,shared_common_power,Shared common-exponent model
+Q49,21,3x2,0.8730961323379468,shared_common_power,Shared common-exponent model
+Q50,14,2x3,0.9626509427286387,shared_common_power,Shared common-exponent model
+Q53,7,2x3,0.7229361182172147,shared_common_power,Shared common-exponent model
+Q54,1,2x2,1.0,shared_common_power,Shared common-exponent model
+Q55,16,3x2,1.0,shared_common_power,Shared common-exponent model
+Q56,3,2x2,1.0,shared_common_power,Shared common-exponent model
+Q57,4,2x2,0.9689148115734144,shared_common_power,Shared common-exponent model
+Q58,18,3x2,0.7721822635804639,shared_common_power,Shared common-exponent model
+Q59,29,3x3,0.9323665287394267,shared_common_power,Shared common-exponent model
+Q60,12,2x3,1.0,shared_common_power,Shared common-exponent model
+Q63,8,2x3,0.9962386556799336,shared_common_power,Shared common-exponent model
+Q64,24,3x3,0.9522378500082113,shared_common_power,Shared common-exponent model
+Q65,25,3x3,0.9567184116265498,shared_common_power,Shared common-exponent model
+Q66,26,3x3,0.5654211418035703,shared_common_power,Shared common-exponent model
+Q67,10,2x3,1.0,shared_common_power,Shared common-exponent model
+Q68,19,3x2,0.8808313382551188,shared_common_power,Shared common-exponent model
+Q69,27,3x3,0.7393768739713007,shared_common_power,Shared common-exponent model
+Q70,28,3x3,0.8501989739418063,shared_common_power,Shared common-exponent model
+Q71,30,3x3,0.9451213151956336,shared_common_power,Shared common-exponent model
+Q72,20,3x2,1.0,shared_common_power,Shared common-exponent model
+Q73,31,3x3,0.9421412127063461,shared_common_power,Shared common-exponent model
+Q74,33,3x3,1.0,shared_common_power,Shared common-exponent model
+Q75,34,3x3,0.9958497500350779,shared_common_power,Shared common-exponent model
+Q76,36,3x3,0.8605299289338717,shared_common_power,Shared common-exponent model
+Q1,2,2x2,1.0,shared_term_power,Shared term-specific power model
+Q2,0,2x2,0.9569336971571388,shared_term_power,Shared term-specific power model
+Q4,15,3x2,0.9083601332567841,shared_term_power,Shared term-specific power model
+Q7,6,2x3,0.9371096695873569,shared_term_power,Shared term-specific power model
+Q8,9,2x3,0.9950065146419299,shared_term_power,Shared term-specific power model
+Q9,22,3x3,0.9283516713848581,shared_term_power,Shared term-specific power model
+Q10,32,3x3,0.9781077991934963,shared_term_power,Shared term-specific power model
+Q11,21,3x2,1.0,shared_term_power,Shared term-specific power model
+Q12,14,2x3,0.9869597299707499,shared_term_power,Shared term-specific power model
+Q15,7,2x3,0.795028896328479,shared_term_power,Shared term-specific power model
+Q16,1,2x2,1.0,shared_term_power,Shared term-specific power model
+Q17,16,3x2,1.0,shared_term_power,Shared term-specific power model
+Q18,3,2x2,1.0,shared_term_power,Shared term-specific power model
+Q19,4,2x2,1.0,shared_term_power,Shared term-specific power model
+Q20,18,3x2,0.8673445892700149,shared_term_power,Shared term-specific power model
+Q21,29,3x3,0.9818810500559031,shared_term_power,Shared term-specific power model
+Q22,12,2x3,0.9761165899132894,shared_term_power,Shared term-specific power model
+Q25,8,2x3,1.0,shared_term_power,Shared term-specific power model
+Q26,24,3x3,0.9962153426028991,shared_term_power,Shared term-specific power model
+Q27,25,3x3,1.0,shared_term_power,Shared term-specific power model
+Q28,26,3x3,0.9241577553080478,shared_term_power,Shared term-specific power model
+Q29,10,2x3,1.0,shared_term_power,Shared term-specific power model
+Q30,19,3x2,0.9614013110521522,shared_term_power,Shared term-specific power model
+Q31,27,3x3,0.9439267008033502,shared_term_power,Shared term-specific power model
+Q32,28,3x3,1.0,shared_term_power,Shared term-specific power model
+Q33,30,3x3,0.7892846960461289,shared_term_power,Shared term-specific power model
+Q34,20,3x2,1.0,shared_term_power,Shared term-specific power model
+Q35,31,3x3,0.8647419913516532,shared_term_power,Shared term-specific power model
+Q36,33,3x3,0.9899231326626597,shared_term_power,Shared term-specific power model
+Q37,34,3x3,1.0,shared_term_power,Shared term-specific power model
+Q38,36,3x3,0.8979538474574106,shared_term_power,Shared term-specific power model
+Q39,2,2x2,1.0,shared_term_power,Shared term-specific power model
+Q40,0,2x2,0.8837084890712308,shared_term_power,Shared term-specific power model
+Q42,15,3x2,0.8843778239876404,shared_term_power,Shared term-specific power model
+Q45,6,2x3,0.8578658121343502,shared_term_power,Shared term-specific power model
+Q46,9,2x3,1.0,shared_term_power,Shared term-specific power model
+Q47,22,3x3,0.7491230587436498,shared_term_power,Shared term-specific power model
+Q48,32,3x3,0.9669917254354639,shared_term_power,Shared term-specific power model
+Q49,21,3x2,0.8730961323379468,shared_term_power,Shared term-specific power model
+Q50,14,2x3,0.9626509427286387,shared_term_power,Shared term-specific power model
+Q53,7,2x3,0.8061732711556034,shared_term_power,Shared term-specific power model
+Q54,1,2x2,1.0,shared_term_power,Shared term-specific power model
+Q55,16,3x2,1.0,shared_term_power,Shared term-specific power model
+Q56,3,2x2,1.0,shared_term_power,Shared term-specific power model
+Q57,4,2x2,0.9689148115734144,shared_term_power,Shared term-specific power model
+Q58,18,3x2,0.7807779820909122,shared_term_power,Shared term-specific power model
+Q59,29,3x3,0.9028490829883297,shared_term_power,Shared term-specific power model
+Q60,12,2x3,1.0,shared_term_power,Shared term-specific power model
+Q63,8,2x3,0.9962386556799336,shared_term_power,Shared term-specific power model
+Q64,24,3x3,0.9522378500082113,shared_term_power,Shared term-specific power model
+Q65,25,3x3,0.961209282177383,shared_term_power,Shared term-specific power model
+Q66,26,3x3,0.5525727808415131,shared_term_power,Shared term-specific power model
+Q67,10,2x3,1.0,shared_term_power,Shared term-specific power model
+Q68,19,3x2,0.8808313382551188,shared_term_power,Shared term-specific power model
+Q69,27,3x3,0.7393768739713007,shared_term_power,Shared term-specific power model
+Q70,28,3x3,0.8689241021990806,shared_term_power,Shared term-specific power model
+Q71,30,3x3,0.8972196306772244,shared_term_power,Shared term-specific power model
+Q72,20,3x2,1.0,shared_term_power,Shared term-specific power model
+Q73,31,3x3,0.9082959918023571,shared_term_power,Shared term-specific power model
+Q74,33,3x3,1.0,shared_term_power,Shared term-specific power model
+Q75,34,3x3,0.9958497500350779,shared_term_power,Shared term-specific power model
+Q76,36,3x3,0.8605299289338717,shared_term_power,Shared term-specific power model
+Q1,2,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q2,0,2x2,0.9569336971571388,queue_specific_power,Queue-specific power upper bound
+Q4,15,3x2,0.9083601332567841,queue_specific_power,Queue-specific power upper bound
+Q7,6,2x3,0.9371096695873569,queue_specific_power,Queue-specific power upper bound
+Q8,9,2x3,0.9950065146419299,queue_specific_power,Queue-specific power upper bound
+Q9,22,3x3,0.9215584960005739,queue_specific_power,Queue-specific power upper bound
+Q10,32,3x3,0.9781077991934963,queue_specific_power,Queue-specific power upper bound
+Q11,21,3x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q12,14,2x3,0.9869597299707499,queue_specific_power,Queue-specific power upper bound
+Q15,7,2x3,0.7124675965469155,queue_specific_power,Queue-specific power upper bound
+Q16,1,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q17,16,3x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q18,3,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q19,4,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q20,18,3x2,0.8673445892700149,queue_specific_power,Queue-specific power upper bound
+Q21,29,3x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q22,12,2x3,0.9761165899132894,queue_specific_power,Queue-specific power upper bound
+Q25,8,2x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q26,24,3x3,0.7938732388636776,queue_specific_power,Queue-specific power upper bound
+Q27,25,3x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q28,26,3x3,0.9241577553080478,queue_specific_power,Queue-specific power upper bound
+Q29,10,2x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q30,19,3x2,0.9614013110521522,queue_specific_power,Queue-specific power upper bound
+Q31,27,3x3,0.9439267008033502,queue_specific_power,Queue-specific power upper bound
+Q32,28,3x3,0.8654438563785919,queue_specific_power,Queue-specific power upper bound
+Q33,30,3x3,0.7892846960461289,queue_specific_power,Queue-specific power upper bound
+Q34,20,3x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q35,31,3x3,0.8647419913516532,queue_specific_power,Queue-specific power upper bound
+Q36,33,3x3,0.8092661372223879,queue_specific_power,Queue-specific power upper bound
+Q37,34,3x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q38,36,3x3,0.8556253794483151,queue_specific_power,Queue-specific power upper bound
+Q39,2,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q40,0,2x2,0.8837084890712308,queue_specific_power,Queue-specific power upper bound
+Q42,15,3x2,0.8843778239876404,queue_specific_power,Queue-specific power upper bound
+Q45,6,2x3,0.8578658121343502,queue_specific_power,Queue-specific power upper bound
+Q46,9,2x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q47,22,3x3,0.7394415685091108,queue_specific_power,Queue-specific power upper bound
+Q48,32,3x3,0.9669917254354639,queue_specific_power,Queue-specific power upper bound
+Q49,21,3x2,0.8730961323379468,queue_specific_power,Queue-specific power upper bound
+Q50,14,2x3,0.9626509427286387,queue_specific_power,Queue-specific power upper bound
+Q53,7,2x3,0.7229361182172147,queue_specific_power,Queue-specific power upper bound
+Q54,1,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q55,16,3x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q56,3,2x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q57,4,2x2,0.9689148115734144,queue_specific_power,Queue-specific power upper bound
+Q58,18,3x2,0.7807779820909122,queue_specific_power,Queue-specific power upper bound
+Q59,29,3x3,0.9323665287394267,queue_specific_power,Queue-specific power upper bound
+Q60,12,2x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q63,8,2x3,0.9962386556799336,queue_specific_power,Queue-specific power upper bound
+Q64,24,3x3,0.804423607396459,queue_specific_power,Queue-specific power upper bound
+Q65,25,3x3,0.9567184116265498,queue_specific_power,Queue-specific power upper bound
+Q66,26,3x3,0.5525727808415131,queue_specific_power,Queue-specific power upper bound
+Q67,10,2x3,1.0,queue_specific_power,Queue-specific power upper bound
+Q68,19,3x2,0.8808313382551188,queue_specific_power,Queue-specific power upper bound
+Q69,27,3x3,0.7393768739713007,queue_specific_power,Queue-specific power upper bound
+Q70,28,3x3,0.8363771985411697,queue_specific_power,Queue-specific power upper bound
+Q71,30,3x3,0.8972196306772244,queue_specific_power,Queue-specific power upper bound
+Q72,20,3x2,1.0,queue_specific_power,Queue-specific power upper bound
+Q73,31,3x3,0.9082959918023571,queue_specific_power,Queue-specific power upper bound
+Q74,33,3x3,0.8901473025413174,queue_specific_power,Queue-specific power upper bound
+Q75,34,3x3,0.9958497500350779,queue_specific_power,Queue-specific power upper bound
+Q76,36,3x3,0.8423950353121501,queue_specific_power,Queue-specific power upper bound
+Q1,2,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q2,0,2x2,0.9569336971571388,station_specific_power,Station-specific power upper bound
+Q4,15,3x2,0.9083601332567841,station_specific_power,Station-specific power upper bound
+Q7,6,2x3,0.9371096695873569,station_specific_power,Station-specific power upper bound
+Q8,9,2x3,0.9950065146419299,station_specific_power,Station-specific power upper bound
+Q9,22,3x3,0.9215584960005739,station_specific_power,Station-specific power upper bound
+Q10,32,3x3,0.9781077991934963,station_specific_power,Station-specific power upper bound
+Q11,21,3x2,1.0,station_specific_power,Station-specific power upper bound
+Q12,14,2x3,0.9869597299707499,station_specific_power,Station-specific power upper bound
+Q15,7,2x3,0.795028896328479,station_specific_power,Station-specific power upper bound
+Q16,1,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q17,16,3x2,0.8871783874869815,station_specific_power,Station-specific power upper bound
+Q18,3,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q19,4,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q20,18,3x2,0.9404290568314341,station_specific_power,Station-specific power upper bound
+Q21,29,3x3,1.0,station_specific_power,Station-specific power upper bound
+Q22,12,2x3,0.9761165899132894,station_specific_power,Station-specific power upper bound
+Q25,8,2x3,1.0,station_specific_power,Station-specific power upper bound
+Q26,24,3x3,0.9962153426028991,station_specific_power,Station-specific power upper bound
+Q27,25,3x3,1.0,station_specific_power,Station-specific power upper bound
+Q28,26,3x3,0.9367487055387045,station_specific_power,Station-specific power upper bound
+Q29,10,2x3,1.0,station_specific_power,Station-specific power upper bound
+Q30,19,3x2,0.9614013110521522,station_specific_power,Station-specific power upper bound
+Q31,27,3x3,0.9439267008033502,station_specific_power,Station-specific power upper bound
+Q32,28,3x3,0.9118960602919732,station_specific_power,Station-specific power upper bound
+Q33,30,3x3,0.8346068651433516,station_specific_power,Station-specific power upper bound
+Q34,20,3x2,1.0,station_specific_power,Station-specific power upper bound
+Q35,31,3x3,0.9012044787320515,station_specific_power,Station-specific power upper bound
+Q36,33,3x3,0.9899231326626597,station_specific_power,Station-specific power upper bound
+Q37,34,3x3,1.0,station_specific_power,Station-specific power upper bound
+Q38,36,3x3,0.8979538474574106,station_specific_power,Station-specific power upper bound
+Q39,2,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q40,0,2x2,0.8837084890712308,station_specific_power,Station-specific power upper bound
+Q42,15,3x2,0.7964007940230049,station_specific_power,Station-specific power upper bound
+Q45,6,2x3,0.8578658121343502,station_specific_power,Station-specific power upper bound
+Q46,9,2x3,1.0,station_specific_power,Station-specific power upper bound
+Q47,22,3x3,0.7394415685091108,station_specific_power,Station-specific power upper bound
+Q48,32,3x3,0.9669917254354639,station_specific_power,Station-specific power upper bound
+Q49,21,3x2,0.8730961323379468,station_specific_power,Station-specific power upper bound
+Q50,14,2x3,0.9626509427286387,station_specific_power,Station-specific power upper bound
+Q53,7,2x3,0.8061732711556034,station_specific_power,Station-specific power upper bound
+Q54,1,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q55,16,3x2,0.9136150530191058,station_specific_power,Station-specific power upper bound
+Q56,3,2x2,1.0,station_specific_power,Station-specific power upper bound
+Q57,4,2x2,0.9689148115734144,station_specific_power,Station-specific power upper bound
+Q58,18,3x2,0.9198978600812487,station_specific_power,Station-specific power upper bound
+Q59,29,3x3,0.9323665287394267,station_specific_power,Station-specific power upper bound
+Q60,12,2x3,1.0,station_specific_power,Station-specific power upper bound
+Q63,8,2x3,0.9962386556799336,station_specific_power,Station-specific power upper bound
+Q64,24,3x3,0.9522378500082113,station_specific_power,Station-specific power upper bound
+Q65,25,3x3,0.9567184116265498,station_specific_power,Station-specific power upper bound
+Q66,26,3x3,0.5654211418035703,station_specific_power,Station-specific power upper bound
+Q67,10,2x3,1.0,station_specific_power,Station-specific power upper bound
+Q68,19,3x2,0.8808313382551188,station_specific_power,Station-specific power upper bound
+Q69,27,3x3,0.7393768739713007,station_specific_power,Station-specific power upper bound
+Q70,28,3x3,0.8501989739418063,station_specific_power,Station-specific power upper bound
+Q71,30,3x3,0.9451213151956336,station_specific_power,Station-specific power upper bound
+Q72,20,3x2,1.0,station_specific_power,Station-specific power upper bound
+Q73,31,3x3,0.9421412127063461,station_specific_power,Station-specific power upper bound
+Q74,33,3x3,1.0,station_specific_power,Station-specific power upper bound
+Q75,34,3x3,0.9958497500350779,station_specific_power,Station-specific power upper bound
+Q76,36,3x3,0.8605299289338717,station_specific_power,Station-specific power upper bound

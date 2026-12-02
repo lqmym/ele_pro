@@ -1,0 +1,39 @@
+{
+  "mechanics_tests_expected": 26,
+  "queue_methods": 15,
+  "random_policy_replicates": 20,
+  "station_methods": 8,
+  "queue_episode_rows": 54672,
+  "expected_queue_episode_rows": 54672,
+  "queue_completion_rate_all_methods": 1.0,
+  "queue_weight_sum": 1.0,
+  "station_weight_sum": 1.0,
+  "station_move_cost_range": [
+    0.3132260576524646,
+    1.0
+  ],
+  "station_occupancy_cost_range": [
+    0.0,
+    0.6
+  ],
+  "station_context_cost_range": [
+    0.0,
+    1.0
+  ],
+  "development_test_scenario_hash_overlap": 0,
+  "development_test_content_hash_overlap": 0,
+  "all_pairwise_content_hash_overlaps": {
+    "development_selection": 0,
+    "development_test": 0,
+    "selection_test": 0
+  },
+  "development_unique_content_count": 180,
+  "test_unique_content_count": 201,
+  "all_queue_scenarios_independent": true,
+  "all_direction_patterns_present_development": true,
+  "all_direction_patterns_present_test": true,
+  "all_nonstatic_phase_patterns_present_development": true,
+  "all_nonstatic_phase_patterns_present_test": true,
+  "full_factorial_ablation_present": true,
+  "status": "passed"
+}

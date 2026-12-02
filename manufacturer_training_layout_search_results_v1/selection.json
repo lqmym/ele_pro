@@ -1,0 +1,6 @@
+{
+  "selected_source": "M2",
+  "validation_time": 81.62395833333333,
+  "criterion": "equal car-count weighted validation time on common unseen 2/4-car targets",
+  "test_used_for_selection": false
+}

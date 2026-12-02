@@ -1,0 +1,12 @@
+{
+  "seed": 20261021,
+  "outer_repeats": 10,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "group": "geometry_group",
+  "stratum": "grid_size",
+  "geometry_groups": 38,
+  "questionnaire_scenes": 76,
+  "methods": 14,
+  "all_scenes_once_per_repeat_verified": true
+}

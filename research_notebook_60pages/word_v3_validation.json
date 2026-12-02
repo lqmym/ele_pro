@@ -1,0 +1,25 @@
+{
+  "records": 80,
+  "min_body_chars": 510,
+  "max_body_chars": 616,
+  "mean_body_chars": 544.8,
+  "total_body_chars": 43582,
+  "original_body_chars": 24911,
+  "expansion_ratio": 1.75,
+  "literature_notes": 16,
+  "date_fields": 80,
+  "new_analysis_sections": 160,
+  "word_package_reopens": true,
+  "output": "/media/wenke/SanDisk/elevator/research_notebook_60pages/research_notebook_80pages_expanded.docx",
+  "native_office_open_save_passed": true,
+  "office_roundtrip_body_identical": true,
+  "actual_rendered_pages": 80,
+  "one_record_per_page_verified": true,
+  "all_sections_on_correct_page": true,
+  "visual_samples_checked": [
+    14,
+    57
+  ],
+  "final_sha256": "8cfc1be19224d650233147a69205a963c8e7c5e77e9d3cfac65c4eb85b4b9b67",
+  "final_bytes": 100316
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "scenario_count": 30,
+  "expected_scenario_count": 30,
+  "candidate_count_per_scenario_ok": true,
+  "forced_choice_count_per_scenario_ok": true,
+  "strategy_count_per_scenario_ok": true,
+  "scenario_hash_unique_within_scenario": true,
+  "duplicate_scenario_strategy_rows": 0,
+  "selected_outcome_exactly_reuses_forced_counterfactual": true,
+  "maximum_reuse_difference_by_metric": {
+    "total_trip_time": 0.0,
+    "walk_time": 0.0,
+    "wait_after_join": 0.0,
+    "ride_time": 0.0,
+    "social_exposure_until_boarding": 0.0,
+    "robot_intermediate_stops": 0.0,
+    "selected_elevator_floor_travel": 0.0,
+    "system_floor_travel": 0.0,
+    "station_position": 0.0,
+    "station_total_cost": 0.0,
+    "station_expected_interference": 0.0
+  },
+  "formula_components_within_0_1": true,
+  "maximum_time_decomposition_error_seconds": 0.0,
+  "completed_episode_rate": 1.0,
+  "completed_episodes_have_feasible_station": true
+}

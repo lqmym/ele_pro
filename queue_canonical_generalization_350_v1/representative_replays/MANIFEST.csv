@@ -1,0 +1,6 @@
+scenario_id,case,load,traffic,origin,destination,selected_elevator,selected_realized_time_s,hindsight_best_elevator,hindsight_best_time_s,content_hash,video,snapshot
+250,Low load: nearest-door conflict,low,balanced,6,1,E3,85.15,E3,85.15,2eb3adefd81f58fb,scenario_0250_ours_three_term.mp4,scenario_0250_ours_three_term_snapshot.png
+184,Low load: shortest-queue conflict,low,down_peak,3,8,E2,38.65,E2,38.65,b3e4afced98b6420,scenario_0184_ours_three_term.mp4,scenario_0184_ours_three_term_snapshot.png
+230,Medium load: direction-context conflict,medium,up_peak,7,11,E3,58.15,E3,58.15,4e881a369625726c,scenario_0230_ours_three_term.mp4,scenario_0230_ours_three_term_snapshot.png
+214,High load: long-tail case,high,down_peak,8,4,E2,204.65,E2,204.65,4e22323bc3ef0ce7,scenario_0214_ours_three_term.mp4,scenario_0214_ours_three_term_snapshot.png
+120,High load: hidden-future failure,high,up_peak,2,4,E2,203.4,E1,30.4,c53e7633b09401f3,scenario_0120_ours_three_term.mp4,scenario_0120_ours_three_term_snapshot.png

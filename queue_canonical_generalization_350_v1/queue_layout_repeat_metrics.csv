@@ -1,0 +1,271 @@
+repeat,training_fraction,training_scenarios,test_scope,test_scenarios,method_key,method,mean_total_trip_time,mean_social_exposure,mean_oracle_regret,oracle_choice_accuracy,layout_key,elevator_count,door_spacing,layout_seen_in_training
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),90.83,7.109723343855474,12.04,0.72,2cars_2.0m,2,2.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.49,5.278851043552834,3.7,0.8,2cars_2.0m,2,2.0,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.62000000000002,5.803589732927743,13.07,0.56,2cars_2.5m,2,2.5,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.67000000000002,5.667129932185524,11.12,0.72,2cars_2.5m,2,2.5,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),94.42000000000002,8.142543086968834,16.12,0.72,2cars_3.0m,2,3.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),89.78000000000002,7.5057810475170506,11.48,0.72,2cars_3.0m,2,3.0,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.7,5.62983460325431,19.14,0.6,3cars_2.0m,3,2.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.35,6.513784334954779,23.79,0.56,3cars_2.0m,3,2.0,0
+0,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,64.74166666666669,3.436771121684719,9.516666666666667,0.7666666666666667,3cars_2.5m,3,2.5,1
+0,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),61.77500000000001,3.0022644551281377,6.55,0.8333333333333334,3cars_2.5m,3,2.5,1
+0,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),60.14166666666668,2.9154091886444236,4.916666666666667,0.8333333333333334,3cars_2.5m,3,2.5,1
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),97.40000000000002,5.706645602416065,32.85,0.44,3cars_3.0m,3,3.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),93.55000000000001,5.375462371357298,29.0,0.56,3cars_3.0m,3,3.0,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.08,5.04095019252485,23.23,0.48,4cars_2.0m,4,2.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),74.15,4.721362797823,20.3,0.52,4cars_2.0m,4,2.0,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),74.43,4.346472688078812,20.09,0.56,4cars_2.5m,4,2.5,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),81.04,5.329174818126496,26.7,0.48,4cars_2.5m,4,2.5,0
+0,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+0,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),72.82,5.663638000431948,21.3,0.52,4cars_3.0m,4,3.0,0
+0,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),69.67,5.238177291127267,18.15,0.52,4cars_3.0m,4,3.0,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),87.74,6.5545956441580895,8.95,0.72,2cars_2.0m,2,2.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.62,5.362863171695855,3.83,0.72,2cars_2.0m,2,2.0,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.56000000000002,6.275346456387959,17.01,0.52,2cars_2.5m,2,2.5,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),87.19000000000001,6.6506845199585625,8.89,0.8,2cars_3.0m,2,3.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.01000000000002,6.451322074807067,11.71,0.76,2cars_3.0m,2,3.0,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.3,5.540044598207794,18.74,0.64,3cars_2.0m,3,2.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),78.06,5.534687018614351,19.5,0.64,3cars_2.0m,3,2.0,0
+1,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,100.60000000000004,8.626943511506267,25.866666666666667,0.5,3cars_2.5m,3,2.5,1
+1,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),95.94166666666669,7.896038717490106,21.208333333333332,0.6,3cars_2.5m,3,2.5,1
+1,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),93.40000000000003,8.148892619182435,18.666666666666668,0.7333333333333333,3cars_2.5m,3,2.5,1
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),95.85000000000002,5.442031179832787,31.3,0.44,3cars_3.0m,3,3.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),88.89000000000001,6.104143923195471,24.34,0.56,3cars_3.0m,3,3.0,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),79.58,5.454280147161125,25.73,0.44,4cars_2.0m,4,2.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),71.87,4.255958415473547,18.02,0.56,4cars_2.0m,4,2.0,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),82.1,5.755805951068364,27.76,0.44,4cars_2.5m,4,2.5,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),80.88000000000001,5.394504902711062,26.54,0.56,4cars_2.5m,4,2.5,0
+1,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+1,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),70.72,4.06272366627112,19.2,0.48,4cars_3.0m,4,3.0,0
+1,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),66.53,3.3457052668966427,15.01,0.6,4cars_3.0m,4,3.0,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.65,6.966385649204613,10.86,0.68,2cars_2.0m,2,2.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.49,5.278851043552834,3.7,0.8,2cars_2.0m,2,2.0,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.56000000000002,6.275346456387959,17.01,0.52,2cars_2.5m,2,2.5,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.67000000000002,5.667129932185524,11.12,0.72,2cars_2.5m,2,2.5,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.85000000000002,7.218667571572085,11.55,0.76,2cars_3.0m,2,3.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),92.67000000000002,7.01930512642059,14.37,0.72,2cars_3.0m,2,3.0,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.7,5.62983460325431,19.14,0.6,3cars_2.0m,3,2.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),73.72,5.2173154734835405,15.16,0.56,3cars_2.0m,3,2.0,0
+2,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,88.50000000000003,6.84047322516751,20.241666666666667,0.6,3cars_2.5m,3,2.5,1
+2,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),88.0416666666667,5.7971872606523975,19.783333333333335,0.5666666666666667,3cars_2.5m,3,2.5,1
+2,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),89.94166666666669,6.3448993725556875,21.683333333333334,0.6333333333333333,3cars_2.5m,3,2.5,1
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.11000000000001,5.544031179832788,31.56,0.4,3cars_3.0m,3,3.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),88.91000000000003,4.539392471715509,24.36,0.56,3cars_3.0m,3,3.0,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),80.17,4.710546747968238,26.32,0.48,4cars_2.0m,4,2.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),81.86000000000001,4.47828745797816,28.01,0.4,4cars_2.0m,4,2.0,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),78.46,5.150617864154847,24.12,0.52,4cars_2.5m,4,2.5,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),87.28000000000002,6.301341411813684,32.94,0.36,4cars_2.5m,4,2.5,0
+2,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+2,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),70.72,4.06272366627112,19.2,0.48,4cars_3.0m,4,3.0,0
+2,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.74,6.046786939737818,31.22,0.48,4cars_3.0m,4,3.0,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.74,7.521513348901997,13.95,0.68,2cars_2.0m,2,2.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.64000000000001,5.866484781464758,13.09,0.56,2cars_2.5m,2,2.5,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.41000000000003,5.755780435555563,2.86,0.8,2cars_2.5m,2,2.5,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.85000000000002,7.218667571572085,11.55,0.76,2cars_3.0m,2,3.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),93.50000000000001,7.011429611023848,15.2,0.68,2cars_3.0m,2,3.0,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.7,5.62983460325431,19.14,0.6,3cars_2.0m,3,2.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),78.03000000000002,5.671337195820467,19.47,0.6,3cars_2.0m,3,2.0,0
+3,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,75.61666666666669,3.630944711681207,11.925,0.6666666666666666,3cars_2.5m,3,2.5,1
+3,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),75.57500000000002,4.39980258848695,11.883333333333333,0.7,3cars_2.5m,3,2.5,1
+3,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),73.51666666666668,3.861664434922995,9.825,0.7666666666666667,3cars_2.5m,3,2.5,1
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),95.85000000000002,5.442031179832787,31.3,0.44,3cars_3.0m,3,3.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),86.20000000000002,5.450394893130944,21.65,0.64,3cars_3.0m,3,3.0,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.5,4.918805966261346,23.65,0.52,4cars_2.0m,4,2.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),73.05,4.838411232063041,19.2,0.56,4cars_2.0m,4,2.0,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),78.46,5.150617864154847,24.12,0.52,4cars_2.5m,4,2.5,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),84.92000000000002,6.2551901102755,30.58,0.48,4cars_2.5m,4,2.5,0
+3,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+3,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.35,5.081827519434426,23.83,0.48,4cars_3.0m,4,3.0,0
+3,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),71.18,4.420249069682904,19.66,0.6,4cars_3.0m,4,3.0,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),90.83,7.109723343855474,12.04,0.72,2cars_2.0m,2,2.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.03000000000002,5.996971334544336,9.48,0.68,2cars_2.5m,2,2.5,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),95.13000000000002,7.8505430869688295,16.83,0.68,2cars_3.0m,2,3.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.84000000000002,6.443446559410327,12.54,0.72,2cars_3.0m,2,3.0,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.7,5.62983460325431,19.14,0.6,3cars_2.0m,3,2.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),72.37,4.989315473483541,13.81,0.6,3cars_2.0m,3,2.0,0
+4,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,73.59166666666668,4.543893429851872,7.133333333333334,0.8,3cars_2.5m,3,2.5,1
+4,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),78.65000000000002,5.637552390029983,12.191666666666666,0.6333333333333333,3cars_2.5m,3,2.5,1
+4,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),75.23333333333335,4.526780889682969,8.775,0.7666666666666667,3cars_2.5m,3,2.5,1
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.11000000000001,5.544031179832788,31.56,0.4,3cars_3.0m,3,3.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),86.20000000000002,5.450394893130944,21.65,0.64,3cars_3.0m,3,3.0,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),67.03,3.824647838504758,13.18,0.64,4cars_2.0m,4,2.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),78.9,4.656982316339511,25.05,0.48,4cars_2.0m,4,2.0,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),76.51,4.360442510224108,22.17,0.48,4cars_2.5m,4,2.5,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),69.0,4.498901327033832,14.66,0.64,4cars_2.5m,4,2.5,0
+4,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+4,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),73.94,4.948517112876968,22.42,0.52,4cars_3.0m,4,3.0,0
+4,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),70.86,4.263036036301103,19.34,0.64,4cars_3.0m,4,3.0,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),93.33000000000001,7.538653176742397,14.54,0.64,2cars_2.0m,2,2.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,102.79000000000002,6.186733017275006,23.24,0.56,2cars_2.5m,2,2.5,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),94.85000000000002,5.887589732927744,15.3,0.56,2cars_2.5m,2,2.5,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,99.35000000000002,7.698009150215101,21.05,0.6,2cars_3.0m,2,3.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),95.13000000000002,7.8505430869688295,16.83,0.68,2cars_3.0m,2,3.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),89.78000000000002,7.5057810475170506,11.48,0.72,2cars_3.0m,2,3.0,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,72.85,5.319109160590414,14.29,0.68,3cars_2.0m,3,2.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),81.69,6.411141914548222,23.13,0.56,3cars_2.0m,3,2.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),77.52,6.0426227847774525,18.96,0.56,3cars_2.0m,3,2.0,0
+5,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,74.56666666666668,4.571931453580019,12.8,0.7333333333333333,3cars_2.5m,3,2.5,1
+5,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),70.90833333333335,4.873762182833983,9.141666666666667,0.7666666666666667,3cars_2.5m,3,2.5,1
+5,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),74.53333333333335,5.242108290110646,12.766666666666667,0.7,3cars_2.5m,3,2.5,1
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.74000000000002,6.208132098180296,32.19,0.52,3cars_3.0m,3,3.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),91.86000000000001,4.810249858205926,27.31,0.48,3cars_3.0m,3,3.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),85.27000000000002,5.036519377734203,20.72,0.68,3cars_3.0m,3,3.0,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.05,4.075806200299049,28.2,0.48,4cars_2.0m,4,2.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),68.92,4.432805703662959,15.07,0.56,4cars_2.0m,4,2.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),72.44,4.846543599594371,18.59,0.56,4cars_2.0m,4,2.0,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,84.76000000000002,3.751898065069201,30.42,0.56,4cars_2.5m,4,2.5,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),80.54,5.164587686300143,26.2,0.44,4cars_2.5m,4,2.5,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),79.58,5.891339799017505,25.24,0.52,4cars_2.5m,4,2.5,0
+5,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.66,3.9978485109405955,31.14,0.52,4cars_3.0m,4,3.0,0
+5,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),69.57,3.870723666271121,18.05,0.52,4cars_3.0m,4,3.0,0
+5,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),74.6,4.391597969662893,23.08,0.56,4cars_3.0m,4,3.0,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.65,6.966385649204613,10.86,0.68,2cars_2.0m,2,2.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.62,5.362863171695855,3.83,0.72,2cars_2.0m,2,2.0,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.56000000000002,6.275346456387959,17.01,0.52,2cars_2.5m,2,2.5,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.85000000000002,7.218667571572085,11.55,0.76,2cars_3.0m,2,3.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),85.87000000000002,6.654560035355298,7.57,0.8,2cars_3.0m,2,3.0,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),79.35,5.985864672864678,20.79,0.6,3cars_2.0m,3,2.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),72.18,5.033315473483541,13.62,0.64,3cars_2.0m,3,2.0,0
+6,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,73.45833333333334,3.162184632243392,9.925,0.7666666666666667,3cars_2.5m,3,2.5,1
+6,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),79.17500000000001,5.012650306515129,15.641666666666667,0.6333333333333333,3cars_2.5m,3,2.5,1
+6,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),74.83333333333334,4.640472231409513,11.3,0.7333333333333333,3cars_2.5m,3,2.5,1
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),100.28000000000002,6.250444364853219,35.73,0.4,3cars_3.0m,3,3.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),89.94000000000001,6.0987417829306105,25.39,0.48,3cars_3.0m,3,3.0,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),76.67,4.884329839887068,22.82,0.6,4cars_2.0m,4,2.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),72.88,5.07727606185798,19.03,0.52,4cars_2.0m,4,2.0,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),86.00000000000001,6.685805951068377,31.66,0.4,4cars_2.5m,4,2.5,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.96000000000002,7.337769063478781,36.62,0.4,4cars_2.5m,4,2.5,0
+6,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+6,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.35,5.081827519434426,23.83,0.48,4cars_3.0m,4,3.0,0
+6,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),71.18,4.420249069682904,19.66,0.6,4cars_3.0m,4,3.0,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),87.75,6.519513348901986,8.96,0.72,2cars_2.0m,2,2.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.52000000000002,5.866484781464758,12.97,0.6,2cars_2.5m,2,2.5,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),87.19000000000001,6.6506845199585625,8.89,0.8,2cars_3.0m,2,3.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),88.53000000000002,7.2225430869688205,10.23,0.76,2cars_3.0m,2,3.0,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.7,5.62983460325431,19.14,0.6,3cars_2.0m,3,2.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),78.36000000000001,5.732477023660866,19.8,0.6,3cars_2.0m,3,2.0,0
+7,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,75.2666666666667,4.707183636475934,13.45,0.7666666666666667,3cars_2.5m,3,2.5,1
+7,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),74.95833333333334,4.27433077784951,13.141666666666667,0.6,3cars_2.5m,3,2.5,1
+7,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),79.4916666666667,4.915714084257159,17.675,0.6,3cars_2.5m,3,2.5,1
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),99.72000000000001,5.924375043729948,35.17,0.36,3cars_3.0m,3,3.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),90.64000000000001,6.378007313613233,26.09,0.52,3cars_3.0m,3,3.0,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.13,5.496999415864476,21.28,0.52,4cars_2.0m,4,2.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),77.72000000000001,4.605735799148256,23.87,0.44,4cars_2.0m,4,2.0,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),79.06,5.103445457339692,24.72,0.48,4cars_2.5m,4,2.5,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.41,5.733241976062916,29.07,0.44,4cars_2.5m,4,2.5,0
+7,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+7,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),69.57,3.870723666271121,18.05,0.52,4cars_3.0m,4,3.0,0
+7,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),73.48,4.878926204673,21.96,0.52,4cars_3.0m,4,3.0,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.77,7.601995728908011,13.98,0.64,2cars_2.0m,2,2.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.53000000000002,5.1066470697492115,17.98,0.64,2cars_2.5m,2,2.5,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.52000000000002,5.421259240234982,9.97,0.64,2cars_2.5m,2,2.5,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.41000000000003,5.755780435555563,2.86,0.8,2cars_2.5m,2,2.5,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,94.10000000000002,8.005209295868367,15.8,0.68,2cars_3.0m,2,3.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),87.19000000000001,6.6506845199585625,8.89,0.8,2cars_3.0m,2,3.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),88.53000000000002,7.2225430869688205,10.23,0.76,2cars_3.0m,2,3.0,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.23,4.079415031065083,8.67,0.72,3cars_2.0m,3,2.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),76.93,5.54922787128889,18.37,0.64,3cars_2.0m,3,2.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),72.93,4.448782894135536,14.37,0.6,3cars_2.0m,3,2.0,0
+8,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,67.1416666666667,3.505321204481528,5.941666666666666,0.7666666666666667,3cars_2.5m,3,2.5,1
+8,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),69.4666666666667,4.478277757241745,8.266666666666667,0.5333333333333333,3cars_2.5m,3,2.5,1
+8,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),76.60833333333336,5.059477947067281,15.408333333333333,0.5333333333333333,3cars_2.5m,3,2.5,1
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.48000000000002,6.624272483350679,31.93,0.52,3cars_3.0m,3,3.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),96.09000000000002,6.678805344263543,31.54,0.48,3cars_3.0m,3,3.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),92.48000000000002,6.206343061352428,27.93,0.52,3cars_3.0m,3,3.0,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.74000000000002,4.281471377853354,28.89,0.4,4cars_2.0m,4,2.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.04,5.531055552331789,21.19,0.52,4cars_2.0m,4,2.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),74.23,4.816406576934589,20.38,0.4,4cars_2.0m,4,2.0,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,89.87000000000002,4.5017202222228,35.53,0.56,4cars_2.5m,4,2.5,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),79.06,5.103445457339692,24.72,0.48,4cars_2.5m,4,2.5,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),80.06,6.129218487014034,25.72,0.48,4cars_2.5m,4,2.5,0
+8,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,79.93,5.0350397053639115,28.41,0.6,4cars_3.0m,4,3.0,0
+8,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.35,5.081827519434426,23.83,0.48,4cars_3.0m,4,3.0,0
+8,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),71.28,4.424469368460314,19.76,0.52,4cars_3.0m,4,3.0,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.81000000000002,7.007933338808961,12.02,0.68,2cars_2.0m,2,2.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.77,7.601995728908011,13.98,0.64,2cars_2.0m,2,2.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),82.59,5.282380791689841,3.8,0.76,2cars_2.0m,2,2.0,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,101.08000000000001,5.79897629381479,21.53,0.6,2cars_2.5m,2,2.5,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),92.62000000000002,5.803589732927743,13.07,0.56,2cars_2.5m,2,2.5,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),83.80000000000001,5.750354204788108,4.25,0.76,2cars_2.5m,2,2.5,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,96.13000000000002,7.709333780471627,17.83,0.64,2cars_3.0m,2,3.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),89.85000000000002,7.218667571572085,11.55,0.76,2cars_3.0m,2,3.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),88.53000000000002,7.2225430869688205,10.23,0.76,2cars_3.0m,2,3.0,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,67.12,4.081976676528436,8.56,0.76,3cars_2.0m,3,2.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),77.3,5.540044598207794,18.74,0.64,3cars_2.0m,3,2.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),78.27000000000001,5.668477023660866,19.71,0.64,3cars_2.0m,3,2.0,0
+9,1.0,120,layout,30,ours_three_term,Ours: unified three-term formula,75.65000000000002,4.381332029733657,11.516666666666667,0.6333333333333333,3cars_2.5m,3,2.5,1
+9,1.0,120,layout,30,rf_terms,Random Forest (three formula terms),77.74166666666669,4.704813143538885,13.608333333333333,0.5666666666666667,3cars_2.5m,3,2.5,1
+9,1.0,120,layout,30,rf_observable,Random Forest (all one-frame observables),71.41666666666669,3.8932940110359757,7.283333333333333,0.7,3cars_2.5m,3,2.5,1
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,97.67000000000002,6.622007613577036,33.12,0.48,3cars_3.0m,3,3.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),99.60000000000002,6.197481412385306,35.05,0.44,3cars_3.0m,3,3.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),85.27000000000002,5.036519377734203,20.72,0.68,3cars_3.0m,3,3.0,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,82.38000000000002,4.088757766059009,28.53,0.44,4cars_2.0m,4,2.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),75.13,5.496999415864476,21.28,0.52,4cars_2.0m,4,2.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),73.4,4.790940626428215,19.55,0.44,4cars_2.0m,4,2.0,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,90.47000000000001,4.454547815407645,36.13,0.52,4cars_2.5m,4,2.5,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),79.06,5.103445457339692,24.72,0.48,4cars_2.5m,4,2.5,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),80.06,6.129218487014034,25.72,0.48,4cars_2.5m,4,2.5,0
+9,1.0,120,layout,25,ours_three_term,Ours: unified three-term formula,83.27,4.821145490446769,31.75,0.52,4cars_3.0m,4,3.0,0
+9,1.0,120,layout,25,rf_terms,Random Forest (three formula terms),69.57,3.870723666271121,18.05,0.52,4cars_3.0m,4,3.0,0
+9,1.0,120,layout,25,rf_observable,Random Forest (all one-frame observables),71.52,4.4946537224592,20.0,0.56,4cars_3.0m,4,3.0,0

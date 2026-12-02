@@ -1,0 +1,15 @@
+{
+  "scenario_id": 42,
+  "scenario_hash": "4301dc2e900fa8bc",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: three-term formula",
+  "chosen_elevator": 1,
+  "robot_origin": 7,
+  "robot_destination": 12,
+  "join_time": 3.7107471178931077,
+  "board_time": 111.0,
+  "exit_time": 139.5,
+  "station_position": 4,
+  "gif": "scenario_0042_ours_three_term.gif",
+  "snapshot": "scenario_0042_ours_three_term_snapshot.png"
+}

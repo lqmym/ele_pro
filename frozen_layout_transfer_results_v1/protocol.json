@@ -1,0 +1,14 @@
+{
+  "training_layout": [
+    3,
+    2.5
+  ],
+  "training_scenes_per_repeat": 120,
+  "same_layout_test_scenes_per_repeat": 30,
+  "repeats": 10,
+  "unseen_layouts": 8,
+  "unseen_scenes_per_layout": 25,
+  "target_layout_training": false,
+  "same_layout_reproduction_tolerance_s": 1e-08,
+  "bootstrap": "crossed scene/model resampling, 5000 draws"
+}

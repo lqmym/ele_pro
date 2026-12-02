@@ -1,0 +1,6 @@
+method_key,method,ndcg_at_3,choice_regret,top1_accuracy,weighted_pairwise_accuracy,test_scenarios,test_groups
+current_three_term,Current unified three-term Ours,0.9152653563825945,0.05098202071526288,0.7857142857142857,0.9150791337147174,14,7
+occupancy_only,Ablation: station occupancy term only,0.8048015473026009,0.11545257637938902,0.5714285714285714,0.7205365754003468,14,7
+spatial_only,Ablation: station spatial term only,0.6522384871013827,0.15289720539378546,0.42857142857142855,0.5663286701695351,14,7
+two_term_direct_door_euclidean,Two-term: Direct Euclidean door distance,0.8060902554813376,0.15760373917008672,0.42857142857142855,0.7406414077053921,14,7
+two_term_via_button_path,Two-term: Via-button route distance,0.8498805310769103,0.09463552863005674,0.6428571428571429,0.8612218802021404,14,7

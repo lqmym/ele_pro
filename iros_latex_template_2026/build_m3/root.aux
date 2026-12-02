@@ -1,0 +1,131 @@
+\relax 
+\citation{klingbeil2010autonomous,ma2022voice,arlt2025humanoid}
+\citation{nikovski2003decision,ramalingam2017submodular}
+\citation{feng2021elevator}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\citation{whitt2014retrospective}
+\citation{klingbeil2010autonomous}
+\citation{ma2022voice}
+\citation{arlt2025humanoid}
+\citation{adachi2025facility}
+\citation{mumm2011proxemics}
+\citation{robal2022cabin}
+\citation{diefenbach2025civil}
+\citation{shiomi2025standing}
+\citation{helbing1995social}
+\citation{kruse2013human}
+\citation{henry2010crowded,kretzschmar2016irl}
+\citation{chen2017sociallyaware}
+\citation{eirale2024socialcost}
+\citation{mavrogiannis2023challenges}
+\citation{biswas2021socnavbench}
+\citation{pirk2022protocol}
+\citation{francis2025guidelines}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Work}{2}{}\protected@file@percent }
+\newlabel{sec:related_work}{{II}{2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {II-A}Elevator Scheduling and Queue Selection}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {II-B}Robotic Elevator Use}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {II-C}In-Cabin Positioning and Human--Robot Interaction}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {II-D}Social Cost Models and Evaluation}{2}{}\protected@file@percent }
+\citation{fishburn1967additive,keeney1971utility}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Method}{3}{}\protected@file@percent }
+\newlabel{sec:method}{{III}{3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-A}Problem Formulation}{3}{}\protected@file@percent }
+\newlabel{eq:decision}{{1}{3}}
+\newlabel{eq:shared_structure}{{2}{3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-B}Movement Cost}{3}{}\protected@file@percent }
+\newlabel{eq:queue_move}{{3}{3}}
+\newlabel{eq:position_move}{{4}{3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-C}Local Occupancy Pressure}{3}{}\protected@file@percent }
+\newlabel{eq:queue_occupancy}{{5}{3}}
+\newlabel{eq:position_occupancy}{{6}{3}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-D}Dynamic Context Conflict}{3}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Overview of the proposed observable two-stage elevator pipeline. A single lobby observation and a single cabin observation are mapped to the same three dimensionless response forms and shared ranking structure; only the observable instantiation and stage-specific nonnegative weights differ. The method does not query an elevator dispatch interface or unobservable future events.}}{4}{}\protected@file@percent }
+\newlabel{fig:system_framework}{{1}{4}}
+\newlabel{eq:queue_floor_gap}{{7}{4}}
+\newlabel{eq:queue_direction}{{8}{4}}
+\newlabel{eq:position_corner}{{9}{4}}
+\newlabel{eq:position_flow}{{10}{4}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-E}Constrained Weight Estimation}{4}{}\protected@file@percent }
+\newlabel{eq:weight_domain}{{11}{4}}
+\citation{mitsubishi2015diamondtrac}
+\@writefile{toc}{\contentsline {subsection}{\numberline {III-F}Online Deployment}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Experimental Setup}{5}{}\protected@file@percent }
+\newlabel{sec:experimental_setup}{{IV}{5}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {IV-A}Manufacturer-Derived Source Simulation}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Source-lobby geometry. Adjacent door centers are $3.0226\,\mathrm  {m}$ apart. The robot observes from a point midway between E2 and E3, $3.0\,\mathrm  {m}$ behind the door line. The diagram shows sensing geometry, not a full reproduction of the manufacturer's elevator capacity or service process.}}{5}{}\protected@file@percent }
+\newlabel{fig:lobby_geometry}{{2}{5}}
+\citation{breiman2001random,friedman2001gradient,burges2005ranknet}
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Frozen model constants and development-selected weights.}}{6}{}\protected@file@percent }
+\newlabel{tab:model_parameters}{{I}{6}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {IV-B}Lobby Comparison Strategies}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {IV-C}Cabin-Position Questionnaire Evaluation}{6}{}\protected@file@percent }
+\citation{jarvelin2002cumulated}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Source-layout simulation and measurement parameters.}}{7}{}\protected@file@percent }
+\newlabel{tab:simulation_parameters}{{II}{7}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {IV-D}Metrics and Statistical Analysis}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {IV-E}Physical Deployment Scope}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Results}{7}{}\protected@file@percent }
+\newlabel{sec:results}{{V}{7}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-A}Lobby Policy Comparison}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-B}Lobby Term Ablation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-C}Frozen-Weight Transfer Across Door Spacings}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-D}Cabin Model Comparison}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-E}Cabin Term Ablation}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-F}Data Efficiency}{8}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {V-G}Deployment Complexity}{8}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Lobby policy comparison after training on 120 scenes. The left panel reports time to the target floor and the right panel reports pre-boarding social exposure. Positions and whiskers show paired comparator-minus-Ours differences and condition-cluster bootstrap $95\%$ intervals; negative values favor the comparator. The right-hand numeric column in each panel gives every strategy's absolute mean. RF--Obs uses all observable features, whereas RF--Terms uses only T1--T3. Nearest-door, shortest-queue, and minimum-context are named by their operational baseline roles here; their equivalent single-term forms are analyzed separately in Fig.\nobreakspace  {}4\hbox {}. The oracle is an unavailable reference.}}{9}{}\protected@file@percent }
+\newlabel{fig:lobby_policy_comparison}{{3}{9}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Complete lobby-term ablation, separated from policy and learning baselines. The seven rows are the full three-term model, all three leave-one-term-out variants, and all three single-term variants. Positions and whiskers are paired differences from Ours and condition-cluster bootstrap $95\%$ intervals, as in Fig.\nobreakspace  {}3\hbox {}; absolute means are printed for every variant.}}{9}{}\protected@file@percent }
+\newlabel{fig:lobby_term_ablation}{{4}{9}}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Discussion}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {VI-A}Efficiency Without a Black-Box Requirement}{9}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Frozen-model transfer to five other three-elevator spacings. All policy and learning baselines are shown; formula ablations remain separate. Plot conventions follow Fig.\nobreakspace  {}3\hbox {}: paired differences with condition-cluster $95\%$ intervals and absolute mean labels. Geometry replicas share the same 60 independent conditions.}}{10}{}\protected@file@percent }
+\newlabel{fig:lobby_spacing_transfer}{{5}{10}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Cabin model comparison on 14 questionnaire scenes from seven wholly held-out geometry groups. Points are means and whiskers are geometry-cluster bootstrap $95\%$ intervals. Circles denote NDCG@$3$ and triangles denote Top-1 accuracy. Formula ablations are reported separately in Fig.\nobreakspace  {}7\hbox {}.}}{10}{}\protected@file@percent }
+\newlabel{fig:cabin_model_comparison}{{6}{10}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Complete cabin-term ablation, separated from learning and formula baselines. The full model, three leave-one-term-out variants, and three single-term variants are evaluated on identical held-out scenes. Whiskers are geometry-cluster bootstrap $95\%$ intervals; higher is better.}}{10}{}\protected@file@percent }
+\newlabel{fig:cabin_term_ablation}{{7}{10}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Training-data efficiency at $10\%$, $20\%$, $50\%$, and $100\%$ of the available training pool. Ours and all six trainable baselines are retrained on identical nested subsets. Thin, low-saturation lines report mean trip time over ten training-subset repeats on the same independent test traffic; faint bands denote Student-$t$ $95\%$ intervals of those repeat means, not condition-cluster test intervals. Non-learning heuristics and the oracle are excluded because their decisions do not depend on training-set size. Lower is better.}}{11}{}\protected@file@percent }
+\newlabel{fig:data_efficiency}{{8}{11}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Three-candidate scoring latency; precomputed inputs and resident models.}}{11}{}\protected@file@percent }
+\newlabel{tab:scoring_latency}{{III}{11}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {VI-B}What the Ablations Establish}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {VI-C}Human-Aware Interpretation}{11}{}\protected@file@percent }
+\citation{mumm2011proxemics,mavrogiannis2023challenges}
+\citation{adachi2025facility,shiomi2025standing}
+\bibstyle{IEEEtran}
+\bibdata{references}
+\bibcite{klingbeil2010autonomous}{1}
+\bibcite{ma2022voice}{2}
+\bibcite{arlt2025humanoid}{3}
+\bibcite{nikovski2003decision}{4}
+\bibcite{ramalingam2017submodular}{5}
+\bibcite{feng2021elevator}{6}
+\bibcite{whitt2014retrospective}{7}
+\bibcite{adachi2025facility}{8}
+\@writefile{toc}{\contentsline {subsection}{\numberline {VI-D}Deployment Scope and Limitations}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Conclusion}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{12}{}\protected@file@percent }
+\bibcite{mumm2011proxemics}{9}
+\bibcite{robal2022cabin}{10}
+\bibcite{diefenbach2025civil}{11}
+\bibcite{shiomi2025standing}{12}
+\bibcite{helbing1995social}{13}
+\bibcite{kruse2013human}{14}
+\bibcite{henry2010crowded}{15}
+\bibcite{kretzschmar2016irl}{16}
+\bibcite{chen2017sociallyaware}{17}
+\bibcite{eirale2024socialcost}{18}
+\bibcite{mavrogiannis2023challenges}{19}
+\bibcite{biswas2021socnavbench}{20}
+\bibcite{pirk2022protocol}{21}
+\bibcite{francis2025guidelines}{22}
+\bibcite{fishburn1967additive}{23}
+\bibcite{keeney1971utility}{24}
+\bibcite{mitsubishi2015diamondtrac}{25}
+\bibcite{breiman2001random}{26}
+\bibcite{friedman2001gradient}{27}
+\bibcite{burges2005ranknet}{28}
+\bibcite{jarvelin2002cumulated}{29}
+\gdef \@abspage@last{13}

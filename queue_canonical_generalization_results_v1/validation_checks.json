@@ -1,0 +1,38 @@
+{
+  "seed": 20260917,
+  "repeats": 10,
+  "total_scenarios": 80,
+  "unique_content_hashes": 80,
+  "canonical_scenarios": 40,
+  "unseen_scenarios": 40,
+  "layout_counts": {
+    "2cars_2.0m": 5,
+    "2cars_2.5m": 5,
+    "2cars_3.0m": 5,
+    "3cars_2.0m": 5,
+    "3cars_2.5m": 40,
+    "3cars_3.0m": 5,
+    "4cars_2.0m": 5,
+    "4cars_2.5m": 5,
+    "4cars_3.0m": 5
+  },
+  "load_counts": {
+    "high": 16,
+    "low": 32,
+    "medium": 32
+  },
+  "traffic_counts": {
+    "balanced": 42,
+    "down_peak": 20,
+    "up_peak": 18
+  },
+  "direction_counts": {
+    "-1": 39,
+    "1": 41
+  },
+  "training_is_canonical_only": true,
+  "all_same_layout_splits_disjoint": true,
+  "all_unseen_disjoint": true,
+  "fraction_sizes_valid": true,
+  "completion_rate": 1.0
+}

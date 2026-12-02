@@ -1,0 +1,281 @@
+repeat,training_fraction,training_scenarios,method_key,method,mean_total_trip_time,mean_social_exposure
+0,0.1,12,ours_three_term,Ours: three terms,64.74166666666669,3.436771121684719
+0,0.1,12,rf_terms,Random forest: three terms,69.93333333333335,4.397199396401792
+0,0.1,12,rf_observable,Random forest: all observables,67.78333333333335,4.034153573842199
+0,0.1,12,ridge_observable,Ridge: all observables,64.73333333333335,3.2600612713511277
+0,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,91.2416666666667,7.276102152181767
+0,0.1,12,mlp_observable,MLP: all observables,70.98333333333335,4.248662006210785
+0,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,75.14166666666668,5.250668408676961
+0,0.2,24,ours_three_term,Ours: three terms,64.74166666666669,3.436771121684719
+0,0.2,24,rf_terms,Random forest: three terms,65.90833333333335,3.3797642928728124
+0,0.2,24,rf_observable,Random forest: all observables,62.29166666666668,3.3062083664154964
+0,0.2,24,ridge_observable,Ridge: all observables,62.60833333333335,3.469604533176552
+0,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,62.350000000000016,3.361433699835003
+0,0.2,24,mlp_observable,MLP: all observables,73.25833333333335,4.900988799307439
+0,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,67.62500000000001,4.303523174766316
+0,0.5,60,ours_three_term,Ours: three terms,66.54166666666669,3.3279462173481544
+0,0.5,60,rf_terms,Random forest: three terms,64.04166666666669,3.156282940564461
+0,0.5,60,rf_observable,Random forest: all observables,64.51666666666668,3.733943896622948
+0,0.5,60,ridge_observable,Ridge: all observables,64.38333333333335,3.5826598886925396
+0,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,67.79166666666669,3.79668888780265
+0,0.5,60,mlp_observable,MLP: all observables,68.06666666666668,4.459309286817057
+0,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,76.33333333333334,6.059280048762532
+0,1.0,120,ours_three_term,Ours: three terms,64.74166666666669,3.436771121684719
+0,1.0,120,rf_terms,Random forest: three terms,61.77500000000001,3.0022644551281377
+0,1.0,120,rf_observable,Random forest: all observables,60.14166666666668,2.915409188644424
+0,1.0,120,ridge_observable,Ridge: all observables,61.908333333333346,3.1794401609568883
+0,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,63.80000000000002,3.4610724621264173
+0,1.0,120,mlp_observable,MLP: all observables,64.76666666666668,3.2184578125126015
+0,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,73.30833333333335,5.261306744134392
+1,0.1,12,ours_three_term,Ours: three terms,104.97500000000004,8.321087772226921
+1,0.1,12,rf_terms,Random forest: three terms,97.90000000000003,8.148345417037387
+1,0.1,12,rf_observable,Random forest: all observables,96.8916666666667,8.00799014677303
+1,0.1,12,ridge_observable,Ridge: all observables,97.77500000000003,8.169209788183592
+1,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,106.30000000000003,9.392577329751164
+1,0.1,12,mlp_observable,MLP: all observables,102.43333333333337,8.88460182758131
+1,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,102.7416666666667,9.124182193188336
+1,0.2,24,ours_three_term,Ours: three terms,109.3916666666667,8.802454276799725
+1,0.2,24,rf_terms,Random forest: three terms,99.33333333333336,8.895895567231639
+1,0.2,24,rf_observable,Random forest: all observables,95.72500000000004,8.500510639870644
+1,0.2,24,ridge_observable,Ridge: all observables,101.50833333333337,9.246891648937432
+1,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,102.9666666666667,9.32825006723085
+1,0.2,24,mlp_observable,MLP: all observables,97.3666666666667,8.145950689883183
+1,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,106.22500000000004,10.217045254909733
+1,0.5,60,ours_three_term,Ours: three terms,100.60000000000004,8.626943511506267
+1,0.5,60,rf_terms,Random forest: three terms,100.4916666666667,8.93157988545402
+1,0.5,60,rf_observable,Random forest: all observables,98.9666666666667,8.756999127024525
+1,0.5,60,ridge_observable,Ridge: all observables,95.1166666666667,8.253337898721457
+1,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,94.67500000000003,8.123266275783307
+1,0.5,60,mlp_observable,MLP: all observables,95.05833333333337,8.015999162900712
+1,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,99.0166666666667,8.975227224504847
+1,1.0,120,ours_three_term,Ours: three terms,100.60000000000004,8.626943511506267
+1,1.0,120,rf_terms,Random forest: three terms,95.94166666666668,7.896038717490106
+1,1.0,120,rf_observable,Random forest: all observables,93.40000000000003,8.148892619182435
+1,1.0,120,ridge_observable,Ridge: all observables,99.4666666666667,8.790414377690613
+1,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,95.1666666666667,8.37721716300534
+1,1.0,120,mlp_observable,MLP: all observables,95.5166666666667,8.197805242428958
+1,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,99.58333333333336,9.272518601859076
+2,0.1,12,ours_three_term,Ours: three terms,90.56666666666668,6.841148616350069
+2,0.1,12,rf_terms,Random forest: three terms,87.27500000000003,5.888607827567586
+2,0.1,12,rf_observable,Random forest: all observables,86.85000000000004,5.878924935462888
+2,0.1,12,ridge_observable,Ridge: all observables,93.7916666666667,7.193913736232085
+2,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,111.72500000000004,9.590967228585377
+2,0.1,12,mlp_observable,MLP: all observables,112.4666666666667,10.221293746342713
+2,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,93.02500000000003,8.526581452015478
+2,0.2,24,ours_three_term,Ours: three terms,88.50000000000003,6.84047322516751
+2,0.2,24,rf_terms,Random forest: three terms,87.13333333333337,6.558566170109768
+2,0.2,24,rf_observable,Random forest: all observables,82.90000000000002,5.42754594294094
+2,0.2,24,ridge_observable,Ridge: all observables,89.95000000000003,6.343612733256095
+2,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,97.72500000000004,8.101578993791763
+2,0.2,24,mlp_observable,MLP: all observables,92.35833333333336,7.74157237315751
+2,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,93.00000000000003,6.8352031276827745
+2,0.5,60,ours_three_term,Ours: three terms,93.55000000000004,6.976097253376953
+2,0.5,60,rf_terms,Random forest: three terms,92.0416666666667,6.067286548597439
+2,0.5,60,rf_observable,Random forest: all observables,92.6166666666667,5.987245453104178
+2,0.5,60,ridge_observable,Ridge: all observables,94.80000000000003,5.986315819981852
+2,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,91.9666666666667,6.019823863506293
+2,0.5,60,mlp_observable,MLP: all observables,102.95833333333336,7.878199675102855
+2,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,96.2416666666667,6.825883658076959
+2,1.0,120,ours_three_term,Ours: three terms,88.50000000000003,6.84047322516751
+2,1.0,120,rf_terms,Random forest: three terms,88.0416666666667,5.7971872606523975
+2,1.0,120,rf_observable,Random forest: all observables,89.94166666666669,6.344899372555688
+2,1.0,120,ridge_observable,Ridge: all observables,94.43333333333337,6.422189552915782
+2,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,85.57500000000003,5.829632808305296
+2,1.0,120,mlp_observable,MLP: all observables,97.2916666666667,6.969762257872905
+2,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,84.94166666666668,5.90506827807898
+3,0.1,12,ours_three_term,Ours: three terms,82.40000000000002,4.268081111048545
+3,0.1,12,rf_terms,Random forest: three terms,79.48333333333336,4.657545548940902
+3,0.1,12,rf_observable,Random forest: all observables,80.4916666666667,4.662067407913781
+3,0.1,12,ridge_observable,Ridge: all observables,79.71666666666668,4.905328763540245
+3,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,98.47500000000004,6.540805245924961
+3,0.1,12,mlp_observable,MLP: all observables,83.6666666666667,6.213151687386103
+3,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,91.3416666666667,6.501724831612512
+3,0.2,24,ours_three_term,Ours: three terms,74.85833333333335,3.3102476500013345
+3,0.2,24,rf_terms,Random forest: three terms,74.54166666666669,3.4060398332352824
+3,0.2,24,rf_observable,Random forest: all observables,77.10000000000001,3.8907603187229856
+3,0.2,24,ridge_observable,Ridge: all observables,76.00833333333335,3.595590275297451
+3,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,74.06666666666668,4.035089214127132
+3,0.2,24,mlp_observable,MLP: all observables,79.72500000000001,3.7837503485790407
+3,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,82.68333333333337,6.165021209274817
+3,0.5,60,ours_three_term,Ours: three terms,75.61666666666669,3.630944711681207
+3,0.5,60,rf_terms,Random forest: three terms,80.06666666666669,5.58160437328013
+3,0.5,60,rf_observable,Random forest: all observables,79.60833333333336,5.160339063578102
+3,0.5,60,ridge_observable,Ridge: all observables,74.43333333333335,3.27398248811144
+3,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,80.52500000000003,5.4362548431517315
+3,0.5,60,mlp_observable,MLP: all observables,77.22500000000001,3.7028971365281778
+3,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,78.40833333333335,3.7550195920018075
+3,1.0,120,ours_three_term,Ours: three terms,75.61666666666669,3.630944711681207
+3,1.0,120,rf_terms,Random forest: three terms,75.57500000000002,4.39980258848695
+3,1.0,120,rf_observable,Random forest: all observables,73.51666666666668,3.861664434922995
+3,1.0,120,ridge_observable,Ridge: all observables,75.00000000000001,3.5910684163245716
+3,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,77.03333333333335,4.2796273411996815
+3,1.0,120,mlp_observable,MLP: all observables,73.00833333333335,3.197729146893498
+3,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,83.0916666666667,5.194006861401664
+4,0.1,12,ours_three_term,Ours: three terms,78.90833333333335,4.809534856037532
+4,0.1,12,rf_terms,Random forest: three terms,73.65000000000002,5.416390221314007
+4,0.1,12,rf_observable,Random forest: all observables,78.23333333333335,4.777736828118277
+4,0.1,12,ridge_observable,Ridge: all observables,83.32500000000003,5.016914318087094
+4,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,97.47500000000004,8.158605185619487
+4,0.1,12,mlp_observable,MLP: all observables,75.48333333333335,4.924219355567639
+4,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,86.43333333333337,6.93529395580266
+4,0.2,24,ours_three_term,Ours: three terms,77.61666666666669,5.276495270773108
+4,0.2,24,rf_terms,Random forest: three terms,83.20833333333334,5.509697186329013
+4,0.2,24,rf_observable,Random forest: all observables,79.70000000000002,5.608928359051773
+4,0.2,24,ridge_observable,Ridge: all observables,76.47500000000001,4.607434541274897
+4,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,77.35833333333335,5.1816885217397095
+4,0.2,24,mlp_observable,MLP: all observables,86.60000000000004,7.865403887297419
+4,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,81.63333333333335,6.393056130546986
+4,0.5,60,ours_three_term,Ours: three terms,73.89166666666668,4.541748622158085
+4,0.5,60,rf_terms,Random forest: three terms,76.78333333333335,5.488357008887704
+4,0.5,60,rf_observable,Random forest: all observables,75.38333333333335,4.4331909918128645
+4,0.5,60,ridge_observable,Ridge: all observables,74.46666666666668,4.353494183725941
+4,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,81.17500000000001,5.4344299874608
+4,0.5,60,mlp_observable,MLP: all observables,76.10833333333335,4.480798541238682
+4,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,85.56666666666669,4.585838868624974
+4,1.0,120,ours_three_term,Ours: three terms,73.59166666666668,4.543893429851872
+4,1.0,120,rf_terms,Random forest: three terms,78.65000000000002,5.637552390029983
+4,1.0,120,rf_observable,Random forest: all observables,75.23333333333335,4.526780889682969
+4,1.0,120,ridge_observable,Ridge: all observables,75.21666666666668,4.61896610687103
+4,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,78.44166666666668,4.949992556355579
+4,1.0,120,mlp_observable,MLP: all observables,80.15000000000003,5.247543939961032
+4,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,77.49166666666669,4.475920169267147
+5,0.1,12,ours_three_term,Ours: three terms,72.00000000000001,5.457740123440825
+5,0.1,12,rf_terms,Random forest: three terms,72.33333333333334,5.184163687610767
+5,0.1,12,rf_observable,Random forest: all observables,80.26666666666668,5.7164848114379145
+5,0.1,12,ridge_observable,Ridge: all observables,78.48333333333335,6.333149052300271
+5,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,93.1666666666667,6.735214602952586
+5,0.1,12,mlp_observable,MLP: all observables,95.20833333333336,8.045799310854967
+5,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,87.12500000000003,7.164926541189836
+5,0.2,24,ours_three_term,Ours: three terms,69.92500000000001,4.511505600156061
+5,0.2,24,rf_terms,Random forest: three terms,72.04166666666669,4.909473624635732
+5,0.2,24,rf_observable,Random forest: all observables,81.75833333333335,6.373310618572821
+5,0.2,24,ridge_observable,Ridge: all observables,82.40000000000002,6.321291419552645
+5,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,90.64166666666668,6.77871662681326
+5,0.2,24,mlp_observable,MLP: all observables,90.5416666666667,7.503913418789936
+5,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,80.41666666666669,6.547703084996673
+5,0.5,60,ours_three_term,Ours: three terms,70.85000000000001,5.202465770052849
+5,0.5,60,rf_terms,Random forest: three terms,72.95000000000002,5.443522261425111
+5,0.5,60,rf_observable,Random forest: all observables,70.88333333333335,4.898601178012195
+5,0.5,60,ridge_observable,Ridge: all observables,79.35000000000004,5.488735511486026
+5,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,70.32500000000002,4.661793499335158
+5,0.5,60,mlp_observable,MLP: all observables,77.97500000000001,6.1208757194722505
+5,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,79.16666666666669,6.734843866690839
+5,1.0,120,ours_three_term,Ours: three terms,74.56666666666668,4.571931453580019
+5,1.0,120,rf_terms,Random forest: three terms,70.90833333333335,4.873762182833983
+5,1.0,120,rf_observable,Random forest: all observables,74.53333333333335,5.242108290110646
+5,1.0,120,ridge_observable,Ridge: all observables,75.19166666666668,5.292368782877054
+5,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,69.64166666666668,4.709866339902082
+5,1.0,120,mlp_observable,MLP: all observables,78.41666666666669,6.03533498523088
+5,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,73.55833333333335,4.837910393699091
+6,0.1,12,ours_three_term,Ours: three terms,77.65833333333335,3.5551628011388194
+6,0.1,12,rf_terms,Random forest: three terms,81.27500000000002,5.598056346330832
+6,0.1,12,rf_observable,Random forest: all observables,76.82500000000002,4.567125119789411
+6,0.1,12,ridge_observable,Ridge: all observables,77.37500000000001,4.2583657550146405
+6,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,97.32500000000003,7.23953002016499
+6,0.1,12,mlp_observable,MLP: all observables,78.69166666666668,4.233567629814986
+6,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,82.23333333333335,5.532847354697872
+6,0.2,24,ours_three_term,Ours: three terms,73.45833333333334,3.162184632243392
+6,0.2,24,rf_terms,Random forest: three terms,85.48333333333335,5.363314571574776
+6,0.2,24,rf_observable,Random forest: all observables,77.95000000000002,4.76980491645293
+6,0.2,24,ridge_observable,Ridge: all observables,78.48333333333335,4.70512291755097
+6,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,75.16666666666669,4.284618454582831
+6,0.2,24,mlp_observable,MLP: all observables,77.30000000000001,4.546954227186678
+6,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,81.53333333333336,4.795479614137658
+6,0.5,60,ours_three_term,Ours: three terms,74.05000000000001,3.3106451169655324
+6,0.5,60,rf_terms,Random forest: three terms,81.36666666666669,5.436184408249768
+6,0.5,60,rf_observable,Random forest: all observables,75.84166666666668,4.991993629979053
+6,0.5,60,ridge_observable,Ridge: all observables,77.99166666666669,4.609377900540659
+6,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,72.71666666666668,4.141498612230384
+6,0.5,60,mlp_observable,MLP: all observables,78.35000000000001,4.6253917917656135
+6,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,76.45000000000002,4.776691006705172
+6,1.0,120,ours_three_term,Ours: three terms,73.45833333333334,3.162184632243392
+6,1.0,120,rf_terms,Random forest: three terms,79.17500000000001,5.012650306515129
+6,1.0,120,rf_observable,Random forest: all observables,74.83333333333334,4.640472231409513
+6,1.0,120,ridge_observable,Ridge: all observables,79.29166666666669,4.838212275677421
+6,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,76.16666666666669,5.294612169337452
+6,1.0,120,mlp_observable,MLP: all observables,76.41666666666669,4.85795141554076
+6,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,78.04166666666669,4.323857755661082
+7,0.1,12,ours_three_term,Ours: three terms,75.2666666666667,4.707183636475934
+7,0.1,12,rf_terms,Random forest: three terms,79.95833333333336,5.655685240365633
+7,0.1,12,rf_observable,Random forest: all observables,84.20000000000003,5.970968888735134
+7,0.1,12,ridge_observable,Ridge: all observables,77.4916666666667,5.181575915021057
+7,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,89.38333333333337,6.610865771342804
+7,0.1,12,mlp_observable,MLP: all observables,87.1166666666667,6.185394541656378
+7,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,88.55000000000003,6.892414277361166
+7,0.2,24,ours_three_term,Ours: three terms,78.55833333333337,4.698218837293069
+7,0.2,24,rf_terms,Random forest: three terms,81.03333333333336,5.612593403687565
+7,0.2,24,rf_observable,Random forest: all observables,75.67500000000001,4.564623957257325
+7,0.2,24,ridge_observable,Ridge: all observables,73.40000000000002,4.18267751509013
+7,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,76.20000000000002,4.646697142012964
+7,0.2,24,mlp_observable,MLP: all observables,89.1666666666667,7.222198633284772
+7,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,74.87500000000001,4.048188422489103
+7,0.5,60,ours_three_term,Ours: three terms,75.2666666666667,4.707183636475934
+7,0.5,60,rf_terms,Random forest: three terms,79.06666666666669,5.475373475235322
+7,0.5,60,rf_observable,Random forest: all observables,82.0416666666667,5.29237356445444
+7,0.5,60,ridge_observable,Ridge: all observables,80.05833333333337,5.052655104311798
+7,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,81.60000000000004,5.080089090150863
+7,0.5,60,mlp_observable,MLP: all observables,77.32500000000002,4.384997047999518
+7,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,77.55000000000001,4.571249256608633
+7,1.0,120,ours_three_term,Ours: three terms,75.2666666666667,4.707183636475934
+7,1.0,120,rf_terms,Random forest: three terms,74.95833333333334,4.27433077784951
+7,1.0,120,rf_observable,Random forest: all observables,79.4916666666667,4.915714084257159
+7,1.0,120,ridge_observable,Ridge: all observables,76.60833333333336,4.589722215143253
+7,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,75.38333333333335,4.409769766613189
+7,1.0,120,mlp_observable,MLP: all observables,72.06666666666668,4.04254586076503
+7,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,87.44166666666669,6.785680815778445
+8,0.1,12,ours_three_term,Ours: three terms,67.20000000000003,3.4947670024086697
+8,0.1,12,rf_terms,Random forest: three terms,80.68333333333337,7.390082327203529
+8,0.1,12,rf_observable,Random forest: all observables,77.9916666666667,7.1101092290198125
+8,0.1,12,ridge_observable,Ridge: all observables,76.88333333333337,6.453025730995003
+8,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,93.73333333333336,7.389948648693357
+8,0.1,12,mlp_observable,MLP: all observables,71.97500000000004,4.573736520510367
+8,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,72.94166666666668,5.081430981650002
+8,0.2,24,ours_three_term,Ours: three terms,66.19166666666669,3.490060711715119
+8,0.2,24,rf_terms,Random forest: three terms,79.0416666666667,6.5359486854562
+8,0.2,24,rf_observable,Random forest: all observables,75.62500000000003,5.154140927048704
+8,0.2,24,ridge_observable,Ridge: all observables,81.15833333333336,6.458398327729174
+8,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,81.0166666666667,6.2830899455273626
+8,0.2,24,mlp_observable,MLP: all observables,82.5916666666667,6.12939809923366
+8,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,67.97500000000002,3.627950341363793
+8,0.5,60,ours_three_term,Ours: three terms,67.1416666666667,3.505321204481528
+8,0.5,60,rf_terms,Random forest: three terms,74.37500000000003,5.059010050620388
+8,0.5,60,rf_observable,Random forest: all observables,77.60000000000004,5.657782002786556
+8,0.5,60,ridge_observable,Ridge: all observables,73.7666666666667,4.928504525763597
+8,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,79.20000000000003,5.71283976510314
+8,0.5,60,mlp_observable,MLP: all observables,77.32500000000003,4.802316117704109
+8,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,78.33333333333336,6.004145718372628
+8,1.0,120,ours_three_term,Ours: three terms,67.1416666666667,3.505321204481528
+8,1.0,120,rf_terms,Random forest: three terms,69.4666666666667,4.478277757241745
+8,1.0,120,rf_observable,Random forest: all observables,76.60833333333336,5.059477947067281
+8,1.0,120,ridge_observable,Ridge: all observables,69.57500000000002,3.763033811295715
+8,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,80.92500000000003,5.81995225507969
+8,1.0,120,mlp_observable,MLP: all observables,70.58333333333336,3.878613057130539
+8,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,82.8916666666667,6.626540323352566
+9,0.1,12,ours_three_term,Ours: three terms,75.45833333333334,4.377720896266917
+9,0.1,12,rf_terms,Random forest: three terms,81.52500000000002,5.301730528708531
+9,0.1,12,rf_observable,Random forest: all observables,78.05000000000001,4.786240895999114
+9,0.1,12,ridge_observable,Ridge: all observables,81.58333333333334,5.059426407770807
+9,0.1,12,gradient_boosting_observable,Gradient boosting: all observables,94.87500000000003,6.854686837106286
+9,0.1,12,mlp_observable,MLP: all observables,87.9666666666667,6.288893969574594
+9,0.1,12,pairwise_ltr_observable,Pairwise linear LTR: all observables,85.55000000000001,6.257907562665787
+9,0.2,24,ours_three_term,Ours: three terms,75.45833333333334,4.377720896266917
+9,0.2,24,rf_terms,Random forest: three terms,82.23333333333335,5.388487311182431
+9,0.2,24,rf_observable,Random forest: all observables,80.60833333333335,5.420526310659525
+9,0.2,24,ridge_observable,Ridge: all observables,78.15833333333335,4.45881561334097
+9,0.2,24,gradient_boosting_observable,Gradient boosting: all observables,77.54166666666669,4.985146000707059
+9,0.2,24,mlp_observable,MLP: all observables,84.8666666666667,5.911060341854677
+9,0.2,24,pairwise_ltr_observable,Pairwise linear LTR: all observables,89.05833333333337,6.38768630658012
+9,0.5,60,ours_three_term,Ours: three terms,80.94166666666668,5.110790571118298
+9,0.5,60,rf_terms,Random forest: three terms,78.28333333333335,4.937892880799412
+9,0.5,60,rf_observable,Random forest: all observables,73.33333333333334,4.146917886713348
+9,0.5,60,ridge_observable,Ridge: all observables,83.45833333333334,5.915255100809395
+9,0.5,60,gradient_boosting_observable,Gradient boosting: all observables,73.53333333333335,4.152869744180391
+9,0.5,60,mlp_observable,MLP: all observables,82.76666666666668,5.194453477454202
+9,0.5,60,pairwise_ltr_observable,Pairwise linear LTR: all observables,84.90833333333335,6.435434141082102
+9,1.0,120,ours_three_term,Ours: three terms,75.65000000000002,4.381332029733657
+9,1.0,120,rf_terms,Random forest: three terms,77.74166666666669,4.704813143538885
+9,1.0,120,rf_observable,Random forest: all observables,71.41666666666669,3.893294011035976
+9,1.0,120,ridge_observable,Ridge: all observables,74.80000000000001,4.526867265778185
+9,1.0,120,gradient_boosting_observable,Gradient boosting: all observables,71.17500000000001,3.828031327548295
+9,1.0,120,mlp_observable,MLP: all observables,76.71666666666668,4.33008174900561
+9,1.0,120,pairwise_ltr_observable,Pairwise linear LTR: all observables,82.51666666666668,6.19720307637188

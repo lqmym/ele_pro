@@ -1,0 +1,21 @@
+{
+  "source_profile": "M3",
+  "pitch_m": 3.0226,
+  "old_figures_preserved": true,
+  "summaries": {
+    "manufacturer_all_source_model_comparison_v1/summary.csv": "0bd0822be6dfd1a35d096a8897fd3c072aeca2bacf07b592e76205d41b4023a4",
+    "manufacturer_all_source_model_comparison_v1/paired_comparisons.csv": "2e798f16d446b96a1de7b44e48b7dcd0ef1ee33ff126940e4253b19478d34037",
+    "manufacturer_m3_data_efficiency_results_v1/summary.csv": "1470bb0c79f24d4249ead7c206af191e9fb9f24c8e926fcd27ccd70483e4452c",
+    "manufacturer_m3_data_efficiency_results_v1/scoring_latency_summary.csv": "cd083ef94b2bb1603c6c0cce76038f92fc4e9aa36466b7e85e7fc280654199d1"
+  },
+  "paired_plot_mean_labels": "absolute means; positions/intervals=comparator minus Ours",
+  "paired_interval": "10000 matched-case cluster bootstrap draws, conditional on fitted models",
+  "learning_curve_band": "Student-t interval of ten training-repeat means on fixed test traffic",
+  "figures": [
+    "lobby_policy_m3",
+    "lobby_ablation_m3",
+    "lobby_transfer_m3",
+    "data_efficiency_m3",
+    "lobby_geometry_m3"
+  ]
+}

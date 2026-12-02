@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "case_count": 1752,
+  "factor_block_counts": {
+    "arrival_speed_queue": 720,
+    "capacity_stress": 480,
+    "door_spacing": 120,
+    "observation_depth": 120,
+    "observation_position": 96,
+    "task_and_background": 216
+  },
+  "both_robot_directions_present": true,
+  "both_near_doors_present": true,
+  "arrival_gap_values_seconds": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "robot_speed_values_mps": [
+    0.35,
+    0.5,
+    0.6,
+    0.75,
+    1.0,
+    1.25
+  ],
+  "queue_values": [
+    0,
+    3,
+    5,
+    8,
+    9,
+    12
+  ],
+  "onboard_values": [
+    0,
+    4,
+    8,
+    9
+  ],
+  "door_spacing_values_m": [
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5
+  ],
+  "observation_depth_values_m": [
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "target_span_values_floors": [
+    2,
+    4,
+    6
+  ],
+  "background_levels": [
+    "heavy",
+    "moderate",
+    "none"
+  ],
+  "far_eta_strictly_earlier_in_all_cases": true,
+  "competitive_queues_equal_social_cost": true,
+  "positive_distance_conflict_case_count": 1728,
+  "valid_conflict_case_count": 1728,
+  "without_move_selects_far_in_all_valid_conflicts": true,
+  "all_forced_runs_completed": true,
+  "movement_term_choice_change_count": 1048,
+  "movement_reversal_opportunity_count": 648,
+  "movement_term_helpful_switch_count": 392,
+  "movement_term_harmful_switch_count": 656,
+  "three_way_oracle_third_choice_count": 72,
+  "equal_distance_negative_controls_present": true
+}

@@ -1,0 +1,12 @@
+{
+  "geometry_executions": 2850,
+  "independent_conditions": 450,
+  "matched_training_subsets": true,
+  "source_models": 70,
+  "all_full_model_weights_valid": true,
+  "vectorized_weight_objective_matches_execution": true,
+  "all_candidates_complete": true,
+  "selected_from_validation_only": true,
+  "full_comparison_methods": 17,
+  "test_scenarios_per_repeat": 1080
+}

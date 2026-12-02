@@ -1,0 +1,76 @@
+{
+  "formula_term_order": [
+    "move",
+    "social",
+    "future"
+  ],
+  "queue_recommended_weights": {
+    "move": 0.1,
+    "social": 0.3,
+    "future": 0.6
+  },
+  "queue_training_candidate_weights": {
+    "move": 0.1,
+    "social": 0.3,
+    "future": 0.6
+  },
+  "queue_training_candidate_accepted": true,
+  "queue_acceptance_rule": "The equal-minus-candidate paired mean trip-time 95% CI must be strictly above zero; social exposure is a secondary outcome.",
+  "queue_unconstrained_time_weights": {
+    "move": 0.1,
+    "social": 0.3,
+    "future": 0.6
+  },
+  "station_recommended_weights": {
+    "move": 0.3333333333333333,
+    "social": 0.3333333333333333,
+    "future": 0.3333333333333333
+  },
+  "station_training_candidate_weights": {
+    "move": 0.275,
+    "social": 0.575,
+    "future": 0.15
+  },
+  "station_training_candidate_accepted": false,
+  "selection_protocol": {
+    "queue": "Minimum development mean trip time with every term weight at least 0.05; social exposure is reported secondarily.",
+    "station": "Maximum development questionnaire NDCG@3, then minimum choice regret; retain equal weights if the candidate fails the held-out NDCG/regret safeguard."
+  },
+  "queue_base_config": {
+    "floors": 13,
+    "robot_origin_floor": 6,
+    "robots_per_scenario": 8,
+    "robot_post_board_delay": 5.0,
+    "elevator_count": 3,
+    "elevator_capacity": 9,
+    "floor_travel_time": 2.5,
+    "door_dwell_time": 4.0,
+    "time_step": 0.25,
+    "max_time": 1200.0,
+    "robot_speed": 1.0,
+    "robot_start_y": -3.0,
+    "door_center_spacing": 2.5,
+    "queue_spacing": 0.8,
+    "safe_distance": 1.0,
+    "future_arrival_horizon": 600.0,
+    "future_arrival_rate": 0.12,
+    "cabin_rows": 3,
+    "cabin_cols": 3,
+    "queue_formula_weights": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "station_formula_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "robot_observation_x": 1.25,
+    "door_centers_x": [
+      -2.5,
+      0.0,
+      2.5
+    ]
+  }
+}

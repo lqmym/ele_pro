@@ -1,0 +1,458 @@
+{
+  "A1": [
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    }
+  ],
+  "A3": [
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    }
+  ],
+  "A4": [
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    }
+  ],
+  "A5": [
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "A6": [
+    {
+      "scene_id": "P03",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P01",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q03",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q01",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    }
+  ],
+  "B3": [
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    }
+  ],
+  "B4": [
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    }
+  ],
+  "B5": [
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "B",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "C",
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "B6": [
+    {
+      "scene_id": "P04",
+      "stage": "P",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "scene_id": "P02",
+      "stage": "P",
+      "codes": [
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "scene_id": "Q04",
+      "stage": "Q",
+      "codes": [
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "scene_id": "Q02",
+      "stage": "Q",
+      "codes": [
+        "C",
+        "B",
+        "A"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "formula_weights": [
+    0.15,
+    0.1,
+    0.75
+  ],
+  "best_terms_family": "random_forest",
+  "best_observable_family": "random_forest",
+  "learning_model_parameters": {
+    "terms:ridge": {
+      "alpha": 0.01
+    },
+    "terms:random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 3
+    },
+    "terms:hist_gradient_boosting": {
+      "l2_regularization": 1.0,
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 7
+    },
+    "terms:mlp": {
+      "alpha": 0.001,
+      "hidden_layer_sizes": [
+        32,
+        16
+      ]
+    },
+    "terms:pairwise_ltr": {
+      "C": 0.01
+    },
+    "observable:ridge": {
+      "alpha": 0.01
+    },
+    "observable:random_forest": {
+      "max_depth": 5,
+      "min_samples_leaf": 8
+    },
+    "observable:hist_gradient_boosting": {
+      "l2_regularization": 1.0,
+      "learning_rate": 0.03,
+      "max_leaf_nodes": 7
+    },
+    "observable:mlp": {
+      "alpha": 0.001,
+      "hidden_layer_sizes": [
+        16
+      ]
+    },
+    "observable:pairwise_ltr": {
+      "C": 0.1
+    }
+  }
+}

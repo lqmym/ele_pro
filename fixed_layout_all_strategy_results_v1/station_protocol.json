@@ -1,0 +1,11 @@
+{
+  "questionnaire_scenarios": 76,
+  "candidate_positions": 378,
+  "independent_geometry_groups": 38,
+  "development_geometry_groups": 31,
+  "held_out_geometry_groups": 7,
+  "held_out_scenarios": 14,
+  "bootstrap_unit": "geometry_group",
+  "bootstrap_replicates": 20000,
+  "strategies": 14
+}

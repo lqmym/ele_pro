@@ -1,0 +1,23 @@
+{
+  "development_scenarios": 720,
+  "validation_scenarios": 360,
+  "training_scenarios": 1080,
+  "w_movement": 0.25,
+  "w_occupancy": 0.4,
+  "w_context": 0.35,
+  "rf_terms_parameters": "{\"max_depth\": 5, \"min_samples_leaf\": 8}",
+  "rf_observable_parameters": "{\"max_depth\": 5, \"min_samples_leaf\": 8}",
+  "ours_three_term_mean_trip_time": 81.93958333333333,
+  "ours_three_term_mean_social_exposure": 5.786288946716829,
+  "rf_observable_mean_trip_time": 72.09930555555555,
+  "rf_observable_mean_social_exposure": 4.823528023901083,
+  "rf_terms_mean_trip_time": 75.51597222222222,
+  "rf_terms_mean_social_exposure": 5.225149394267912,
+  "budget": "full",
+  "development_per_stratum": 8,
+  "validation_per_stratum": 4,
+  "replicate": 0,
+  "station_w_movement": 0.2,
+  "station_w_occupancy": 0.7,
+  "station_w_context": 0.1
+}

@@ -1,0 +1,1085 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% IROS / IEEE RAS PaperPlaza starter
+% Main document name kept as root.tex for PaperPlaza compatibility.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{url}
+
+\title{Paper Title}
+
+% Keep the review manuscript anonymous when required by the target IROS year.
+% Replace this block with the real author list for the camera-ready version.
+\author{Anonymous Authors}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract}
+Mobile robots must choose both an elevator door in a shared lobby and a
+standing position inside the cabin without access to elevator dispatch state.
+We formulate these decisions using one normalized three-term cost structure
+for movement, occupancy pressure, and context conflict. An exploratory
+manufacturer-derived three-elevator benchmark compares formula ablations,
+observable heuristics, and six learning baselines using only the basic
+observations required by the formula. On the original 60 test conditions,
+the proposed policy reaches its target floor in $71.947\,\mathrm{s}$ on
+average, versus $78.877\,\mathrm{s}$ for LambdaMART and
+$81.447\,\mathrm{s}$ for a random forest, with lower mean pre-boarding
+personal-space exposure than all six learning baselines. The model uses three
+nonnegative weights and an explicit mapping from six observable or known-task
+quantities to interpretable costs. Questionnaire evaluation separately tests
+agreement with human cabin-position preferences. The source layout and input
+protocol were selected retrospectively, and an additional 120-condition
+evaluation does not preserve the performance ordering. The findings therefore
+support a compact, auditable representation in the tested regime, rather than
+universal task-time or social superiority.
+\end{abstract}
+
+\section{Introduction}
+
+Elevators remain a practical bottleneck for mobile service robots operating in
+multi-floor buildings. Existing systems have demonstrated the perception and
+manipulation skills needed to call an elevator, press a button, and enter or
+leave the cabin \cite{klingbeil2010autonomous,ma2022voice,arlt2025humanoid}.
+However, successful operation also requires two coupled spatial decisions that
+receive less attention: which door to approach when several elevators serve the
+same lobby, and where to stand after boarding. A poor lobby choice can add an
+entire service cycle, whereas a poor cabin position can reduce personal space
+or obstruct passengers who subsequently enter and leave.
+
+These decisions are particularly difficult without an elevator-control
+interface. A robot in a public lobby may observe door geometry, visible queues,
+and each car's displayed floor and direction, but it generally cannot observe
+registered car calls, future stops, passenger destinations, or the dispatch
+plan. Consequently, the nearest door, shortest queue, and nearest displayed car
+are each incomplete proxies for end-to-end delay. Inside the cabin, the robot
+must make a different-looking decision from local geometry and occupancy, yet
+the underlying concerns are related: reaching a candidate, preserving space
+around people, and avoiding a location that conflicts with the evolving task
+context. Treating the lobby and cabin as unrelated modules makes these shared
+design concerns difficult to inspect and validate.
+
+We formulate both stages as candidate ranking with a common normalized
+three-term cost structure. The terms represent movement burden, local occupancy
+pressure, and dynamic context conflict. Their response forms and cost direction
+are shared, while their observable instantiations remain stage-specific. In the
+lobby, context is derived from the displayed floor, displayed direction, and
+the robot's desired travel direction. In the cabin, it represents preference
+for peripheral positions and conflict with an assumed door-to-center passenger
+flow. The model uses a single observation and does not estimate an unavailable
+exact arrival time. It is also independent of a fixed number of doors or a
+fixed $3\times3$ cabin grid.
+
+The goal is not to claim that a three-weight linear score can reconstruct the
+hidden elevator process more accurately than every learned predictor. Instead,
+we ask whether an explicitly structured model can retain competitive task
+performance while being easier to interpret, audit, and reuse across the two
+stages. This distinction is important for embodied deployment: a small score
+can be checked against physical and social assumptions, whereas a model trained
+on counterfactual simulator outcomes may also learn simulator-specific
+regularities.
+
+The main contributions are:
+\begin{itemize}
+    \item a dimensionless three-term decision model that gives lobby elevator
+    selection and in-cabin position selection the same optimization structure
+    while using only stage-appropriate, publicly observable inputs;
+    \item an evaluation protocol that compares all formula ablations,
+    observable heuristics, random references, and learning-based rankers under
+    matched conditions, using counterfactual execution for lobby choices and
+    geometry-group isolation for questionnaire data; and
+    \item an exploratory manufacturer-derived source-layout study comparing
+    explicit cost integration with six learning baselines under the same
+    formula-dependent observations, together with scoring-cost measurements
+    and cabin rankings evaluated against held-out human preferences.
+\end{itemize}
+
+The lobby study uses a 150-scene source training pool, ten stratified
+120-scene training subsets, and 60 fixed independent test conditions, and
+evaluates 17 strategies. Each learning baseline is refitted using the same
+six basic inputs, and training repeats are not counted as independent test
+conditions. The cabin study uses 76 questionnaire
+scenes across four grid sizes and evaluates 14 strategies on seven wholly
+held-out geometry groups. We report task time and social exposure for lobby
+selection, and graded ranking, exact first-choice agreement, and preference
+regret for cabin positioning. Real-robot trials are treated separately as a
+feasibility study because only the proposed policy is deployed on hardware.
+
+\section{Related Work}
+\label{sec:related_work}
+
+\subsection{Elevator Scheduling and Queue Selection}
+
+Elevator group control is commonly formulated as a system-level stochastic
+optimization problem. Nikovski and Brand compute expected waiting costs with
+an embedded Markov-chain model and dynamic programming, while Ramalingam
+\emph{et al.} cast hall-call assignment as submodular maximization under
+matroid constraints \cite{nikovski2003decision,ramalingam2017submodular}.
+These methods can exploit controller-side state and assign cars to calls.
+Feng and Redner instead study elevator arrivals through an event-based model,
+showing how finite capacity, passenger arrivals, and multiple cars can produce
+nonlinear waiting and congestion effects \cite{feng2021elevator}. Such results
+also caution against interpreting displayed floor distance as an exact arrival
+time. Our setting is different: the robot neither controls the elevators nor
+accesses a dispatch interface, future stops, registered car calls, or passenger
+destinations. It must select among elevator doors using only observations
+available in the public lobby.
+
+The choice cannot in general be reduced to joining the shortest visible queue.
+Whitt shows that shortest-queue rules need not minimize delay when service-time
+information is incomplete or service distributions differ
+\cite{whitt2014retrospective}. This motivates treating local occupancy and the
+observable elevator state as complementary decision cues instead of assuming
+that either queue length or car position is sufficient by itself.
+
+\subsection{Robotic Elevator Use}
+
+Research on autonomous elevator use has largely focused on executing the
+ride. Klingbeil \emph{et al.} detect, interpret, and press previously unseen
+elevator buttons \cite{klingbeil2010autonomous}. Ma \emph{et al.} incorporate
+voice requests into a reinforcement-learning policy for clearing a blocked
+entrance \cite{ma2022voice}, whereas Arlt \emph{et al.} combine autonomous
+operation with requesting human assistance when the robot lacks an actionable
+space \cite{arlt2025humanoid}. Beyond robot control, Adachi and Kakio show that
+voice and light signals from elevator facilities can affect users' impressions
+and perceived waiting during robot--elevator encounters
+\cite{adachi2025facility}. These studies establish important perception,
+manipulation, navigation, and communication components. They do not, however,
+provide one decision representation for both selecting among multiple lobby
+doors and selecting a socially appropriate position after boarding.
+
+\subsection{In-Cabin Positioning and Human--Robot Interaction}
+
+Position selection inside an elevator is not purely geometric. Human--robot
+proxemics depends on psychological factors such as gaze and perceived
+likability in addition to physical separation \cite{mumm2011proxemics}.
+Long-term observations in a smart elevator further show that passengers use
+different regions when riding alone and when sharing the cabin, and tend to
+respond to the available free space and the positions of others
+\cite{robal2022cabin}. Work on civil inattention similarly indicates that
+comfort in brief public encounters involves privacy, autonomy, and security,
+so interpersonal distance alone is an incomplete explanation
+\cite{diefenbach2025civil}.
+
+Most directly, Shiomi \emph{et al.} study robot standing positions and voice
+cues in a social elevator: preferred positions change with occupancy, and a
+voice cue can improve impressions of the interaction
+\cite{shiomi2025standing}. We therefore do not claim that robot standing-position
+selection is itself new. Instead, we use these findings to motivate a candidate
+cost that jointly represents access, local occupancy pressure, and spatial or
+interaction context, and we connect that representation to the preceding
+lobby-choice stage.
+
+\subsection{Social Cost Models and Evaluation}
+
+Socially aware navigation has been represented with both analytic and learned
+costs. The social-force model describes motion using a desired-velocity term
+and nonlinear repulsion from people and boundaries \cite{helbing1995social}.
+Kruse \emph{et al.} distinguish comfort, naturalness, and sociability, noting
+that a robot may preserve interpersonal distance yet still violate a social
+rule by cutting a queue or entering an elevator before passengers leave
+\cite{kruse2013human}. This distinction is directly relevant to our
+lobby metric: queue exposure is not treated as a collision surrogate alone.
+
+Learning-based work captures richer interactions from data. Henry \emph{et
+al.} learn crowd-aware navigation costs from demonstrations with inverse
+reinforcement learning, and Kretzschmar \emph{et al.} fit a distribution over
+socially compliant trajectories
+\cite{henry2010crowded,kretzschmar2016irl}. Chen \emph{et al.} use deep
+reinforcement learning to balance time efficiency and norm-compliant pedestrian
+avoidance \cite{chen2017sociallyaware}. Most closely related to queuing,
+Eirale \emph{et al.} learn an additional social cost map that prevents a
+classical planner from cutting static queues or interaction groups
+\cite{eirale2024socialcost}. Their task-specific map requires learned spatial
+patterns and perception of person locations; our lobby policy instead ranks
+already observed elevator-door alternatives with three scalar terms. Together,
+these approaches illustrate a central trade-off: handcrafted costs expose their
+assumptions, whereas learned models can capture richer responses but require
+suitable behavioral data and may inherit the support of their training
+distribution. The broader survey by Mavrogiannis \emph{et al.} further
+identifies context dependence, behavior design, and inconsistent evaluation as
+persistent challenges \cite{mavrogiannis2023challenges}.
+
+Accordingly, efficiency alone is insufficient for evaluation. SocNavBench
+reports navigation efficiency together with motion quality and pedestrian
+disruption under repeatable scenarios \cite{biswas2021socnavbench}. Pirk
+\emph{et al.} complement computed metrics with in-situ questionnaires in
+canonical human--robot encounters \cite{pirk2022protocol}, and Francis
+\emph{et al.} organize evaluation around safety, comfort, legibility,
+politeness, social competency, agent understanding, proactivity, and contextual
+appropriateness \cite{francis2025guidelines}. These recommendations motivate
+our combination of task-time evaluation, controlled ablations, and
+human-preference measures for standing-position selection.
+
+Taken together, prior work typically addresses elevator dispatch, robot
+operation, lobby waiting, in-cabin positioning, or social-navigation evaluation
+as separate problems. We formulate lobby elevator choice and in-cabin standing
+selection as two instances of candidate ranking with the same normalized
+three-term cost structure, while retaining scenario-specific observable
+mappings and nonnegative weights. Thus, the claimed unification is at the
+decision and response-structure level---not an assertion that the two stages
+share identical physical variables. This structure is designed for
+interpretability, low sensing requirements, and reuse across the two stages,
+rather than for access to an unavailable elevator-control oracle.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Problem Formulation}
+
+We consider two consecutive decisions made by a service robot: selecting an
+elevator door in a multi-elevator lobby ($s=Q$), and selecting a standing
+position after boarding ($s=P$). The candidate sets are the available elevator
+doors, $\mathcal{C}_Q$, and the unoccupied, reachable cabin cells,
+$\mathcal{C}_P$, respectively. The robot observes each scene once at the
+decision instant. It does not query the elevator controller, future stops,
+registered car calls, passenger destinations, or car load sensors.
+
+For either stage, candidate $c$ is represented by three dimensionless costs,
+$\boldsymbol{\phi}^{s}(c)=[\phi_1^s(c),\phi_2^s(c),\phi_3^s(c)]^\top$. We rank
+candidates using
+\begin{equation}
+    J_s(c)=\sum_{k=1}^{3}w_k^s\phi_k^s(c), \qquad
+    c_s^*=\arg\min_{c\in\mathcal{C}_s}J_s(c),
+    \label{eq:decision}
+\end{equation}
+where $w_k^s\geq0$ and $\sum_k w_k^s=1$. The stages share the following
+response structure:
+\begin{equation}
+\begin{aligned}
+\phi_1^s&=\frac{d_s}{d_{s,\max}}, &
+\phi_2^s&=\frac{\rho_s}{1+\rho_s},\\
+\phi_3^s&=\frac{\delta_s+I_s}{2}.&&
+\end{aligned}
+\label{eq:shared_structure}
+\end{equation}
+The three terms denote movement cost, local occupancy pressure, and dynamic
+context conflict. All lie in $[0,1]$ (with $\phi_2^s<1$ for finite pressure),
+and lower values are preferred. The unification in
+\eqref{eq:shared_structure} concerns the decision semantics and response
+functions; the observable that instantiates each response remains
+stage-specific.
+
+Equation~\eqref{eq:decision} has the form of an additive multiattribute value
+model. Classical additive representations are exact only under appropriate
+preference- or utility-independence assumptions
+\cite{fishburn1967additive,keeney1971utility}. We use that theory as a
+transparent design basis rather than claiming that physical movement,
+crowding, and context are behaviorally independent in every elevator scene.
+Normalization places the attributes on a common cost scale, and nonnegative
+weights make the rule Pareto-monotone: improving one term while leaving the
+others unchanged cannot worsen a candidate's score. Because every full-model
+weight is strictly positive, a candidate that strictly dominates another on
+at least one term and is no worse on the rest is always preferred. The
+separate ablation experiments test whether this additive approximation is
+empirically useful in each stage; they do not convert the independence
+assumption into a behavioral fact.
+
+Fig.~\ref{fig:system_framework} summarizes the complete two-stage pipeline.
+The same candidate-ranking operation is retained from lobby observation to
+cabin positioning, while each stage maps its own observable geometry,
+occupancy, and context into the shared response forms.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.99\textwidth]{figures/system_framework.pdf}
+    \caption{Overview of the proposed observable two-stage elevator pipeline.
+    A single lobby observation and a single cabin observation are mapped to
+    the same three dimensionless response forms and shared ranking structure;
+    only the observable instantiation and stage-specific nonnegative weights
+    differ. The method does not query an elevator dispatch interface or
+    unobservable future events.}
+    \label{fig:system_framework}
+\end{figure*}
+
+\subsection{Movement Cost}
+
+At the lobby, let $p_{\mathrm{obs}}$ be a fixed observation position that does
+not obstruct existing queues, and let $p_{\mathrm{door}}(c)$ be the center of
+door $c$. Inside the cabin, let $p_{\mathrm{ent}}$ denote the entrance and
+$p_c$ a candidate cell. The stage-specific distances and normalizers are
+\begin{align}
+ d_Q(c)&=\lVert p_{\mathrm{obs}}-p_{\mathrm{door}}(c)\rVert_2,
+&d_{Q,\max}&=\max_{j\in\mathcal{C}_Q}d_Q(j),
+\label{eq:queue_move}\\
+ d_P(c)&=d_{\mathrm{path}}(p_{\mathrm{ent}},p_c),
+&d_{P,\max}&=\max_{j\in\mathcal{C}_P}d_P(j).
+\label{eq:position_move}
+\end{align}
+Substitution into $\phi_1^s=d_s/d_{s,\max}$ yields the two normalized costs.
+The lobby distance terminates at the door rather than the tail of the queue,
+preventing queue occupancy from being counted in both the first and second
+terms. The cabin distance is the shortest grid path that avoids occupied
+cells. Degenerate cases in which all feasible candidates have zero distance
+are assigned zero movement cost. Because the normalizers are derived from the
+current candidate set, these expressions do not assume three doors or a
+$3\times3$ cabin.
+
+\subsection{Local Occupancy Pressure}
+
+We first map the stage-specific observation to a nonnegative pressure ratio
+$\rho_s$, and then apply the shared saturating response in
+\eqref{eq:shared_structure}. For lobby selection,
+\begin{equation}
+\rho_Q(c)=\frac{N_Q(c)}{C},\qquad
+\phi_2^Q(c)=\frac{N_Q(c)}{N_Q(c)+C},
+\label{eq:queue_occupancy}
+\end{equation}
+where $N_Q(c)$ is the visible number of people waiting at door $c$ and $C$ is
+the rated car capacity. This is a perceptual and service-pressure proxy, not a
+hard prediction of whether the robot will board the next car.
+
+For cabin positioning, let $d_{\mathrm{near}}(c)$ be the Euclidean distance
+from candidate $c$ to the nearest person and let $d_0$ be a personal-space
+scale. We define
+\begin{equation}
+\rho_P(c)=\frac{d_0}{d_{\mathrm{near}}(c)},\qquad
+\phi_2^P(c)=\frac{d_0}{d_{\mathrm{near}}(c)+d_0}.
+\label{eq:position_occupancy}
+\end{equation}
+When no person is present, $\phi_2^P(c)=0$. In both stages the response is
+monotone but has diminishing marginal sensitivity: an additional person has a
+larger effect when a queue is short, and a reduction in interpersonal distance
+has a larger effect at close range. The anchor $d_0$ has the explicit
+interpretation $\phi_2^P=0.5$ when $d_{\mathrm{near}}=d_0$.
+
+\subsection{Dynamic Context Conflict}
+
+The third term combines a continuous positional disadvantage $\delta_s$ and a
+binary conflict indicator $I_s$. Their internal coefficient is fixed to one,
+so neither component is privileged before the outer task weight $w_3^s$ is
+learned.
+
+For lobby selection, let $r(f)$ be the rank of floor $f$ in the ordered service
+set $\mathcal{F}$. This avoids arithmetic errors in buildings that omit a floor
+label, such as floor zero. If the waiting, target, and displayed car floors are
+$f_w$, $f_t$, and $f_c$, respectively, define
+\begin{equation}
+\begin{aligned}
+\Delta_Q^{\max}(f_w)
+ &=\max_{f\in\{f_{\min},f_{\max}\}}|r(f)-r(f_w)|,\\
+\delta_Q(c)&=\frac{|r(f_c)-r(f_w)|}{\Delta_Q^{\max}(f_w)}.
+\end{aligned}
+\label{eq:queue_floor_gap}
+\end{equation}
+Let $d_r=\operatorname{sgn}(r(f_t)-r(f_w))$ be the robot's travel direction
+and $d_c\in\{-1,0,+1\}$ the displayed car direction, where zero denotes an
+idle car. A car is direction-compatible only when it is on the side from which
+it can approach the waiting floor while serving $d_r$, and its arrow is either
+idle or agrees with $d_r$:
+\begin{equation}
+I_Q(c)=
+\begin{cases}
+0, & \substack{[r(f_w)-r(f_c)]d_r\geq0,\\
+                 d_c=0\ \lor\ d_c=d_r,}\\
+1, & \text{otherwise}.
+\end{cases}
+\label{eq:queue_direction}
+\end{equation}
+Thus $\phi_3^Q(c)=[\delta_Q(c)+I_Q(c)]/2$. This quantity is deliberately
+described as an observable context cost, not an estimated arrival time: a
+single floor-and-direction display cannot reveal unknown intermediate stops or
+future dispatch decisions.
+
+For cabin positioning, we assume that passengers may enter, leave, or pass
+through the cabin during the ride, with the main flow running from the door
+toward the central region. Let $\mathcal{K}$ be the cabin corners and
+$\mathcal{G}$ all grid cells. We use
+\begin{equation}
+\begin{aligned}
+d_{\mathcal K}(c)&=\min_{q\in\mathcal K}\lVert p_c-p_q\rVert_2,\\
+d_{\mathcal K}^{\max}&=\max_{g\in\mathcal G}d_{\mathcal K}(g),\qquad
+\delta_P(c)=\frac{d_{\mathcal K}(c)}{d_{\mathcal K}^{\max}}.
+\end{aligned}
+\label{eq:position_corner}
+\end{equation}
+Consequently, corner cells have zero continuous context cost and cells near
+the center have larger cost. Let $\mathcal{F}_{\mathrm{flow}}$ denote the
+door-to-center flow corridor. For an odd number of columns it is the central
+column; for an even number it contains the two columns adjacent to the
+centerline. The conflict indicator is
+\begin{equation}
+\begin{aligned}
+I_P(c)&=\mathbb{I}\!\left[p_c\cap\mathcal{F}_{\mathrm{flow}}
+\neq\varnothing\right],\\
+\phi_3^P(c)&=\frac{\delta_P(c)+I_P(c)}{2}.
+\end{aligned}
+\label{eq:position_flow}
+\end{equation}
+Both the corner normalization and the corridor are generated from the actual
+grid geometry rather than from fixed cell identifiers.
+
+\subsection{Constrained Weight Estimation}
+
+The response functions are shared, but the weights are estimated separately
+because the two stages have different task objectives. We search the simplex
+\begin{equation}
+\mathcal{W}=\left\{\boldsymbol{w}\,\middle|\,
+\sum_{k=1}^{3}w_k=1,\ w_k\geq0.10\right\}
+\label{eq:weight_domain}
+\end{equation}
+on a $0.05$ grid. The lower bound makes the proposed model explicitly
+three-term; an unconstrained solution that sets a term to zero is reported as
+an ablation rather than as the full model.
+
+For the lobby stage, every candidate door is counterfactually executed from
+the same simulated initial state during offline development. We choose the
+weights minimizing mean time from robot release to its target floor, with
+social exposure used only to resolve an exact performance tie. For the cabin
+stage, questionnaire votes define candidate relevance, and weights maximize
+mean NDCG@$3$; choice regret and weighted pairwise accuracy are successive
+tie-breakers. Test scenes and held-out questionnaire geometry groups do not
+participate in weight selection. After selection, all weights and fixed scales
+are frozen for deployment; no outcome label or online learning is required on
+the robot.
+
+Table~\ref{tab:model_parameters} distinguishes constants fixed by the model
+definition from weights selected on development data. Candidate-set
+normalizers such as $d_{s,\max}$ and $\Delta_Q^{\max}$ are deliberately absent:
+they are computed from the observed map and candidate set at runtime rather
+than stored as fixed parameters.
+
+\begin{table*}[t]
+    \centering
+    \caption{Frozen model constants and development-selected weights.}
+    \label{tab:model_parameters}
+    \footnotesize
+    \begin{tabular}{@{}p{0.20\textwidth}p{0.18\textwidth}p{0.56\textwidth}@{}}
+        \toprule
+        Quantity & Value & Status and interpretation \\
+        \midrule
+        Lobby capacity anchor $C$ & $9$ persons & Rated simulated car capacity; fixes $\phi_2^Q=0.5$ at a visible queue of nine. \\
+        Cabin half-saturation distance $d_0$ & $1.2\,\mathrm{m}$ & Pre-test proxemic design scale; fixes $\phi_2^P=0.5$ when the nearest person is $1.2\,\mathrm{m}$ away. It is an operational anchor, not a fitted comfort boundary. \\
+        Context mixing coefficient & $1{:}1$ & Positional mismatch $\delta_s$ and binary conflict $I_s$ receive equal internal influence in $\phi_3^s=(\delta_s+I_s)/2$; fixed by design before testing. \\
+        Weight domain and resolution & $w_k\geq0.10$, $\sum_k w_k=1$; step $0.05$ & Constrained simplex search; the lower bound preserves all three interpretable attributes in the full model. \\
+        Lobby weights $\boldsymbol w_Q$ & repeat-specific; modal $(0.20,0.10,0.70)$ & Selected using only each 120-scene M3 source subset by mean target-floor time; the modal vector occurred in five of ten repeats. Each fitted vector is frozen for the 60-condition evaluation; the reported means do not substitute the modal vector for all repeats. \\
+        Cabin weights $\boldsymbol w_P$ & $(0.20,0.70,0.10)$ & Selected on 31 development geometry groups by NDCG@$3$ and frozen before the seven-group test. \\
+        \bottomrule
+    \end{tabular}
+\end{table*}
+
+\subsection{Online Deployment}
+
+The lobby module obtains door geometry, visible queue counts, and the displayed
+floor and direction from a single observation at $p_{\mathrm{obs}}$, evaluates
+\eqref{eq:decision}, and navigates to the selected queue. After boarding, the
+cabin module constructs an $R\times M$ occupancy grid, removes occupied or
+unreachable candidates, and applies the same decision rule to the remaining
+cells. Computing lobby scores is linear in the number of elevator doors. Cabin
+scoring is linear in the feasible cells after one grid shortest-path search
+and nearest-person calculation.
+
+The planned physical evaluation will execute only the proposed pipeline with weights fixed
+before the first trial. It is therefore treated as a deployment-feasibility
+and repeatability study, not as evidence that the method outperforms baselines
+on hardware. Comparative claims are evaluated under controlled initial states
+in simulation, while the approximately 20 real-robot trials assess whether the
+observable-input pipeline, decision computation, and two-stage behavior can be
+executed reliably in the target environment.
+
+\section{Experimental Setup}
+\label{sec:experimental_setup}
+
+\subsection{Manufacturer-Derived Source Simulation}
+
+We evaluate a three-elevator source layout with a
+$3.0226\,\mathrm{m}$ center-to-center door spacing, denoted M3. Its geometry
+is derived from the Mitsubishi Electric Diamond-Trac 4000-lb front-opening
+planning drawing: a $9\,\mathrm{ft}\,7\,\mathrm{in}$ hoistway width plus a
+documented $4\,\mathrm{in}$ interval gives a pitch of $119\,\mathrm{in}$
+\cite{mitsubishi2015diamondtrac}. This is one manufacturer-derived layout,
+not an industry-wide spacing standard or an as-built measurement. We borrow
+the lobby geometry only: simulated capacity remains nine people, and service
+parameters do not purport to reproduce the manufacturer's 4000-lb product.
+Fig.~\ref{fig:lobby_geometry} shows the sensing pose and door centers.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.96\columnwidth]{figures/lobby_geometry_m3.pdf}
+    \caption{Source-lobby geometry. Adjacent door centers are
+    $3.0226\,\mathrm{m}$ apart. The robot observes from a point midway
+    between E2 and E3, $3.0\,\mathrm{m}$ behind the door line. The diagram
+    shows sensing geometry, not a full reproduction of the manufacturer's
+    elevator capacity or service process.}
+    \label{fig:lobby_geometry}
+\end{figure}
+
+The source training pool contains 150 independent physical conditions:
+75 upward and 75 downward robot trips; 60 low-, 60 medium-, and 30 high-load
+conditions; and 74 balanced, 38 up-peak, and 38 down-peak traffic conditions.
+A separate fixed test set contains 60 new physical conditions, with 30 trips
+in each direction, load counts of 24/24/12, and traffic counts of 30/15/15.
+Robot origins vary across floors 2--11 in a building serving floors 1--12.
+Each of ten repeats samples 120 source conditions, stratified by load and
+robot direction. All trainable methods receive the identical subset in a
+repeat and are evaluated on the same 60 test conditions. The test set is not
+resampled or relabeled as 600 independent observations.
+
+The source choice requires an explicit qualification. Seven candidate source
+spacings were examined; an earlier validation criterion on common two-/four-car
+targets selected the $2.6924\,\mathrm{m}$ source. M3 was subsequently identified
+as a competitive same-count candidate after inspecting test results. The M3
+results reported here are therefore exploratory, although its fitting subsets
+and test conditions are disjoint. They do not constitute a prospectively
+selected-layout blind test, and the earlier validation choice is not revised
+retroactively.
+
+Each scene contains one robot task. All elevator states, visible queues,
+onboard passengers, and future passenger arrivals are fixed before a strategy
+is evaluated. Each candidate door is also executed counterfactually from the
+same initial state, providing an outcome label without allowing one policy to
+alter the state observed by another. The robot starts from the same observation
+pose, moves at $0.9\,\mathrm{m/s}$, and shares a capacity-nine elevator system
+with direction-compatible passengers who board sequentially. Door motion,
+inter-floor travel, passenger transfer, capacity rejection, and subsequent
+stops are simulated explicitly.
+
+The fixed environment and event parameters are reported in
+Table~\ref{tab:simulation_parameters}. They were specified before the repeated
+held-out evaluation and were not tuned separately for Ours. Geometry values
+define the simulated source layout; motion and service values define the
+deterministic simulator. They should therefore be interpreted as reproducible
+experimental assumptions, to be replaced by measured building values in a
+new deployment, rather than as universal elevator constants.
+
+\begin{table*}[t]
+    \centering
+    \caption{Source-layout simulation and measurement parameters.}
+    \label{tab:simulation_parameters}
+    \footnotesize
+    \begin{tabular}{@{}p{0.22\textwidth}p{0.21\textwidth}p{0.51\textwidth}@{}}
+        \toprule
+        Parameter group & Frozen value & Role or basis \\
+        \midrule
+        Building service set & Floors $1$--$12$ & Canonical scenario definition; floor ranks, rather than raw labels, enter the context term. \\
+        Lobby geometry & $3$ cars; $3.0226\,\mathrm{m}$ door-center spacing & M3 geometry derived from a manufacturer planning drawing; the primary comparison uses the original 60 same-layout conditions. \\
+        Observation pose & midway between doors 2 and 3; $3.0\,\mathrm{m}$ from the door line & Non-obstructive single-view sensing pose used by every policy. \\
+        Elevator/cabin geometry & capacity $9$; $0.8\,\mathrm{m}$ cabin-cell size & Capacity and spatial discretization used by queue service and cabin candidate generation. \\
+        Robot motion and transfer & $0.9\,\mathrm{m/s}$; $3.0\,\mathrm{s}$ & Platform speed limit and robot registration/transfer duration. \\
+        Car motion & floor height $3.3\,\mathrm{m}$; rated speed $1.75\,\mathrm{m/s}$; acceleration $1.0\,\mathrm{m/s^2}$ & Acceleration--cruise--deceleration simulator settings; a multi-floor leg does not stop at every passed floor. \\
+        Door phases & open $1.9\,\mathrm{s}$; minimum dwell $2.0\,\mathrm{s}$; close $2.6\,\mathrm{s}$ & Explicit event timings; dwell extends when passenger exchange takes longer. \\
+        Human exchange & reaction $1.0\,\mathrm{s}$; board $1.5\,\mathrm{s/person}$; alight $1.0\,\mathrm{s/person}$ & Sequential passenger-transfer assumptions shared by all evaluated policies. \\
+        Numerical protocol & $0.25\,\mathrm{s}$ step; one robot per independently reset scene & Resolution and reset rule used to avoid policy-induced congestion across robot tasks. \\
+        Social-exposure radius & $1.0\,\mathrm{m}$ & Pre-boarding intrusion threshold used only by the secondary exposure metric. \\
+        \bottomrule
+    \end{tabular}
+\end{table*}
+
+The primary comparison reuses the original 60-condition counterfactual bank:
+learning baselines are refitted with the revised input whitelist and select
+doors whose realized outcomes are already recorded. The simulator is not
+rerun and the complete Ours outcomes are unchanged. An additional, previously
+evaluated 120-condition set is retained as a robustness qualification in
+Sec.~\ref{sec:queue_scope}. Both the layout choice and this representation
+re-evaluation are retrospective, not a new blind confirmation. Earlier
+spacing-transfer and training-data curves use a different learning-input
+protocol and are not presented as results of the current six-input models.
+
+\subsection{Lobby Comparison Strategies}
+
+We evaluate all $2^3-1$ nonempty combinations of the three proposed terms. The
+three double-term variants remove one input and preserve the relative weights
+of the remaining inputs. The three single-term variants are also recognizable
+heuristics: movement only is nearest-door selection, occupancy only is
+shortest-queue selection, and context only selects the minimum observable
+floor--direction conflict. Further observable-information baselines are the
+minimum of the maximum term (minimax) and nearest displayed car floor.
+
+The six learning baselines are Ridge, random forest (RF), histogram gradient
+boosting (GBDT), an MLP, pairwise linear learning-to-rank (LTR), and LambdaMART.
+Every candidate is described by exactly six quantities: current floor, target
+floor, distance to the candidate door, visible queue count, displayed car
+floor, and displayed direction. Table~\ref{tab:queue_inputs} maps these
+quantities to the proposed costs. Capacity, building floor bounds, and source
+geometry are shared known specifications. Door count and pitch are constant
+in this comparison and are not added as redundant features. Neither the three
+costs nor extra direction-alignment labels are supplied to the learners.
+Thus, Ours explicitly integrates the observations through fixed response
+functions and learned nonnegative weights, whereas the baselines learn the
+response and combination from the same basic information.
+
+RF has 300 trees with maximum depth five and a minimum of three samples per
+leaf. The remaining fixed configurations are Ridge regularization $0.01$,
+300 boosting iterations with learning rate $0.03$ and at most 15 leaves, MLP
+layers $(32,16)$, and LTR regularization $C=10$. The linear ranker uses logistic
+regression on mirrored candidate-feature differences, not a neural RankNet.
+The tree and pairwise formulations follow established model families
+\cite{breiman2001random,friedman2001gradient,burges2005ranknet}.
+LambdaMART uses 100 trees, learning rate $0.05$, and three candidate
+leaf-count/minimum-leaf-sample configurations: $(3,5)$, $(7,5)$, and $(7,10)$.
+Only LambdaMART selects among these configurations using three training-only
+folds grouped by scene and stratified by load and robot direction; the other
+five retain their archived hyperparameters. This does not impose identical
+hyperparameter-search budgets. Standardization, when used, is fitted only on
+training data. No learner receives future arrivals, passenger destinations,
+registered car calls, or dispatcher state. Earlier RF--Terms results are a
+different input-representation control and are not mixed into this comparison.
+
+\begin{table}[t]
+    \centering
+    \caption{Basic lobby inputs shared by Ours and all six learning baselines.}
+    \label{tab:queue_inputs}
+    \footnotesize
+    \begin{tabular}{@{}ll@{}}
+        \toprule
+        Observable or known-task quantity & Formula dependency \\
+        \midrule
+        Current floor $f_w$ & Context \\
+        Target floor $f_t$ & Desired direction in context \\
+        Candidate-door distance $d_Q(c)$ & Movement \\
+        Visible queue count $N_Q(c)$ & Occupancy pressure \\
+        Displayed car floor $f_c$ & Context \\
+        Displayed direction $d_c$ & Context \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Finally, we report a 50-seed random-choice average and a full-information
+one-step oracle. The oracle replays all three candidate choices with knowledge
+of their realized futures and therefore represents an unavailable lower
+bound, not a deployable policy.
+
+\subsection{Cabin-Position Questionnaire Evaluation}
+
+The cabin-position study uses 76 questionnaire scenes comprising 378 candidate
+positions and 38 independent spatial layouts. The observed grids include 12
+$2\times2$, 18 $2\times3$, 14 $3\times2$, and 32 $3\times3$ scenes. We assign
+31 complete geometry groups to development and hold out the remaining seven
+groups (14 scenes) for final testing. Short- and long-trip versions of the
+same cabin geometry are always kept in the same partition, preventing a
+near-duplicate layout from appearing in both development and test data.
+
+Questionnaire vote shares provide graded relevance labels for the feasible
+cells. The station weights are selected on the development groups and frozen
+at $(0.20,0.70,0.10)$ before the held-out evaluation. We compare all
+$2^3-1$ nonempty formula-term combinations, an equal-weight formula, and the
+exact expectation of a uniformly random ranking. Five learning baselines use
+the same single-view cabin geometry and occupancy observations: Ridge, a
+400-tree random forest, histogram gradient boosting, an MLP, and pairwise
+linear LTR. Their configurations are fixed on the development groups; the
+held-out questionnaire votes are never used for model or weight selection.
+
+\subsection{Metrics and Statistical Analysis}
+
+The primary metric is elapsed time from robot release to arrival at its target
+floor because lobby selection produces a directly executable physical episode
+whose principal task consequence is delay. Social exposure accumulated before
+boarding is a secondary human-aware metric, and regret to the one-step oracle
+measures the remaining efficiency gap. Social exposure is the time integral
+of normalized personal-space intrusion before boarding, reported in equivalent
+intrusion-seconds; it is a proxy rather than a subjective comfort score.
+For lobby absolute outcomes and paired comparisons, we first average the ten
+fitted versions within each of the 60 independent traffic conditions and use
+20,000 condition-cluster bootstrap draws. Positive plotted values of
+``comparator minus Ours'' favor Ours for both metrics. Paired Wilcoxon tests
+are corrected using Holm's procedure across all 16 comparisons with Ours,
+separately for each metric. The bootstrap interval estimates the mean
+difference, whereas Wilcoxon evaluates paired signed differences; they are
+not the same statistic. The intervals are conditional on fitted models and
+do not include retraining, correct the retrospective layout/input-protocol
+selection, or establish equivalence merely by crossing zero.
+
+Cabin positioning has no analogous objective travel-time label: the target is
+the graded distribution of human preferences over feasible cells. We therefore
+use NDCG@$3$ as the primary ranking metric. Discounted cumulative gain was
+introduced to combine graded relevance with rank-dependent discounting, and
+normalization expresses performance relative to an ideal ordering
+\cite{jarvelin2002cumulated}. Here it rewards placing highly voted cells near
+the top while preserving information about the first three choices, rather
+than forcing similar vote shares into a binary label. Top-1 accuracy is
+reported as an intuitive secondary measure of exact agreement with the
+highest-voted cell. Choice regret reports the vote-share loss when the selected
+cell is not the questionnaire optimum, and vote-gap-weighted pairwise accuracy
+checks ordering over the full candidate set. Absolute and paired station
+intervals use a cluster bootstrap over the seven held-out geometry groups, so
+the two questionnaire variants of one layout are not treated as independent.
+
+\subsection{Physical Deployment Scope}
+
+The planned real-robot evaluation will deploy only the proposed method for approximately
+20 trials in the target environment, with formula weights frozen before the
+first run. We record task completion, intervention or recovery events,
+decision latency, selected doors and cabin cells, and end-to-end task time.
+Because no alternative policy is deployed on hardware, these trials evaluate
+feasibility and repeatability rather than comparative superiority. All
+algorithm-to-algorithm claims are based on the controlled simulation protocol
+above; the final manuscript will replace the approximate trial count with the
+completed number.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Lobby Policy Comparison}
+
+Fig.~\ref{fig:lobby_policy_comparison} separates the policy baselines from the
+formula ablations and reports both lobby outcomes on matched rows. Each
+model is trained on 120 source conditions per repeat and evaluated on the
+original 60 test conditions. Ours reaches the target floor in
+$71.947\,\mathrm{s}$ on average. The learning-model means are
+$78.877\,\mathrm{s}$ for LambdaMART, $81.447\,\mathrm{s}$ for RF,
+$83.940\,\mathrm{s}$ for GBDT, $86.627\,\mathrm{s}$ for MLP,
+$101.325\,\mathrm{s}$ for Ridge, and $104.540\,\mathrm{s}$ for linear LTR.
+Relative to the fastest learning baseline, LambdaMART, Ours is
+$6.930\,\mathrm{s}$ faster, or $8.8\%$, with a paired mean-gain
+$95\%$ interval of $[1.567,12.066]\,\mathrm{s}$ and Holm-adjusted
+$p=0.0023$. Against RF, the corresponding gain is
+$9.500\,\mathrm{s}$ with interval $[2.999,15.777]\,\mathrm{s}$.
+All six learning comparisons favor Ours after the stated Holm correction.
+These are conditional results on this retrospectively reused test set, not
+evidence that the analytic structure universally outperforms learning.
+
+Mean pre-boarding exposure is 4.373 for Ours, versus 5.869 for LambdaMART,
+6.014 for RF, 6.575 for GBDT, 6.464 for MLP, 8.635 for Ridge, and 9.289 for
+linear LTR. Ours therefore has lower mean time and exposure than all six
+learning baselines in this set. Its exposure reduction relative to LambdaMART
+is 1.496 intrusion-seconds, with paired interval $[0.386,2.549]$ and
+Holm-adjusted $p=0.0032$. This is a reduction in the defined proxy, not a
+direct measurement of perceived comfort.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.97\textwidth]{figures/lobby_policy_observables.pdf}
+    \caption{Lobby policy comparison on the original 60 test conditions,
+    averaged over ten fitted versions using 120 training scenes each. The left
+    panel reports time to the target floor and the right panel reports
+    pre-boarding social exposure. Positions and whiskers show paired
+    comparator-minus-Ours differences and condition-cluster bootstrap $95\%$
+    intervals; negative values favor the comparator. The right-hand numeric
+    column in each panel gives every strategy's absolute mean. All six learning
+    baselines receive only the six inputs in Table~\ref{tab:queue_inputs}.
+    Single-term heuristics appear separately in
+    Fig.~\ref{fig:lobby_term_ablation}; the oracle is an unavailable reference.}
+    \label{fig:lobby_policy_comparison}
+\end{figure*}
+
+The random policy requires $100.795\,\mathrm{s}$, making Ours
+$28.848\,\mathrm{s}$ faster on average; the paired interval
+$[22.141,35.297]\,\mathrm{s}$ excludes zero. The full-information oracle reaches
+the target in $62.838\,\mathrm{s}$, leaving a $9.109\,\mathrm{s}$ gap between
+Ours and an unavailable future-aware lower bound.
+
+\subsection{Lobby Term Ablation}
+
+Fig.~\ref{fig:lobby_term_ablation} contains only the seven nonempty
+combinations of T1--T3. Removing occupancy (terms $1+3$) increases mean time
+by $1.640\,\mathrm{s}$ relative to Ours, with a paired interval of
+$[-1.317,6.037]\,\mathrm{s}$. Removing movement (terms $2+3$) increases the
+mean by $2.229\,\mathrm{s}$, but its interval $[-2.432,8.516]\,\mathrm{s}$
+also crosses zero. Removing context (terms $1+2$) increases mean time by
+$28.575\,\mathrm{s}$ with interval $[17.714,39.727]\,\mathrm{s}$.
+The complete model has the lowest time mean among the seven formula variants,
+but only removing context produces a resolved paired time loss. These
+leave-one-term-out variants preserve the relative weights of the retained
+terms; they are deletion sensitivity tests, not freshly optimized two-term
+competitors. Their results do not prove that every full-model term is needed
+to minimize task time.
+
+The exposure panel adds an important qualification. Removing occupancy reduces
+mean exposure from 4.373 to 3.964, although its paired interval
+$[-1.523,0.283]\,\mathrm{s}$ crosses zero. The occupancy term therefore
+does not demonstrate a separate social-exposure benefit in this experiment.
+Context-only selection takes $73.963\,\mathrm{s}$, with lower mean exposure
+of 3.842; its paired time difference from Ours also crosses zero. These outcomes
+support examination of the time--exposure trade-off rather than a claim that
+every added term independently improves both metrics.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.97\textwidth]{figures/lobby_ablation_observables.pdf}
+    \caption{Complete lobby-term ablation, separated from policy and learning
+    baselines. The seven rows are the full three-term model, all three
+    leave-one-term-out variants, and all three single-term variants. T1-only,
+    T2-only, and T3-only respectively denote nearest-door, shortest-queue, and
+    minimum-context heuristics. Positions
+    and whiskers are paired differences from Ours and condition-cluster
+    bootstrap $95\%$ intervals, as in Fig.~\ref{fig:lobby_policy_comparison};
+    absolute means are printed for every variant.}
+    \label{fig:lobby_term_ablation}
+\end{figure*}
+
+The right panels of
+Figs.~\ref{fig:lobby_policy_comparison} and
+\ref{fig:lobby_term_ablation} report this secondary outcome for every policy
+and formula variant. Lower exposure relative to learned baselines does not
+isolate the occupancy term's contribution: duration and selected elevator
+state also affect the accumulated metric.
+
+\subsection{Cabin Model Comparison}
+
+Fig.~\ref{fig:cabin_model_comparison} compares Ours with the learning models,
+the equal-weight formula, and random ranking, without mixing in the six term
+ablations. Ours obtains an NDCG@$3$ of 0.915 and a Top-1 accuracy of 0.786.
+Pairwise linear LTR obtains 0.918 and 0.786, respectively; its NDCG advantage
+over Ours is only 0.003, with a geometry-clustered $95\%$ interval of
+$[-0.060,0.069]$. Thus the two methods are statistically indistinguishable on
+the available seven independent test geometries. Gradient boosting and the
+random forest obtain NDCG@$3$ values of 0.879 and 0.873, while the MLP and
+Ridge obtain 0.797 and 0.761.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.90\textwidth]{figures/cabin_model_comparison.pdf}
+    \caption{Cabin model comparison on 14 questionnaire scenes from seven
+    wholly held-out geometry groups. Points are means and whiskers are
+    geometry-cluster bootstrap $95\%$ intervals. Circles denote NDCG@$3$ and
+    triangles denote Top-1 accuracy. Formula ablations are reported separately
+    in Fig.~\ref{fig:cabin_term_ablation}.}
+    \label{fig:cabin_model_comparison}
+\end{figure*}
+
+\subsection{Cabin Term Ablation}
+
+Fig.~\ref{fig:cabin_term_ablation} shows the same seven nonempty term
+combinations used in the lobby ablation. The social-distance term carries the
+strongest independent signal: removing it reduces NDCG@$3$ from 0.915 to
+0.783, and the paired Ours-minus-ablation interval $[0.040,0.241]$ excludes
+zero. Removing movement gives 0.876 and removing flow context gives 0.849;
+both intervals cross zero. The full model also exceeds every single-term
+variant. This supports the combined representation as a compact preference
+model, while the small number of held-out geometries prevents a claim that
+every term has an independently significant effect.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=0.90\textwidth]{figures/cabin_term_ablation.pdf}
+    \caption{Complete cabin-term ablation, separated from learning and formula
+    baselines. The full model, three leave-one-term-out variants, and three
+    single-term variants are evaluated on identical held-out scenes. Whiskers
+    are geometry-cluster bootstrap $95\%$ intervals; higher is better.}
+    \label{fig:cabin_term_ablation}
+\end{figure*}
+
+\subsection{Deployment Complexity}
+
+After the three interpretable terms have been computed, Ours stores three
+scalar weights (two independent degrees of freedom) and evaluates three
+multiplications plus two additions per candidate. For $m$ candidates, scoring
+and selection cost $O(3m)$. The six-input RF evaluates $B=300$ trees of depth
+$D\leq5$, giving $O(mBD)$ prediction work and up to 1,500 split tests per
+candidate before aggregation. Ridge and linear LTR cost $O(mF)$ with $F=6$;
+their fitted representations contain seven scalar coefficients including the
+intercept. The MLP contains 769 weights and biases, excluding standardization
+statistics. All methods are linear in candidate count for fixed model size,
+so the distinction is model storage, constants, and inspectable responses,
+not a universally better asymptotic order.
+
+Table~\ref{tab:scoring_latency} provides a resident-model scoring microbenchmark
+on an Intel Core i9-14900KF with Python 3.12.2, NumPy 1.26.4, and
+scikit-learn 1.5.1, with LightGBM 4.7.0 for LambdaMART. Numeric threads are
+limited to one. Each of the ten fitted
+versions is warmed up five times and measured on 60 three-candidate decisions,
+with interleaved random method order, giving 600 observations per method.
+The measured operation includes scoring and argmin/argmax, but excludes
+perception, feature construction, loading, simulation, navigation, and control.
+Ours receives three precomputed costs and the learning models receive six
+precomputed basic quantities. The timing therefore includes current Python
+prediction wrappers, not a fully matched end-to-end measurement of feature
+construction or an optimized compiled implementation. Ours has a median
+scoring latency of $4.044\,\mu\mathrm{s}$ in this setup. Lower scoring latency
+does not imply a similar factor of improvement in physical trip time or total
+robot response latency.
+
+\begin{table}[t]
+    \centering
+    \caption{Three-candidate scoring latency; precomputed inputs and resident models.}
+    \label{tab:scoring_latency}
+    \footnotesize
+    \begin{tabular}{@{}lrr@{}}
+        \toprule
+        Method & Median ($\mu\mathrm{s}$) & P95 ($\mu\mathrm{s}$) \\
+        \midrule
+        Ours & 4.044 & 6.108 \\
+        LambdaMART & 366.026 & 438.919 \\
+        RF & 2613.566 & 2710.369 \\
+        Ridge & 79.290 & 107.172 \\
+        Gradient boosting & 911.364 & 981.815 \\
+        MLP & 126.247 & 160.134 \\
+        Pairwise linear LTR & 103.434 & 135.113 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Discussion}
+
+\subsection{Efficiency Without a Black-Box Requirement}
+
+On the original 60 source-layout conditions, Ours has lower mean task time
+and exposure than all six learning baselines under the shared basic-input
+protocol. Its $71.947\,\mathrm{s}$ mean is $6.930\,\mathrm{s}$ below
+LambdaMART and $9.500\,\mathrm{s}$ below RF. This shows that explicit,
+interpretable integration can be effective without supplying formula-derived
+features to the learners. It does not establish that an analytic model is
+intrinsically superior to learning: nonlinear models can also learn these
+interactions, the linear baselines lack the explicit nonlinear transformations,
+and the source layout and representation protocol were chosen retrospectively.
+The contribution is the reusable, auditable cost structure, supported by this
+bounded benchmark rather than a universal model-family ranking.
+
+The full-information oracle remains $9.109\,\mathrm{s}$ faster than Ours.
+This gap is expected because the oracle replays realized futures, including
+events that no policy can infer from one public observation. It should not be
+interpreted as a deployable alternative or as evidence that a different set of
+fixed weights could necessarily close the gap. Conversely, Ours is more than
+$28\,\mathrm{s}$ faster than random choice and the nearest-door heuristic,
+and $23.637\,\mathrm{s}$ faster than shortest-queue selection. The benefit
+therefore comes from combining visible
+cues, rather than from reconstructing the hidden dispatcher.
+
+\subsection{What the Ablations Establish}
+
+The two stages assign different empirical importance to the shared semantics.
+For lobby choice, removing the context term increases mean trip time by
+$28.575\,\mathrm{s}$, while removing occupancy adds
+$1.640\,\mathrm{s}$ and removing movement adds $2.229\,\mathrm{s}$; the
+latter two intervals cross zero. Thus, displayed floor--direction context is
+the dominant efficiency cue in this fixed geometry. The first two terms remain
+useful as interpretable controls on walking burden and visible crowding, but the
+present time metric does not establish an independent travel-time improvement
+from each one.
+
+The cabin results show a complementary pattern. Removing social distance
+reduces NDCG@$3$ from 0.915 to 0.783 with a paired interval that excludes zero.
+Removing movement or flow context also lowers the point estimate, but the
+corresponding intervals cross zero. Pairwise LTR obtains 0.918 NDCG@$3$ and the
+same 0.786 Top-1 accuracy as Ours, with no significant difference. These
+results suggest that local personal space is the strongest questionnaire cue,
+while access and flow context refine the ranking. They do not prove that every
+term has an independent causal effect on human comfort. In particular, the
+flow term operationalizes an explicit assumption that passengers may traverse
+the door-to-center corridor; the questionnaire validates agreement with
+preferences, not that assumed mechanism itself.
+
+Taken together, the evidence supports structural reuse rather than identical
+weights or identical feature importance. The value of the shared model is that
+both decisions expose the same questions---how hard is the candidate to reach,
+how much local occupancy pressure does it create, and how well does it fit the
+current context---while permitting the environment to answer those questions
+with different observations.
+
+\subsection{Human-Aware Interpretation}
+
+Trip time alone does not describe how closely a robot passes or waits near
+people. The secondary exposure metric captures normalized personal-space
+intrusion accumulated over time, but remains coupled to walking and waiting
+duration. On the original 60 conditions, Ours has lower exposure than the six
+current-input learning baselines; for example, its mean is 4.373 versus 5.869
+for LambdaMART. However, removing occupancy or using context alone also lowers
+the exposure mean. The experiment therefore does not isolate a social benefit
+caused by the occupancy term, nor does it replace a subjective comfort study.
+The cabin
+questionnaire provides stronger behavioral evidence: Ours substantially
+exceeds random ranking and several single-term models, and attains the same
+Top-1 agreement as LTR. NDCG@$3$ is important here because a robot can preserve
+several acceptable alternatives when the best cell becomes unavailable; a
+single classification accuracy would discard this graded preference
+information.
+
+The model is nevertheless a navigation cost, not a complete account of social
+acceptability. Gaze, communication, cultural norms, group membership, mobility
+needs, and the robot's appearance can all affect preferred distance and
+position \cite{mumm2011proxemics,mavrogiannis2023challenges}. Voice or light
+cues may also change how passengers interpret the robot's behavior
+\cite{adachi2025facility,shiomi2025standing}. These factors are outside the
+current observation and should be studied independently rather than hidden in
+an unexplained weight.
+
+\subsection{Deployment Scope and Limitations}
+\label{sec:queue_scope}
+
+The primary simulation evidence concerns three elevators separated by
+$3.0226\,\mathrm{m}$ on the original 60 conditions. The spacing comes from a
+manufacturer planning drawing for a larger-capacity product, while the
+simulator retains nine-person dynamics. The source choice and representation
+re-evaluation are post-hoc. Current six-input learning models have not yet been
+evaluated across spacings, car counts, or training-data fractions; earlier
+experiments used a different feature protocol and cannot establish those
+claims for the present comparison. Candidate-set normalization makes the
+formula computable in other layouts but does not guarantee maintained
+performance.
+
+An additional 120-condition set reveals a concrete limit of the main result.
+With the same layout, frozen Ours weights, 40/40/20\% low/medium/high-load mix,
+and balanced robot directions, Ours takes $93.479\,\mathrm{s}$ while the
+six-input RF takes $90.301\,\mathrm{s}$. The Ours-minus-RF mean-time
+$95\%$ interval is $[-3.244,9.720]\,\mathrm{s}$: it does not establish a
+time difference, but the favorable mean ordering from the original 60 is not
+preserved. Ours exposure is lower in mean (6.839 versus 7.425), again with an
+interval crossing zero. This set uses different initial states and passenger
+realizations, not a changed Ours formula. Accordingly, the original-set
+advantage should not be generalized to all traffic conditions or presented
+as a new prospective confirmation.
+
+The model also assumes that displayed floor and direction are detected
+correctly, visible queue counts are sufficiently reliable, and cabin occupancy
+can be discretized into reachable cells. Occlusion, display latency, informal
+queues, groups standing together, and people moving during the decision can
+violate these assumptions.
+
+The questionnaire contains only 38 independent geometries, and the locked test
+set contains seven geometry groups. Clustered intervals correctly avoid
+treating paired questionnaire variants as independent, but statistical power
+remains limited. The current labels express stated preferences for presented
+scenes rather than behavior observed inside a moving elevator. A larger study
+should vary crowd composition, robot embodiment, trip duration, and passenger
+flow, and should measure both perceived comfort and observed displacement.
+
+Finally, the planned approximately 20 physical trials will deploy only Ours. They can test
+whether perception, scoring, navigation, and recovery operate reliably in the
+target building, but cannot establish hardware-level superiority over the
+baselines. Stronger external validation requires matched policy deployments,
+multiple buildings and traffic periods, more independent robot releases, and
+prospectively frozen parameters. These extensions are also necessary before
+claiming cross-layout or cross-population generalization.
+
+\section{Conclusion}
+
+This work presented a unified, dimensionless three-term cost model for two
+consecutive elevator decisions: choosing a lobby door and choosing a cabin
+standing position. Movement burden, local occupancy pressure, and dynamic
+context conflict share the same response structure across the two stages,
+while their inputs are instantiated from the observations available in each
+environment. The resulting policy requires neither an elevator dispatch
+interface nor knowledge of passenger destinations and can be evaluated for an
+arbitrary candidate set.
+
+On the original 60 M3 conditions, Ours achieved a mean trip time of
+$71.947\,\mathrm{s}$, versus $78.877\,\mathrm{s}$ for LambdaMART and
+$81.447\,\mathrm{s}$ for RF under the shared six-input protocol, with lower
+mean exposure than all six learning baselines. Its median three-candidate
+scoring latency was $4.044\,\mu\mathrm{s}$ with precomputed costs. These
+results support compact, interpretable observation integration in this
+retrospective benchmark. The additional 120-condition evaluation does not
+preserve the time ordering, so no universal efficiency, social, or low-data
+superiority is claimed. On held-out cabin
+geometries, it achieved 0.915 NDCG@$3$ and 0.786 Top-1 accuracy, effectively
+matching pairwise LTR while retaining a direct physical and social
+interpretation. The ablations further show that floor--direction context is the
+principal lobby efficiency cue and social distance is the strongest cabin
+preference cue.
+
+The observed task means and low scoring cost motivate further validation of
+the shared model. They do not
+show that every term independently reduces travel time, that the model exceeds
+an unavailable future-aware oracle, or that fixed weights generalize to every
+building. Future work should complete matched real-robot comparisons, expand
+the human-subject evaluation, and recalibrate or adapt the weights under new
+layouts while preserving the shared monotone structure.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

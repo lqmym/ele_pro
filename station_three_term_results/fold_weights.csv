@@ -1,0 +1,6 @@
+fold,weight_accessibility,weight_social,weight_future_flow,inner_validation_ndcg_at_3,inner_validation_popularity_regret,train_geometry_groups,test_geometry_groups,test_scenarios
+1,0.4,0.5,0.1,0.889003250294,0.056033096378,30,8,16
+2,0.15,0.6,0.25,0.902853874499,0.043063409957,31,7,14
+3,0.15,0.6,0.25,0.908209614426,0.048384397364,31,7,14
+4,0.25,0.35,0.4,0.912683661999,0.054013356796,30,8,16
+5,0.15,0.6,0.25,0.90363967413,0.053100600705,30,8,16

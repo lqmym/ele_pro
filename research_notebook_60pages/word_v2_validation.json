@@ -1,0 +1,14 @@
+{
+  "records": 80,
+  "front_research_pages": 26,
+  "topic_selection_pages": 10,
+  "individual_paper_notes": 16,
+  "original_model_experiment_pages": 54,
+  "date_fields": 80,
+  "page_breaks": 79,
+  "docx_reopens": true,
+  "all_literature_fulltexts_exist": true,
+  "body_chars": 24911,
+  "output": "/media/wenke/SanDisk/elevator/research_notebook_60pages/research_notebook_80pages_fixed.docx",
+  "layout_note": "逐条设置新页；Word页数依赖本机字体与排版，未使用缺少Writer组件的LibreOffice转换。"
+}

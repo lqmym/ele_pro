@@ -1,0 +1,56 @@
+method_key,method,origin_floor,mean_total_trip_time
+oracle,Full-information one-step oracle,1,49.0125
+oracle,Full-information one-step oracle,2,85.63750000000002
+oracle,Full-information one-step oracle,3,53.46250000000001
+oracle,Full-information one-step oracle,4,71.52500000000002
+oracle,Full-information one-step oracle,5,71.21250000000002
+oracle,Full-information one-step oracle,6,76.93750000000003
+oracle,Full-information one-step oracle,7,59.21250000000002
+oracle,Full-information one-step oracle,8,62.58750000000002
+oracle,Full-information one-step oracle,9,58.83750000000001
+oracle,Full-information one-step oracle,10,64.33750000000002
+oracle,Full-information one-step oracle,11,59.97500000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",1,71.20000000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",2,127.02500000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",3,64.15000000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",4,95.78750000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",5,99.72500000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",6,104.18750000000003
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",7,74.91250000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",8,66.51250000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",9,85.28750000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",10,73.88750000000002
+ours,"Ours: three-term formula w=(0.15, 0.1, 0.75)",11,114.88750000000002
+random_forest_terms,Random Forest (three formula terms only),1,73.01250000000002
+random_forest_terms,Random Forest (three formula terms only),2,115.27500000000002
+random_forest_terms,Random Forest (three formula terms only),3,64.00000000000003
+random_forest_terms,Random Forest (three formula terms only),4,91.96250000000002
+random_forest_terms,Random Forest (three formula terms only),5,91.71250000000002
+random_forest_terms,Random Forest (three formula terms only),6,98.36250000000003
+random_forest_terms,Random Forest (three formula terms only),7,60.81250000000002
+random_forest_terms,Random Forest (three formula terms only),8,72.27500000000002
+random_forest_terms,Random Forest (three formula terms only),9,83.98750000000003
+random_forest_terms,Random Forest (three formula terms only),10,71.45000000000002
+random_forest_terms,Random Forest (three formula terms only),11,109.46250000000002
+random_forest_observable,Random Forest (full observable features),1,67.81250000000003
+random_forest_observable,Random Forest (full observable features),2,113.83750000000002
+random_forest_observable,Random Forest (full observable features),3,64.65000000000002
+random_forest_observable,Random Forest (full observable features),4,91.96250000000002
+random_forest_observable,Random Forest (full observable features),5,84.62500000000003
+random_forest_observable,Random Forest (full observable features),6,102.71250000000002
+random_forest_observable,Random Forest (full observable features),7,61.16250000000002
+random_forest_observable,Random Forest (full observable features),8,67.00000000000003
+random_forest_observable,Random Forest (full observable features),9,82.13750000000002
+random_forest_observable,Random Forest (full observable features),10,71.53750000000002
+random_forest_observable,Random Forest (full observable features),11,114.22500000000002
+random,Random choice (50-seed mean),1,84.61675000000001
+random,Random choice (50-seed mean),2,120.30350000000001
+random,Random choice (50-seed mean),3,90.42049999999999
+random,Random choice (50-seed mean),4,102.60925000000002
+random,Random choice (50-seed mean),5,110.02350000000001
+random,Random choice (50-seed mean),6,117.38399999999999
+random,Random choice (50-seed mean),7,102.85799999999999
+random,Random choice (50-seed mean),8,105.26025
+random,Random choice (50-seed mean),9,101.18725
+random,Random choice (50-seed mean),10,100.13874999999999
+random,Random choice (50-seed mean),11,108.76675

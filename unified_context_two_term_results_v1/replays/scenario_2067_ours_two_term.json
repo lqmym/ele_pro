@@ -1,0 +1,100 @@
+{
+  "scenario_id": 2067,
+  "scenario_hash": "1d8326f98d1fff0e",
+  "strategy": "ours_two_term",
+  "strategy_label": "Ours: contextual unified two-term model",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot boards plus 5.0 seconds",
+  "robot_post_board_delay": 5.0,
+  "simulation_end_time": 523.75,
+  "robots": [
+    {
+      "robot_id": "S2067_R01",
+      "release_time": 0.0,
+      "destination": 3,
+      "chosen_elevator": 1,
+      "board_time": 19.65,
+      "exit_time": 34.9,
+      "station_position": 5
+    },
+    {
+      "robot_id": "S2067_R02",
+      "release_time": 24.75,
+      "destination": 8,
+      "chosen_elevator": 1,
+      "board_time": 93.4,
+      "exit_time": 114.9,
+      "station_position": 3
+    },
+    {
+      "robot_id": "S2067_R03",
+      "release_time": 98.5,
+      "destination": 11,
+      "chosen_elevator": 1,
+      "board_time": 226.4,
+      "exit_time": 245.65,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S2067_R04",
+      "release_time": 231.5,
+      "destination": 8,
+      "chosen_elevator": 1,
+      "board_time": 322.9,
+      "exit_time": 336.15,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S2067_R05",
+      "release_time": 328.0,
+      "destination": -1,
+      "chosen_elevator": 0,
+      "board_time": 358.9,
+      "exit_time": 380.15,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S2067_R06",
+      "release_time": 364.0,
+      "destination": -1,
+      "chosen_elevator": 1,
+      "board_time": 387.65,
+      "exit_time": 419.15,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S2067_R07",
+      "release_time": 392.75,
+      "destination": 1,
+      "chosen_elevator": 0,
+      "board_time": 434.4,
+      "exit_time": 463.9,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S2067_R08",
+      "release_time": 439.5,
+      "destination": 8,
+      "chosen_elevator": 1,
+      "board_time": 510.4,
+      "exit_time": 523.65,
+      "station_position": 1
+    }
+  ],
+  "video": "scenario_2067_ours_two_term.mp4",
+  "snapshot": "scenario_2067_ours_two_term_snapshot.png"
+}

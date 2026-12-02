@@ -1,0 +1,5 @@
+method_key,comparison,mean_delta_seconds,ci_low,ci_high
+oracle,Full-information oracle minus Ours,-12.831666666666669,-17.144523151656976,-8.518810181676361
+rf_observable,RF: all observables minus Ours,-0.001666666666667993,-3.4527618352052456,3.44942850187191
+rf_terms,RF: three terms minus Ours,0.3099999999999959,-2.2053967786412287,2.825396778641221
+random_50,Random (50-seed mean) minus Ours,25.377249999999986,20.669207877593426,30.085292122406546

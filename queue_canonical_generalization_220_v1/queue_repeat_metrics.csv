@@ -1,0 +1,281 @@
+repeat,training_fraction,training_scenarios,test_scope,test_scenarios,method_key,method,mean_total_trip_time,mean_social_exposure,mean_oracle_regret,oracle_choice_accuracy
+0,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,93.61250000000003,9.218749770493037,31.4875,0.55
+0,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),87.55000000000003,7.7011733498258454,25.425,0.55
+0,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),84.28750000000002,8.170335517073466,22.1625,0.65
+0,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,85.28958333333334,4.76885526846002,23.614583333333332,0.575
+0,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),89.62708333333333,6.121165097618802,27.952083333333334,0.4666666666666667
+0,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),80.52083333333333,5.243601084748087,18.845833333333335,0.6
+0,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,93.80000000000003,9.21246379836288,31.675,0.45
+0,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),98.88750000000002,8.243981514120204,36.7625,0.4
+0,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),83.66250000000002,7.523783267068725,21.5375,0.55
+0,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,81.325,5.000356245644209,19.65,0.6416666666666667
+0,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),77.6625,5.025011088874892,15.9875,0.6333333333333333
+0,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.26875,4.627977110385539,15.59375,0.6666666666666666
+0,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,93.17500000000003,9.123022628000982,31.05,0.5
+0,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),87.92500000000003,6.083003067104036,25.8,0.5
+0,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),85.42500000000003,7.488868366599472,23.3,0.55
+0,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.41666666666667,4.496657712577245,17.741666666666667,0.6416666666666667
+0,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),74.97916666666667,4.417024492747044,13.304166666666667,0.6083333333333333
+0,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),73.66875,4.402960522590231,11.99375,0.6916666666666667
+0,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,93.17500000000003,9.123022628000982,31.05,0.5
+0,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),86.50000000000003,7.209996229718401,24.375,0.5
+0,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),76.13750000000002,7.1169360334442615,14.0125,0.65
+0,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),105.76925000000001,11.101907347939582,43.64424999999999,
+0,1.0,80,same_layout,20,oracle,Full-information one-step oracle,62.12500000000002,4.693350317824537,0.0,1.0
+0,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+0,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.8375,5.305014853213024,18.1625,0.5916666666666667
+0,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),79.5125,4.97899831957699,17.8375,0.6333333333333333
+0,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.702625,8.293973204965026,40.02762499999999,
+0,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+1,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,99.55000000000003,10.098377188715435,29.025,0.45
+1,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),100.25000000000003,10.728156365647752,29.725,0.4
+1,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),112.25000000000003,11.730305940828021,41.725,0.35
+1,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.03333333333333,4.416326714001364,17.358333333333334,0.65
+1,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),85.77916666666667,5.593200201851607,24.104166666666668,0.5833333333333334
+1,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),88.15416666666667,6.465226223010573,26.479166666666668,0.5083333333333333
+1,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,99.55000000000003,10.098377188715435,29.025,0.45
+1,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),104.25000000000003,11.52809255877592,33.725,0.3
+1,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),89.81250000000003,8.115812620390006,19.2875,0.5
+1,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.03333333333333,4.416326714001364,17.358333333333334,0.65
+1,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),83.43125,5.402792648556882,21.75625,0.5583333333333333
+1,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.91041666666666,4.534392607759939,16.235416666666666,0.625
+1,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,99.55000000000003,10.098377188715435,29.025,0.45
+1,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),98.02500000000002,9.356431151172327,27.5,0.4
+1,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),105.38750000000002,11.317853116228845,34.8625,0.3
+1,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.41666666666667,4.496657712577245,17.741666666666667,0.6416666666666667
+1,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),84.63541666666667,5.662834378746307,22.960416666666667,0.5416666666666666
+1,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),85.04583333333333,5.652221783101746,23.370833333333334,0.6083333333333333
+1,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,99.55000000000003,10.098377188715435,29.025,0.45
+1,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),93.20000000000002,8.442579550137873,22.675,0.5
+1,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),95.67500000000003,9.405613142105217,25.15,0.4
+1,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),110.48500000000001,11.210524532781218,39.96,
+1,1.0,80,same_layout,20,oracle,Full-information one-step oracle,70.52500000000002,4.993510095817038,0.0,1.0
+1,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+1,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.07291666666667,4.878208536305243,17.397916666666667,0.5916666666666667
+1,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.2875,5.061354601734835,15.6125,0.5916666666666667
+1,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),100.91433333333333,8.166547760214112,39.23933333333333,
+1,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+2,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,105.61250000000003,7.86348619568116,36.975,0.45
+2,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),97.27500000000002,6.659291139063062,28.6375,0.5
+2,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),91.37500000000003,6.46493177323281,22.7375,0.6
+2,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,88.26666666666667,5.228904491959168,26.591666666666665,0.5416666666666666
+2,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),83.18125,5.882906856793125,21.50625,0.575
+2,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),80.53333333333333,5.39795537769481,18.858333333333334,0.6166666666666667
+2,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,94.76250000000002,6.698697626998291,26.125,0.55
+2,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),96.78750000000002,7.668156730414826,28.15,0.55
+2,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),100.63750000000002,10.004100752007323,32.0,0.45
+2,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,82.49583333333334,4.891928542209068,20.820833333333333,0.6333333333333333
+2,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),84.91458333333334,5.9088461240642784,23.239583333333332,0.5583333333333333
+2,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),81.9875,5.475624371921149,20.3125,0.5666666666666667
+2,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,89.57500000000002,5.91918902230312,20.9375,0.6
+2,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),92.22500000000002,7.557196094092181,23.5875,0.6
+2,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),83.86250000000003,6.471353587497572,15.225,0.7
+2,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.37708333333333,4.639804053064896,18.702083333333334,0.65
+2,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.61666666666666,5.239637630917724,18.941666666666666,0.5833333333333334
+2,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),74.14166666666667,4.604345989629959,12.466666666666667,0.6833333333333333
+2,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,89.57500000000002,5.91918902230312,20.9375,0.6
+2,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),101.82500000000002,8.323483396703562,33.1875,0.5
+2,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),83.93750000000003,6.4629084257782905,15.3,0.7
+2,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),110.72250000000001,9.946181942375457,42.08500000000001,
+2,1.0,80,same_layout,20,oracle,Full-information one-step oracle,68.63750000000002,3.5141175347518505,0.0,1.0
+2,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+2,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),84.31875,6.1546730480093945,22.64375,0.5416666666666666
+2,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.125,4.785614415546919,16.45,0.6333333333333333
+2,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),100.99720833333335,8.377916528715714,39.32220833333333,
+2,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+3,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,71.00000000000003,5.3872131923195825,12.975,0.6
+3,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),69.40000000000002,4.173593021503459,11.375,0.65
+3,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),63.425000000000026,4.057523978805882,5.4,0.85
+3,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.37708333333333,4.639804053064896,18.702083333333334,0.65
+3,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.24791666666667,5.031365724857705,18.572916666666668,0.6333333333333333
+3,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),76.94583333333334,4.3398937748439135,15.270833333333334,0.675
+3,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,70.26250000000002,4.15456268075023,12.2375,0.6
+3,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),69.42500000000003,4.8786697263943015,11.4,0.65
+3,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),76.03750000000002,5.291855573660213,18.0125,0.65
+3,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.55416666666666,4.753662241486112,18.879166666666666,0.65
+3,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),82.9625,5.361718016459093,21.2875,0.5333333333333333
+3,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),82.8125,5.584800466388918,21.1375,0.6
+3,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,71.00000000000003,5.3872131923195825,12.975,0.6
+3,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),66.28750000000002,3.51891132795805,8.2625,0.65
+3,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),61.81250000000002,3.4126233622566753,3.7875000000000014,0.7
+3,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.37708333333333,4.639804053064896,18.702083333333334,0.65
+3,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),75.92291666666667,4.5902899539868445,14.247916666666667,0.65
+3,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.81666666666666,4.941445901335465,17.141666666666666,0.6666666666666666
+3,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,71.00000000000003,5.3872131923195825,12.975,0.6
+3,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),73.41250000000002,3.852223965447088,15.3875,0.4
+3,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),65.00000000000003,3.469508203369822,6.975000000000001,0.55
+3,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),96.78225,8.00559231180089,38.757250000000006,
+3,1.0,80,same_layout,20,oracle,Full-information one-step oracle,58.02500000000002,3.586806767265199,0.0,1.0
+3,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+3,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.9875,5.16432828882204,18.3125,0.575
+3,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),76.57083333333334,4.974486511668473,14.895833333333334,0.6416666666666667
+3,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),102.358375,8.365620007040015,40.68337499999999,
+3,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+4,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,95.35000000000002,8.950211439758318,26.1125,0.45
+4,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),94.37500000000003,7.0013739835795405,25.1375,0.45
+4,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),90.38750000000002,6.6995762159961005,21.15,0.5
+4,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,82.31666666666666,5.23026032465008,20.641666666666666,0.65
+4,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.90625,5.19737236715433,19.23125,0.625
+4,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.41458333333334,4.928620999225421,16.739583333333332,0.65
+4,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,93.75000000000003,7.099240242654366,24.5125,0.45
+4,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),98.02500000000002,8.686323909982963,28.7875,0.4
+4,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),89.18750000000003,6.470679848360071,19.95,0.55
+4,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+4,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.43541666666667,5.1316741974018765,17.760416666666668,0.6333333333333333
+4,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),74.44791666666667,4.005554485226089,12.772916666666667,0.6916666666666667
+4,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,116.18750000000003,9.614548606984863,46.95,0.2
+4,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),101.88750000000002,8.68365084736789,32.65,0.45
+4,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),82.46250000000002,5.998990974912518,13.225,0.7
+4,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,85.92083333333333,4.910702476038438,24.245833333333334,0.55
+4,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),81.47708333333334,5.198515652564396,19.802083333333332,0.6083333333333333
+4,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),79.56458333333333,4.886978486700824,17.889583333333334,0.6166666666666667
+4,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,93.75000000000003,7.099240242654366,24.5125,0.45
+4,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),93.37500000000003,7.2548043802681,24.1375,0.55
+4,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),85.97500000000002,5.8608660836205555,16.7375,0.65
+4,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),114.09049999999999,10.246608784240792,44.852999999999994,
+4,1.0,80,same_layout,20,oracle,Full-information one-step oracle,69.23750000000003,3.918871758857796,0.0,1.0
+4,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+4,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),83.05416666666666,5.553192915050884,21.379166666666666,0.5666666666666667
+4,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),76.76458333333333,4.7258272536482595,15.089583333333334,0.6083333333333333
+4,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.015625,8.233199708580582,39.340625,
+4,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+5,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,74.18750000000003,3.744080859238861,13.8625,0.65
+5,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),69.72500000000002,3.079899755664684,9.4,0.75
+5,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),70.82500000000002,4.177083902438389,10.5,0.85
+5,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.73541666666667,4.499637076324104,18.060416666666665,0.65
+5,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),78.9625,4.937785938163034,17.2875,0.675
+5,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.10208333333334,4.826767272463034,16.427083333333332,0.6833333333333333
+5,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,74.18750000000003,3.744080859238861,13.8625,0.65
+5,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),64.72500000000002,4.02277444766264,4.4,0.8
+5,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),71.40000000000002,4.527774447662642,11.075,0.7
+5,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+5,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),87.85833333333333,6.299871729785962,26.183333333333334,0.49166666666666664
+5,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),80.47916666666667,5.3468711039678,18.804166666666667,0.5583333333333333
+5,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,74.18750000000003,3.744080859238861,13.8625,0.65
+5,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),74.70000000000002,4.479742315051598,14.375,0.7
+5,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),75.56250000000003,5.129438219376862,15.2375,0.7
+5,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+5,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),75.95833333333333,4.739598267708945,14.283333333333333,0.6166666666666667
+5,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),73.60416666666667,4.61257279703142,11.929166666666667,0.675
+5,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,74.18750000000003,3.744080859238861,13.8625,0.65
+5,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),70.35000000000002,4.203435304370611,10.025,0.75
+5,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),71.88750000000002,4.18805356168516,11.5625,0.75
+5,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),100.66,7.078751336639963,40.335,
+5,1.0,80,same_layout,20,oracle,Full-information one-step oracle,60.325000000000024,3.3043228921059926,0.0,1.0
+5,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+5,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.20416666666667,5.351687691647855,17.529166666666665,0.5666666666666667
+5,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),75.33333333333333,4.948518283322409,13.658333333333333,0.6333333333333333
+5,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.83279166666667,8.50520915812471,40.15779166666666,
+5,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+6,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,80.32500000000002,5.6433415926836314,17.525,0.65
+6,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),76.65000000000002,6.033136101984374,13.85,0.75
+6,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),84.97500000000002,5.978860077255897,22.175,0.55
+6,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,85.28958333333334,4.76885526846002,23.614583333333332,0.575
+6,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),84.89375,5.8331449173709915,23.21875,0.5666666666666667
+6,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),94.22083333333335,6.540506056055408,32.545833333333334,0.4583333333333333
+6,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,74.45000000000002,4.937023377344199,11.65,0.8
+6,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),76.65000000000002,4.369446904163199,13.85,0.65
+6,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),70.23750000000003,3.901009590097055,7.4375,0.85
+6,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.55416666666666,4.753662241486112,18.879166666666666,0.65
+6,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),77.65625,5.317011821461086,15.98125,0.6333333333333333
+6,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),76.31666666666666,4.737589761512937,14.641666666666667,0.6333333333333333
+6,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,74.88750000000002,5.021002070128782,12.0875,0.75
+6,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),75.78750000000002,5.431742811362704,12.9875,0.65
+6,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),71.51250000000002,4.585143737708501,8.7125,0.8
+6,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+6,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),85.66458333333334,5.817066232159037,23.989583333333332,0.5333333333333333
+6,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),81.79375,5.160589470042799,20.11875,0.575
+6,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,74.88750000000002,5.021002070128782,12.0875,0.75
+6,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),75.98750000000003,4.717444790183716,13.1875,0.7
+6,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),71.03750000000002,4.177402616023068,8.2375,0.85
+6,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),102.50425,9.238422797595849,39.70425,
+6,1.0,80,same_layout,20,oracle,Full-information one-step oracle,62.80000000000001,2.6161868068736847,0.0,1.0
+6,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+6,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.32083333333334,5.459213548108589,18.645833333333332,0.5916666666666667
+6,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.98541666666667,5.152210779070701,16.310416666666665,0.5916666666666667
+6,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.81033333333335,8.479271733867218,40.13533333333333,
+6,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+7,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,100.91250000000002,9.14676055382534,32.8875,0.55
+7,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),88.56250000000003,6.614470950556571,20.5375,0.65
+7,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),91.00000000000003,7.056290795140262,22.975,0.6
+7,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+7,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.88541666666667,5.094832365679311,19.210416666666667,0.6
+7,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),82.59583333333333,5.2642395392182175,20.920833333333334,0.5833333333333334
+7,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,112.56250000000003,8.911462240354272,44.5375,0.3
+7,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),100.12500000000003,9.790571030913663,32.1,0.55
+7,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),96.12500000000003,8.547281302875215,28.1,0.55
+7,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,86.14791666666666,4.635539793335888,24.472916666666666,0.5666666666666667
+7,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),85.91041666666666,6.089769210404267,24.235416666666666,0.5583333333333333
+7,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.625,5.053235995730639,16.95,0.6333333333333333
+7,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,100.60000000000002,7.999620435938644,32.575,0.55
+7,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),93.45000000000002,7.020779273022607,25.425,0.55
+7,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),90.60000000000002,7.6722678029888245,22.575,0.6
+7,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.55416666666666,4.753662241486112,18.879166666666666,0.65
+7,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),85.60416666666667,5.510579187026877,23.929166666666667,0.55
+7,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.94791666666667,4.969030736490857,16.272916666666667,0.6416666666666667
+7,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,100.91250000000002,9.14676055382534,32.8875,0.55
+7,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),93.18750000000003,6.764158197221862,25.1625,0.55
+7,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),90.25000000000003,7.446207408694535,22.225,0.6
+7,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),108.753,9.871722561397704,40.728,
+7,1.0,80,same_layout,20,oracle,Full-information one-step oracle,68.02500000000002,3.966246376600931,0.0,1.0
+7,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+7,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),78.35208333333334,4.84129090772672,16.677083333333332,0.6
+7,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),74.86666666666666,4.807281080433173,13.191666666666666,0.6666666666666666
+7,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.37504166666668,8.313687871152066,39.70004166666666,
+7,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+8,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,67.67500000000003,3.7298811389906525,13.4875,0.6
+8,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),80.28750000000002,5.177015451032153,26.1,0.5
+8,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),60.825000000000024,3.4259216635161716,6.6375,0.65
+8,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,80.12291666666667,4.656675235807657,18.447916666666668,0.6416666666666667
+8,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),81.11458333333333,5.531163421535623,19.439583333333335,0.575
+8,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),86.22708333333334,5.662962033349477,24.552083333333332,0.55
+8,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,68.61250000000003,4.9664624272392475,14.425,0.55
+8,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),67.42500000000003,2.054070507637334,13.2375,0.5
+8,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),67.63750000000002,4.5127955757368206,13.45,0.65
+8,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,82.31666666666666,5.23026032465008,20.641666666666666,0.65
+8,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),80.38958333333333,5.133016548801394,18.714583333333334,0.6166666666666667
+8,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),76.31041666666667,4.287139215065733,14.635416666666666,0.7
+8,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,66.71250000000002,3.6472227570880724,12.525,0.65
+8,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),78.87500000000003,6.335659918020825,24.6875,0.45
+8,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),72.45000000000002,5.072536057628433,18.2625,0.5
+8,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.41666666666667,4.496657712577245,17.741666666666667,0.6416666666666667
+8,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),84.775,5.9250878158103,23.1,0.48333333333333334
+8,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),79.9125,5.147562604887178,18.2375,0.575
+8,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,67.98750000000003,4.877021256877348,13.8,0.6
+8,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),69.57500000000002,3.8967626409535177,15.3875,0.55
+8,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),74.63750000000002,5.364173132315594,20.45,0.45
+8,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),93.48275000000001,7.5119495540764,39.295249999999996,
+8,1.0,80,same_layout,20,oracle,Full-information one-step oracle,54.187500000000014,2.254579331069579,0.0,1.0
+8,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+8,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.7625,5.119018137547636,18.0875,0.5666666666666667
+8,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),79.39375,5.0467343788624195,17.71875,0.6083333333333333
+8,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),102.71854166666667,8.473338520342203,41.04354166666666,
+8,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0
+9,0.1,8,same_layout,20,ours_three_term,Ours: unified three-term formula,81.72500000000002,6.393914243640495,19.2875,0.65
+9,0.1,8,same_layout,20,rf_terms,Random Forest (three formula terms),91.77500000000002,7.5807347407745285,29.3375,0.35
+9,0.1,8,same_layout,20,rf_observable,Random Forest (all one-frame observables),90.62500000000003,7.440876555396559,28.1875,0.45
+9,0.1,8,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.03333333333333,4.416326714001364,17.358333333333334,0.65
+9,0.1,8,unseen_layouts,120,rf_terms,Random Forest (three formula terms),88.76041666666667,6.035843737577248,27.085416666666667,0.5333333333333333
+9,0.1,8,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),88.85208333333334,5.774681859995761,27.177083333333332,0.5083333333333333
+9,0.2,16,same_layout,20,ours_three_term,Ours: unified three-term formula,81.72500000000002,6.393914243640495,19.2875,0.65
+9,0.2,16,same_layout,20,rf_terms,Random Forest (three formula terms),77.53750000000002,3.9319794850446876,15.1,0.5
+9,0.2,16,same_layout,20,rf_observable,Random Forest (all one-frame observables),75.01250000000002,4.916498887443101,12.575,0.65
+9,0.2,16,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.03333333333333,4.416326714001364,17.358333333333334,0.65
+9,0.2,16,unseen_layouts,120,rf_terms,Random Forest (three formula terms),82.375,5.95457520940661,20.7,0.6
+9,0.2,16,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),77.62916666666666,4.554459952125983,15.954166666666667,0.625
+9,0.5,40,same_layout,20,ours_three_term,Ours: unified three-term formula,82.65000000000002,6.467024020773953,20.2125,0.6
+9,0.5,40,same_layout,20,rf_terms,Random Forest (three formula terms),89.26250000000002,6.312319061410482,26.825,0.45
+9,0.5,40,same_layout,20,rf_observable,Random Forest (all one-frame observables),69.28750000000002,3.67682160998433,6.85,0.8
+9,0.5,40,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+9,0.5,40,unseen_layouts,120,rf_terms,Random Forest (three formula terms),81.09791666666666,5.373060179922295,19.422916666666666,0.575
+9,0.5,40,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),79.09791666666666,5.002765493055904,17.422916666666666,0.65
+9,1.0,80,same_layout,20,ours_three_term,Ours: unified three-term formula,82.65000000000002,6.467024020773953,20.2125,0.6
+9,1.0,80,same_layout,20,rf_terms,Random Forest (three formula terms),82.05000000000003,5.088468516509534,19.6125,0.6
+9,1.0,80,same_layout,20,rf_observable,Random Forest (all one-frame observables),71.35000000000002,4.196929044391555,8.9125,0.8
+9,1.0,80,same_layout,20,random_50,Random choice (50-seed mean),99.71849999999999,8.493670518562324,37.28099999999999,
+9,1.0,80,same_layout,20,oracle,Full-information one-step oracle,62.43750000000002,2.499563985036178,0.0,1.0
+9,1.0,80,unseen_layouts,120,ours_three_term,Ours: unified three-term formula,79.85625,4.6065189005780525,18.18125,0.65
+9,1.0,80,unseen_layouts,120,rf_terms,Random Forest (three formula terms),79.76458333333333,5.459864845727095,18.089583333333334,0.6333333333333333
+9,1.0,80,unseen_layouts,120,rf_observable,Random Forest (all one-frame observables),78.5,5.046602856620626,16.825,0.6
+9,1.0,80,unseen_layouts,120,random_50,Random choice (50-seed mean),101.56449999999998,8.377137596875269,39.8895,
+9,1.0,80,unseen_layouts,120,oracle,Full-information one-step oracle,61.67499999999998,2.936892558474171,0.0,1.0

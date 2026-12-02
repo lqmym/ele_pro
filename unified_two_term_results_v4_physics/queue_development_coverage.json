@@ -1,0 +1,33 @@
+{
+  "scenario_count": 180,
+  "independent_matched_groups": 60,
+  "representative_scenarios": 120,
+  "stress_scenarios": 60,
+  "queue_min": 0,
+  "queue_max": 18,
+  "queue_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    14,
+    18
+  ],
+  "both_robot_directions": true,
+  "all_load_levels": true,
+  "empty_queue_present": true,
+  "capacity_boundary_present": true,
+  "over_capacity_queue_present": true,
+  "door_phase_present": true,
+  "moving_phase_present": true,
+  "idle_phase_present": true,
+  "all_building_floors_present": true,
+  "exhaustive_all_states": false
+}

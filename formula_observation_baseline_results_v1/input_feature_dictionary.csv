@@ -1,0 +1,14 @@
+scene,feature,meaning,formula_dependency
+queue,current_floor,当前楼层,context
+queue,target_floor,目标楼层,context
+queue,door_distance_m,候选门距 m,movement
+queue,visible_queue_count,可见排队人数,social
+queue,elevator_floor,显示楼层,context
+queue,elevator_direction,显示方向,context
+station,access_path_length_grid,经按钮路径 格,movement
+station,max_access_path_length_grid,最大候选路径 格,movement
+station,nearest_person_distance_grid,最近人距 格,social
+station,passenger_count,可见人数,social_empty_case
+station,nearest_corner_distance_grid,最近角点距离 格,context
+station,max_corner_distance_grid,最大角点距离 格,context
+station,lateral_distance_to_centerline_grid,至中心线横向距离 格,context

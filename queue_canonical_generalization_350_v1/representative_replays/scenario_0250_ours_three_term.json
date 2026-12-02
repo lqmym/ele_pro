@@ -1,0 +1,46 @@
+{
+  "scenario_id": 250,
+  "scenario_hash": "8cf74c2e323b4998",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: unified three-term model",
+  "floor_levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot reaches its destination floor",
+  "robot_post_destination_delay": 0.0,
+  "simulation_end_time": 85.25,
+  "robots": [
+    {
+      "robot_id": "S0250_R01",
+      "release_time": 0.0,
+      "destination": 1,
+      "chosen_elevator": 2,
+      "board_time": 30.65,
+      "exit_time": 85.15,
+      "station_position": 4
+    }
+  ],
+  "video": "scenario_0250_ours_three_term.mp4",
+  "snapshot": "scenario_0250_ours_three_term_snapshot.png",
+  "case_slug": "low_load_nearest_door_conflict",
+  "case_title": "Low load: nearest-door conflict",
+  "selection_reason": "The nearest door is not the fastest realized choice; the example shows why visible car state and direction cannot be replaced by walking distance alone.",
+  "scenario_content_hash": "2eb3adefd81f58fb",
+  "qualitative_display_weights": [
+    0.15,
+    0.4,
+    0.45
+  ],
+  "aggregate_metrics_recomputed_from_video": false
+}

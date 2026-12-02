@@ -1,0 +1,5 @@
+reference,method,delta_mean_total_trip_time,delta_mean_total_trip_time_ci_low,delta_mean_total_trip_time_ci_high,delta_mean_social_exposure,delta_mean_social_exposure_ci_low,delta_mean_social_exposure_ci_high,delta_makespan,delta_makespan_ci_low,delta_makespan_ci_high
+Learned queue weights,Equal weights,5.31140625,4.17865625,6.342374999999999,-0.016338653238085206,-0.1273165493184483,0.089380047879134,43.09875,35.040625,52.0681875
+Learned queue weights,Minimum observable pickup delay,0.200625,-0.4556953125,0.8775820312499995,0.1354472568233633,0.06274931201247702,0.21605625058754682,1.59375,-3.371625,6.918875
+Learned queue weights,Minimum predicted trip time,0.48625,-0.1659609375,1.1136249999999999,0.13934773880029552,0.0722515272539208,0.21706903145884374,3.8925,-1.18171875,8.899749999999994
+Learned queue weights,Unconstrained time-optimal weights,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

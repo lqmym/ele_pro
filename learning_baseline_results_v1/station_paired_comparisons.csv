@@ -1,0 +1,6 @@
+method_key,method,delta_ndcg_at_3_vs_ours,ci_low,ci_high,bootstrap_unit
+pairwise_ltr,Pairwise linear learning-to-rank,0.003135209297417301,-0.05981399508072253,0.06944192962628902,geometry_group
+hist_gradient_boosting,Gradient-boosted preference predictor,-0.036655746859276576,-0.09728645348793377,0.012489557920703989,geometry_group
+random_forest,Random Forest preference predictor,-0.042544606645488744,-0.10609666475036235,0.011608292468800241,geometry_group
+mlp,MLP preference predictor,-0.11804367923337876,-0.19142149282715676,-0.046736023605824135,geometry_group
+ridge,Linear preference predictor (Ridge),-0.1540989257105512,-0.27609418530231017,-0.04925107042761152,geometry_group

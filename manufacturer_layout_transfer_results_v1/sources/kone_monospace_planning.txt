@@ -1,0 +1,639 @@
+Planning Guide
+
+KONE MonoSpace® 4 DX Core & Pro / 300 & 500 DX
+Speed 1.0 - 1.75 m/s
+Rated load 320 - 1,150 kg
+
+
+
+
+www.kone.com
+Configuring your elevator shaft
+Configure your elevator to match your unique requirements. Please contact us
+directly if you have a challenge with the elevator shaft headroom or pit depth
+of your project. Please be aware what function your elevator is to perform, and
+contact us for any specialist applications to ensure all requirements are correctly
+covered.
+
+All dimensions conform with EN 81-20/50 and are in mm unless otherwise stated.
+All figures shown assume the elevator shaft wall is either concrete, masonry or
+blockwork with a minimum standard of thickness and strength.
+All information is for project planning purposes only. Please contact us for verified
+dimensions for your specific project. Subject to change without notice.
+
+
+
+
+Technical specifications
+
+        KES 100            MonoSpace 4 Core / MonoSpace 300                  MonoSpace 4 Pro / MonoSpace 500
+Load (kg)                  400*, 450*, 480*, 525*, 630, 800*, 1 000          320*, 400*, 450*, 480*, 525*, 630, 680*, 800*,
+                                                                             900*, 1 000, 1 150*
+
+Speed (m/s)                0.63, 1.0                                         1.0, 1.6*, 1.75*
+
+Max. floors                14                                                21 (1 m/s), 24* (1.6 & 1.75 m/s)
+
+Max. travel                40                                                40 (1 m/s), 75* (1.6 & 1.75 m/s)
+
+Car type                   Single and through-type car                       Single and through-type car
+
+Car dimensions             Standard                                          Standard, flexible*
+
+Car height (mm)            2100, 2200                                        2 100, 2 200, 2 300, 2 400
+
+Door opening               Side                                              Side, centre
+
+Door duty                  Base (KES 202)                                    Base (KES 100, 202), mid (KES 602), high (KES 800)
+
+Maximum starts / hour      180 / ED 35%                                      180 / ED 35%
+
+Control system             Down Collective (DC), Full Collective (FC),       Down Collective (DC), Full Collective (FC), Down
+                           Down Collective Hybrid with Full Collective       Collective Hybrid with Full Collective (DC-FC),
+                           (DC-FC), Memory Push Button (MPB)                 Memory Push Button (MPB), Destination (DCS)
+
+Group size                 2                                                 4
+
+* Only available on MonoSpace 300, 500 DX, coming soon on MonoSpace® 4 DX.
+3 KONE MONOSPACE® 4 DX CORE & PRO / 300 & 500 DX
+
+
+
+
+Vertical shaft dimensions
+
+                                                                               Floor to floor distance
+                                                     Same side [HF1]                                                                              Opposite side [HF2]
+
+          KES 100                         KES 202                         KES 602                         KES 800                         v=1 m/s                  v=1.6/1.75 m/s
+
+        min. HH+450                     min. HH+465                     min. HH+465                    min. HH+600                        min. 50 1)                   min. 50 1)
+
+
+1) Few options can increase this dimension to min. 300
+
+
+
+
+                                                                                 Headroom height [SH] 2) 3)                                                  Pit depth [PH] 5)
+   Speed         Mininum       Maximum                                                                                                                    Without            With
+   (m/s)        travel (m)     travel (m)                                 Standard ceiling         Suspended ceiling          Suspended ceiling
+                                               Integrated ceiling                                                                                      counterweight    counterweight
+                                                                         (70 mm thickness)        (100 mm thickness)         (150 mm thickness)
+                                                                                                                                                        safety gear      safety gear 6)
+                                                  CH + 1 220           CH + 1 300            CH + 1 330            CH + 1 380             1 100
+  0.63 - 1.0    HH + 550           40                                                                                                                                         1 400
+                                             CH + 500 (EN81-21) 4) CH + 570 (EN81-21) 4) CH + 650 (EN81-21) 4) CH + 650 (EN81-21) 4) 650 (EN81-21) 4)
+
+  1.6 - 1.75    HH + 550           75              CH + 1 420                CH + 1 500                CH + 1 530                 CH + 1 580               1 200              1 400
+
+
+2) Integrated ceiling: RL12
+    Standard ceiling: CL80, CL80V, CL81, CL82, CL96, CL96V, CL109, CL151, CL182 and CL195
+    Suspended ceiling (100 mm thickness): CL196
+    Suspended ceiling (150 mm thickness): CL80FFL and CL96FFL
+3) Some configurations require additional 400mm headroom height. These are indicated in the tables on the next pages
+4) Please verify your national legislation if any national procedure is in place and prior approval is needed to use EN81-21 dimensions
+5) In case of car width below 800 mm, minimum pit depth = 1 250. In case of car width below 1 050 mm, minimum pit depth = 1 390
+6) Mandatory in case of accessible space below the shaft pit
+
+
+
+
+                                                                                                                                                                                          Legend
+                                                                                                                                                                                          CH = Car height
+                                                                                                                                                                                          SH = Headroom height
+                                                                                                                                                                                          PH = Pit height
+                                                                                                                                                                                          HH = Door Height
+                                                                                                                                                                                          HF2 = Floor to floor opposite side
+                                                                                                                                                                                          HF1 = Floor to floor same side
+4 KONE MONOSPACE® 4 DX CORE / 300 DX
+
+
+
+
+Configuration                                                     Persons /          Car         Car        Door                            Shaft
+                                                                                                                                                              Shaft depth [WD]*
+                                                                                                                                                                                            Door raw        Wall projection      Wall projection side
+                                                                                                                                                                                                                                                               Headroom height
+                                                                                                                                                                                                                                                            deviating from p. 2 [SH]
+                                                                  Rated load        width      depth        width       Speed m/s           width                                            opening         motor side -        opposite to motor -
+and dimensions
+                                                                                                                                                           Single           Through-                                                                            With / Without
+                                                                     [kg]           [BB]        [DD]         [LL]                          [WW]*                                            width [LR]     frame door [FW]        frame door [FW1]
+                                                                                                                                                        entrance car        type car                                                                       counterweight safety gear
+
+                                                                4/400          1)
+                                                                                     850        1 200        700            1.0            1 320            1 535             1 730             100               295                      25                           –/–
+MonoSpace® 4 DX Core / 300 DX                                                        850        1 200        750            1.0            1 400            1 535             1 730            1 050              325                      25                           –/–
+KES202 Side opening doors
+                                                                5/400                950        1 120        700            1.0            1 420            1 455             1 650            1 000              270                     150                           –/–
+
+         Single entrance car                                                         950        1 120       800             1.0            1 450            1 455             1 650            1 100              320                      30                           –/–
+
+                                                                6/450               1 000       1 200       800             1.0            1 470            1 550             1 730            1 100              320                      50                           –/–
+
+                                                                                    1 000       1 200       900             1.0            1 600            1 550             1 730            1 200              370                      30                      +400 / +400
+
+                                                                6/480                950        1 300       800             1.0            1 450            1 635             1 830            1 100              320                      30                           –/–
+
+                                                                                     950        1 300       900             1.0            1 600            1 635             1 830            1 200              370                      30                      +400 / +400
+
+                                                                                    1 000       1 300       800             1.0            1 470            1 635             1 830            1 100              320                      50                           –/–
+
+                                                                                    1 000       1 300       900             1.0            1 600            1 635             1 830            1 200              370                      30                      +400 / +400
+
+                                                                                    1 000       1 250       800             1.0            1 470            1 600             1 780            1 100              320                      50                           –/–
+
+                                                                                    1 000       1 250       900             1.0            1 600            1 600             1 780            1 200              370                      30                      +400 / +400
+
+                                                                7/525               1 050       1 250       800             1.0            1 520            1 600             1 780            1 100              320                     100                           –/–
+
+                                                                                    1 050       1 250       900             1.0            1 600            1 600             1 780            1 200              370                      30                        – / +400
+           Through-type car
+                                                                                    1 050       1 300       800             1.0            1 520            1 635             1 830            1 100              320                     100                           –/–
+
+                                                                                    1 050       1 300       900             1.0            1 600            1 635             1 830            1 200              370                      30                        – / +400
+
+                                                                8/630               1 100       1 400       800             1.0            1 570            1 750             1 930            1 100              320                     150                           –/–
+
+                                                                8/630               1 100       1 400       900             1.0            1 600            1 750             1 930            1 200              370                      30                           –/–
+
+                                                                10/800              1 200       1 500       800             1.0            1 720            1 835             2 030            1 100              370                     230                           –/–
+
+                                                                10/800              1 200       1 500       900             1.0            1 720            1 835             2 030            1 200              370                     130                           –/–
+
+                                                                13/1,000            1 100       2 100       800             1.0            1 600            2 435             2 630            1 100              350                     150                        – / +400
+
+                                                                13/1,000            1 100       2 100       900             1.0            1 600            2 435             2 630            1 200              370                      30                           –/–
+
+                                                                                    1 100       2 100       1 000           1.0            1 750            2 435             2 630            1 300              420                      30                      +400 / +400
+
+                                                                                    1 400       1 600       900             1.0            1 900            1 950             2 130            1 200              450                     250                        – / +400
+
+Note:                                                                               1 400       1 600       1 000           1.0            1 900            1 950             2 130            1 300              450                     150                        – / +400
+Elevators with glass doors require larger shaft dimensions.
+                                                                All dimensions are in mm unless otherwise stated. Shaft dimensions include +/- 25 mm horizontal tolerance over total shaft height. All information is for project planning purposes only. Subject to change without notice.
+1)
+     Not available with front doors.
+     Accessibility elevators in compliance with EN81-70:2021.
+
+
+
+     We will be happy to advise you personally
+     on your plans. You can either contact your
+     consultant directly or complete the form on
+     our website.
+5 KONE MONOSPACE® 4 DX PRO / 500 DX                                                                                                                           Shaft depth [WD]                                                                                Headroom height
+                                                                  Persons /          Car         Car       Door                            Shaft                                            Door raw        Wall projection     Wall projection side
+                                                                                                                                                                                                                                                           deviating from p. 2 [SH]
+                                                                  Rated load        width      depth       width       Speed [m/s]         width                                             opening         motor side -       opposite to motor -
+                                                                                                                                                          Single           Through-                                                                            With / Without
+                                                                     [kg]           [BB]        [DD]        [LL]                           [WW]                                             width [LR]     frame door [FW]       frame door [FW1]
+                                                                                                                                                       entrance car        type car                                                                       counterweight safety gear
+
+
+Configuration                                                   4/400
+                                                                5/400
+                                                                                    800
+                                                                                     950
+                                                                                                1 200
+                                                                                                1 100
+                                                                                                            700
+                                                                                                            700
+                                                                                                                            1.0
+                                                                                                                       1.0/1.6/1.75
+                                                                                                                                           1 300
+                                                                                                                                           1 420
+                                                                                                                                                           1 535
+                                                                                                                                                           1 435
+                                                                                                                                                                              1 730
+                                                                                                                                                                              1 630
+                                                                                                                                                                                              1 000
+                                                                                                                                                                                              1 000
+                                                                                                                                                                                                                  270
+                                                                                                                                                                                                                  270
+                                                                                                                                                                                                                                          30
+                                                                                                                                                                                                                                         150
+                                                                                                                                                                                                                                                                       –/–
+                                                                                                                                                                                                                                                                       –/–
+
+and dimensions                                                                       950        1 100       800        1.0/1.6/1.75        1 450           1 435              1 630            1 100              320                     30                           –/–
+                                                                6/450               1 000       1 200       800        1.0/1.6/1.75        1 470           1 550              1 730            1 100              320                     50                           –/–
+
+MonoSpace® 4 DX Pro / 500 DX                                                        1 000       1 200       900        1.0/1.6/1.75        1 600           1 550              1 730           1 200               370                     30                      +400 / +400
+
+KES202 / KES602 Side opening doors                              6/480                950       1 300        700        1.0/1.6/1.75        1 420           1 635              1 830           1 000               270                    150                           –/–
+                                                                                     950       1 300        800        1.0/1.6/1.75        1 450           1 635              1 830            1 100              320                     30                           –/–
+         Single entrance car                                                         950       1 300        900        1.0/1.6/1.75        1 600           1 635              1 830           1 200               370                     30                      +400 / +400
+                                                                                    1 000      1 300        800        1.0/1.6/1.75        1 470           1 635              1 830            1 100              320                     50                           –/–
+                                                                                    1 000       1 300       900        1.0/1.6/1.75        1 600           1 635              1 830           1 200               370                     30                      +400 / +400
+                                                                                    1 000       1 250       800        1.0/1.6/1.75        1 470           1 600              1 780            1 100              320                     50                           –/–
+                                                                                    1 000       1 250       900        1.0/1.6/1.75        1 600           1 600              1 780           1 200               370                     30                      +400 / +400
+                                                                7/525               1 050       1 250       800        1.0/1.6/1.75        1 520           1 600              1 780            1 100              320                    100                           –/–
+                                                                                    1 050       1 250       900        1.0/1.6/1.75        1 600           1 600              1 780           1 200               370                     30                        – / +400
+                                                                                    1 050       1 300       800        1.0/1.6/1.75        1 520           1 635              1 830            1 100              320                    100                           –/–
+                                                                                    1 050       1 300       900        1.0/1.6/1.75        1 600           1 635              1 830           1 200               370                     30                        – / +400
+                                                                8/630               1 100       1 400       800        1.0/1.6/1.75        1 570           1 750              1 930            1 100              320                    150                           –/–
+                                                                8/630               1 100      1 400        900        1.0/1.6/1.75        1 600           1 750              1 930           1 200               370                     30                           –/–
+                                                                9/680               1 130      1 400        900        1.0/1.6/1.75        1 600           1 750              1 930           1 200               370                     30                           –/–
+           Through-type car                                                         1 130      1 400       1 000       1.0/1.6/1.75        1 750           1 750              1 930           1 300               420                     30                      +400 / +400
+                                                                                    1 200      1 400        900        1.0/1.6/1.75        1 670           1 750              1 930           1 200               420                     50                           –/–
+                                                                10/800         1)
+                                                                                    1 350      1 400        800        1.0/1.6/1.75        1 850           1 750              1 930            1 100              500                    250                        – / +400
+                                                                10/800         1)
+                                                                                    1 350      1 400        900        1.0/1.6/1.75        1 850           1 750              1 930           1 200               500                    150                        – / +400
+                                                                               1)
+                                                                                    1 350      1 400       1 000       1.0/1.6/1.75        1 850           1 750              1 930           1 300               500                     50                        – / +400
+                                                                12/900              1 400       1 500       900        1.0/1.6/1.75        1 900           1 835              2 030           1 200               450                    250                        – / +400
+                                                                                    1 400       1 500      1 000       1.0/1.6/1.75        1 900           1 835              2 030           1 300               450                    150                        – / +400
+                                                                13/1,000            1 100       2 100       800        1.0/1.6/1.75        1 600           2 435              2 630            1 100              350                    150                        – / +400
+                                                                13/1,000            1 100       2 100       900        1.0/1.6/1.75        1 600           2 435              2 630           1 200               370                     30                           –/–
+                                                                                    1 100       2 100      1 000       1.0/1.6/1.75        1 750           2 435              2 630           1 300               420                     30                      +400 / +400
+                                                                                    1 300       1 700       900        1.0/1.6/1.75        1 800           2 035              2 230           1 200               450                    150                        – / +400
+                                                                                    1 300       1 700      1 000       1.0/1.6/1.75        1 800           2 035              2 230           1 300               450                     50                        – / +400
+                                                                                    1 400       1 600       900        1.0/1.6/1.75        1 900           1 950              2 130           1 200               450                    250                        – / +400
+Note:
+Elevators with glass doors require larger shaft dimensions.                         1 400       1 600      1 000       1.0/1.6/1.75        1 900           1 950              2 130           1 300               450                    150                        – / +400
+                                                                               1)
+                                                                                    1 450       1 550       900        1.0/1.6/1.75        1 950           1 885              2 080           1 200               500                    250                        – / +400
+1)
+     Not available with front doors.
+     Accessibility elevators in compliance with EN81-70:2021.
+                                                                               1)
+                                                                                    1 450       1 550      1 000       1.0/1.6/1.75        1 950           1 885              2 080           1 300               500                    150                        – / +400
+                                                                15/1,150            1 200       2 100       900        1.0/1.6/1.75        1 700           2 435              2 630           1 200               450                     50                        – / +400
+                                                                                    1 200       2 100      1 000       1.0/1.6/1.75        1 750           2 435              2 630           1 300               420                     30                        – / +400
+     We will be happy to advise you personally                                      1 200       2 100       1 100      1.0/1.6/1.75        1 900           2 435              2 630           1 400               470                     30                      +400 / +400
+     on your plans. You can either contact your                                     1 400       1 850       900        1.0/1.6/1.75        1 900           2 185              2 380           1 200               450                    250                        – / +400
+     consultant directly or complete the form on
+                                                                                    1 400       1 850      1 000       1.0/1.6/1.75        1 900           2 185              2 380           1 300               450                    150                        – / +400
+     our website.
+                                                                                    1 400       1 850       1 100      1.0/1.6/1.75        1 900           2 185              2 380           1 400               470                     30                           –/–
+
+                                                                All dimensions are in mm unless otherwise stated. Shaft dimensions include +/- 25 mm horizontal tolerance over total shaft height. All information is for project planning purposes only.Subject to change without notice.
+6 KONE MONOSPACE® 4 DX PRO / 500 DX
+
+
+
+
+Configuration                                                     Persons /          Car         Car        Door                           Shaft
+                                                                                                                                                              Shaft depth [WD]
+                                                                                                                                                                                            Door raw        Wall projection      Wall projection side
+                                                                                                                                                                                                                                                               Headroom height
+                                                                                                                                                                                                                                                            deviating from p. 2 [SH]
+                                                                  Rated load        width      depth        width      Speed [m/s]         width                                             opening         motor side -        opposite to motor -
+and dimensions
+                                                                                                                                                           Single           Through-                                                                            With / Without
+                                                                     [kg]           [BB]        [DD]         [LL]                          [WW]                                             width [LR]     frame door [FW]        frame door [FW1]
+                                                                                                                                                        entrance car        type car                                                                       counterweight safety gear
+
+                                                                8/630          1)
+                                                                                    1 100       1 400       800         1.0/1.6/1.75       1 740            1 690             1 810            1 100              320                     320                           –/–
+MonoSpace® 4 DX Pro / 500 DX                                    8/630               1 100       1 400       900         1.0/1.6/1.75       1 940            1 690             1 810            1 200              370                     370                      +400 / +400
+KES202 / KES602 Centre opening
+                                                                                    1 100       1 400       1000        1.0/1.6/1.75       2 140            1 690             1 810            1 300              420                     420                      +400 / +400
+
+                                                                10/800         1)
+                                                                                    1 350       1 400       800         1.0/1.6/1.75       1 840            1 690             1 810            1 100              370                     370                           –/–
+          Single entrance car                                   10/800              1 350       1 400       900         1.0/1.6/1.75       1 940            1 690             1 810            1 200              370                     370                           –/–
+
+                                                                12/900              1 400       1 500       800         1.0/1.6/1.75       1 900            1 775             1 910            1 100              400                     400                           –/–
+
+                                                                12/900              1 400       1 500       900         1.0/1.6/1.75       1 940            1 775             1 910            1 200              370                     370                           –/–
+
+                                                                13/1,000            1 100       2 100       900         1.0/1.6/1.75       1 940            2 375             2 510            1 200              370                     370                      +400 / +400
+
+                                                                                    1 100       2 100       1 000       1.0/1.6/1.75       2 140            2 375             2 510            1 300              420                     420                      +400 / +400
+
+                                                                                    1 300       1 700       900         1.0/1.6/1.75       1 940            1 975             2 110            1 200              370                     370                           –/–
+
+                                                                                    1 300       1 700       1 000       1.0/1.6/1.75       2 140            1 975             2 110            1 300              420                     420                      +400 / +400
+
+                                                                                    1 300       1 700       1 100       1.0/1.6/1.75       2 340            1 975             2 110            1 400              470                     470                      +400 / +400
+
+                                                                                    1 400       1 600       1 000       1.0/1.6/1.75       2 140            1 890             2 010            1 300              420                     420                      +400 / +400
+
+                                                                                    1 400       1 600       1 100       1.0/1.6/1.75       2 340            1 890             2 010            1 400              470                     470                      +400 / +400
+            Through-type car                                                        1 450       1 550       900        1.0/1.6/1.75        1 940            1 835             1 960            1 200              370                     370                           –/–
+
+                                                                                    1 450       1 550       1 000       1.0/1.6/1.75       2 140            1 835             1 960            1 300              420                     420                           –/–
+
+                                                                                    1 600       1 400       900         1.0/1.6/1.75       2 100            1 690             1 810            1 200              450                     450                           –/–
+
+                                                                                    1 600       1 400       1 000       1.0/1.6/1.75       2 140            1 690             1 810            1 300              420                     420                           –/–
+
+                                                                                    1 600       1 400       1 100       1.0/1.6/1.75       2 340            1 690             1 810            1 400              470                     470                      +400 / +400
+
+                                                                15/1,150            1 200       2 100       900         1.0/1.6/1.75       1 940            2 375             2 510            1 200              370                     370                      +400 / +400
+
+                                                                                    1 200       2 100       1 000      1.0/1.6/1.75        2 140            2 375             2 510            1 300              420                     420                      +400 / +400
+
+                                                                                    1 200       2 100       1 100      1.0/1.6/1.75        2 340            2 375             2 510            1 400              470                     470                      +400 / +400
+
+                                                                                    1 400       1 850       900        1.0/1.6/1.75        1 940            2 125             2 260            1 200              370                     370                           –/–
+
+                                                                                    1 400       1 850       1 000      1.0/1.6/1.75        2 140            2 125             2 260            1 300              420                     420                      +400 / +400
+
+Note:                                                                               1 400       1 850       1 100      1.0/1.6/1.75        2 340            2 125             2 260            1 400              470                     470                      +400 / +400
+Elevators with glass doors require larger shaft dimensions.
+
+1)
+     Not available with front doors.
+     Accessibility elevators in compliance with EN81-70:2021.
+
+
+
+     We will be happy to advise you personally
+     on your plans. You can either contact your
+     consultant directly or complete the form on
+     our website.
+                                                                All dimensions are in mm unless otherwise stated. Shaft dimensions include +/- 25 mm horizontal tolerance over total shaft height. All information is for project planning purposes only. Subject to change without notice.
+7 KONE MONOSPACE® 4 DX PRO / 500 DX                                                                                                                         Shaft depth [WD]                                                                                 Headroom height
+                                                                Persons /          Car         Car        Door                           Shaft                                            Door raw        Wall projection      Wall projection side
+                                                                                                                                                                                                                                                          deviating from p. 2 [SH]
+                                                                Rated load        width      depth        width      Speed [m/s]         width                                             opening         motor side -        opposite to motor -
+                                                                                                                                                         Single           Through-                                                                            With / Without
+                                                                   [kg]           [BB]        [DD]         [LL]                          [WW]                                             width [LR]     frame door [FW]        frame door [FW1]
+                                                                                                                                                      entrance car        type car                                                                       counterweight safety gear
+
+
+Configuration                                                 4/400
+                                                              5/400
+                                                                                   800
+                                                                                   950
+                                                                                              1 200
+                                                                                              1 100
+                                                                                                           700
+                                                                                                           700
+                                                                                                                           1
+                                                                                                                      1.0/1.6/1.75
+                                                                                                                                         1 300
+                                                                                                                                         1 420
+                                                                                                                                                          1 575
+                                                                                                                                                          1 475
+                                                                                                                                                                            1 810
+                                                                                                                                                                            1 710
+                                                                                                                                                                                             1 000
+                                                                                                                                                                                             1 000
+                                                                                                                                                                                                                270
+                                                                                                                                                                                                                270
+                                                                                                                                                                                                                                         30
+                                                                                                                                                                                                                                        150
+                                                                                                                                                                                                                                                                      –/–
+                                                                                                                                                                                                                                                                      –/–
+
+and dimensions                                                                     950        1 100       800         1.0/1.6/1.75       1 450            1 475             1 710            1 100              320                      30                           –/–
+                                                              6/450               1 000       1 200       800         1.0/1.6/1.75       1 470            1 575             1 810            1 100              320                      50                           –/–
+
+MonoSpace® 4 DX Pro / 500 DX                                                      1 000       1 200       900         1.0/1.6/1.75       1 600            1 575             1 810            1 200              370                      30                      +400 / +400
+
+KES800* Side opening doors                                    6/480                950        1 300        700        1.0/1.6/1.75       1 420            1 675             1 910            1 000              270                     150                           –/–
+
+* Not available with front doors                                                   950        1 300       800         1.0/1.6/1.75       1 450            1 675             1 910            1 100              320                      30                           –/–
+                                                                                   950        1 300       900         1.0/1.6/1.75       1 600            1 675             1 910            1 200              370                      30                      +400 / +400
+                                                                                  1 000       1 300       800         1.0/1.6/1.75       1 470            1 675             1 910            1 100              320                      50                           –/–
+        Single entrance car                                                       1 000       1 300       900         1.0/1.6/1.75       1 600            1 675             1 910            1 200              370                      30                      +400 / +400
+                                                                                  1 000       1 250       800         1.0/1.6/1.75       1 470            1 640             1 860            1 100              320                      50                           –/–
+                                                                                  1 000       1 250       900         1.0/1.6/1.75       1 600            1 640             1 860            1 200              370                      30                      +400 / +400
+                                                              7/525               1 050       1 250       800         1.0/1.6/1.75       1 520            1 640             1 860            1 100              320                     100                           –/–
+                                                                                  1 050       1 250       900         1.0/1.6/1.75       1 600            1 640             1 860            1 200              370                      30                        – / +400
+                                                                                  1 050       1 300       800         1.0/1.6/1.75       1 520            1 675             1 910            1 100              320                     100                           –/–
+                                                                                  1 050       1 300       900         1.0/1.6/1.75       1 600            1 675             1 910            1 200              370                      30                        – / +400
+                                                              8/630               1 100       1 400       800         1.0/1.6/1.75       1 570            1 790             2 010            1 100              320                     150                           –/–
+                                                              8/630               1 100       1 400       900         1.0/1.6/1.75       1 600            1 790             2 010            1 200              370                      30                           –/–
+                                                              9/680               1 130       1 400       900         1.0/1.6/1.75       1 600            1 790             2 010            1 200              370                      30                           –/–
+                                                                                  1 130       1 400       1 000       1.0/1.6/1.75       1 750            1 790             2 010            1 300              420                      30                      +400 / +400
+                                                                                  1 200       1 400       900         1.0/1.6/1.75       1 670            1 790             2 010            1 200              420                      50                           –/–
+         Through-type car                                     10/800              1 350       1 400       800         1.0/1.6/1.75       1 850            1 790             2 010            1 100              500                     250                        – / +400
+                                                              10/800              1 350       1 400       900         1.0/1.6/1.75       1 850            1 790             2 010            1 200              500                     150                        – / +400
+                                                                                  1 350       1 400       1 000       1.0/1.6/1.75       1 850            1 790             2 010            1 300              500                      50                        – / +400
+                                                              12/900              1 400       1 500       900         1.0/1.6/1.75       1 900            1 875             2 110            1 200              450                     250                        – / +400
+                                                                                  1 400       1 500       1 000       1.0/1.6/1.75       1 900            1 875             2 110            1 300              450                     150                        – / +400
+                                                              13/1,000            1 100       2 100       800         1.0/1.6/1.75       1 600            2 475             2 710            1 100              350                     150                        – / +400
+                                                              13/1,000            1 100       2 100       900         1.0/1.6/1.75       1 650            2 475             2 710            1 200              370                      30                           –/–
+                                                                                  1 100       2 100       1 000       1.0/1.6/1.75       1 750            2 475             2 710            1 300              420                      30                      +400 / +400
+                                                                                  1 300       1 700       900         1.0/1.6/1.75       1 800            2 075             2 310            1 200              450                     150                        – / +400
+                                                                                  1 300       1 700       1 000       1.0/1.6/1.75       1 800            2 075             2 310            1 300              450                      50                        – / +400
+                                                                                  1 400       1 600       900         1.0/1.6/1.75       1 900            1 990             2 210             450               250                    1200                        – / +400
+                                                                                  1 400       1 600       1 000       1.0/1.6/1.75       1 900            1 990             2 210             450                150                   1300                        – / +400
+                                                                                  1 450       1 550       900         1.0/1.6/1.75       1 950            1 925             2 160             500               250                    1200                        – / +400
+
+   Accessibility elevators in compliance with EN81-70:2021.                       1 450       1 550       1 000       1.0/1.6/1.75       1 950            1 925             2 160             500                150                   1300                        – / +400
+                                                              15/1,150            1 200       2 100       900         1.0/1.6/1.75       1 700            2 475             2 710            1 200              450                      50                        – / +400
+                                                                                  1 200       2 100       1 000       1.0/1.6/1.75       1 750            2 475             2 710            1 300              420                      30                        – / +400
+  We will be happy to advise you personally                                       1 200       2 100       1 100      1.0/1.6/1.75        1 900            2 475             2 710            1 400              470                      30                      +400 / +400
+  on your plans. You can either contact your
+                                                                                  1 400       1 850       900        1.0/1.6/1.75        1 900            2 225             2 460            1 200              450                     250                        – / +400
+  consultant directly or complete the form on
+                                                                                  1 400       1 850       1 000      1.0/1.6/1.75        1 900            2 225             2 460            1 300              450                     150                        – / +400
+  our website.
+                                                                                  1 400       1 850       1 100      1.0/1.6/1.75        1 900            2 225             2 460            1 400              470                      30                           –/–
+
+                                                              All dimensions are in mm unless otherwise stated. Shaft dimensions include +/- 25 mm horizontal tolerance over total shaft height. All information is for project planning purposes only. Subject to change without notice.
+8 KONE MONOSPACE® 4 DX PRO / 500 DX
+
+
+
+
+Configuration                                                   Persons /          Car         Car        Door                           Shaft
+                                                                                                                                                            Shaft depth [WD]
+                                                                                                                                                                                          Door raw        Wall projection      Wall projection side
+                                                                                                                                                                                                                                                             Headroom height
+                                                                                                                                                                                                                                                          deviating from p. 2 [SH]
+                                                                Rated load        width      depth        width      Speed [m/s]         width                                             opening         motor side -        opposite to motor -
+and dimensions
+                                                                                                                                                         Single           Through-                                                                            With / Without
+                                                                   [kg]           [BB]        [DD]         [LL]                          [WW]                                             width [LR]     frame door [FW]        frame door [FW1]
+                                                                                                                                                      entrance car        type car                                                                       counterweight safety gear
+
+                                                              8/630               1 100       1 400       800         1.0/1.6/1.75       1 740            1 690             1 810            1 100              325                     325                           –/–
+MonoSpace® 4 DX Pro / 500 DX                                  8/630               1 100       1 400       900        1.0/1.6/1.75        1 940            1 690             1 810            1 200              375                     375                      +400 / +400
+KES800* Centre opening doors                                                      1 100       1 400       1 000      1.0/1.6/1.75        2 140            1 690             1 810            1 300              425                     425                      +400 / +400
+* Not available with front doors                              10/800              1 350       1 400       800        1.0/1.6/1.75        1 840            1 690             1 810            1 100              370                     370                           –/–
+
+                                                              10/800              1 350       1 400       900        1.0/1.6/1.75        1 940            1 690             1 810            1 200              375                     375                           –/–
+
+                                                              12/900              1 400       1 500       800        1.0/1.6/1.75        1 900            1 775             1 910            1 100              390                     410                           –/–
+
+                                                              12/900              1 400       1 500       900        1.0/1.6/1.75        1 940            1 775             1 910            1 200              375                     375                           –/–
+         Single entrance car
+                                                              13/1,000            1 100       2 100       900        1.0/1.6/1.75        1 940            2 375             2 510            1 200              375                     375                      +400 / +400
+
+                                                                                  1 100       2 100       1 000      1.0/1.6/1.75        2 140            2 375             2 510            1 300              425                     425                      +400 / +400
+
+                                                                                  1 300       1 700       900         1.0/1.6/1.75       1 940            1 975             2 110            1 200              375                     375                           –/–
+
+                                                                                  1 300       1 700       1 000      1.0/1.6/1.75        2 140            1 975             2 110            1 300              425                     425                      +400 / +400
+
+                                                                                  1 300       1 700       1 100      1.0/1.6/1.75        2 340            1 975             2 110            1 400              475                     475                      +400 / +400
+
+                                                                                  1 400       1 600       1 000      1.0/1.6/1.75        2 140            1 890             2 010            1 300              425                     425                      +400 / +400
+
+                                                                                  1 400       1 600       1 100      1.0/1.6/1.75        2 340            1 890             2 010            1 400              475                     475                      +400 / +400
+
+                                                                                  1 450       1 550       900        1.0/1.6/1.75        1 940            1 835             1 960            1 200              375                     375                           –/–
+
+                                                                                  1 450       1 550       1 000      1.0/1.6/1.75        2 140            1 835             1 960            1 300              425                     425                           –/–
+
+                                                                                  1 600       1 400       900        1.0/1.6/1.75        2 100            1 690             1 810            1 200              450                     450                           –/–
+
+                                                                                  1 600       1 400       1 000      1.0/1.6/1.75        2 140            1 690             1 810            1 300              425                     425                           –/–
+          Through-type car                                                        1 600       1 400       1 100      1.0/1.6/1.75        2 340            1 690             1 810            1 400              475                     475                      +400 / +400
+
+                                                              15/1,150            1 200       2 100       900        1.0/1.6/1.75        1 940            2 375             2 510            1 200              375                     375                      +400 / +400
+
+                                                                                  1 200       2 100       1 000      1.0/1.6/1.75        2 140            2 375             2 510            1 300              425                     425                      +400 / +400
+
+                                                                                  1 200       2 100       1 100      1.0/1.6/1.75        2 340            2 375             2 510            1 400              475                     475                      +400 / +400
+
+                                                                                  1 400       1 850       900        1.0/1.6/1.75        1 940            2 125             2 260            1 200              375                     375                           –/–
+
+                                                                                  1 400       1 850       1 000      1.0/1.6/1.75        2 140            2 125             2 260            1 300              425                     425                      +400 / +400
+
+                                                                                  1 400       1 850       1 100      1.0/1.6/1.75        2 340            2 125             2 260            1 400              475                     475                      +400 / +400
+
+
+                                                              All dimensions are in mm unless otherwise stated. Shaft dimensions include +/- 25 mm horizontal tolerance over total shaft height. All information is for project planning purposes only. Subject to change without notice.
+
+
+
+
+   Accessibility elevators in compliance with EN81-70:2021.
+
+
+
+  We will be happy to advise you personally
+  on your plans. You can either contact your
+  consultant directly or complete the form on
+  our website.
+9 KONE MONOSPACE® 4 DX CORE & PRO / 300 & 500 DX
+
+
+
+
+Door types and maintenance panel                                                                                                      Wall-mounted                     Door-mounted
+                                                                                                                                      maintenance panel                maintenance panel
+
+
+
+The selection of elevator doors plays                                     Technical specifications
+a crucial role in both performance and                                    Door opening             Side / Centre opening
+aesthetics. We provide door systems
+tailored to various needs and preferences.                                Door height [mm]         2 000, 2 100, 2 200, 2 300
+
+
+This planning guide includes shaft dimensions for the most                Door width [mm]          600, 700, 800, 900, 1 000, 1 100
+common car dimensions with KES 202, KES 602 and KES 800.
+                                                                          Fire resistance range
+If you have specific car dimensions in mind for your project,                                      E120, EW60, EI30, EI60, EI120
+                                                                          EN 81-58
+feel free to contact us.
+                                                                                                   Up to 80 mm for reduced shaft
+                                                                          Door recess
+ Door type         Door duty                                                                       depth (side opening doors only)
+
+KES 100            Up to 200,000 starts per year,                                                  Narrow frame: HH+80
+                                                                          Door opening height
+                                                                                                   Frame: HH+180
+                   suitable for narrow shafts                             [HR] (mm)
+                                                                                                   Front: up to 3 000
+KES 202            Up to 200,000 starts per year
+
+KES 602            Up to 400,000 starts per year
+
+KES 800
+                                                                                                                                      Technical specifications
+                   Up to 800,000 starts per year
+                                                                                                                                       • Placement in the topmost floor. Option: Can be moved up
+                                                                                                                                         to 18 m below the topmost floor
+                                                                                                                                       • Always located on the motor side
+                                                                                                                                       • Minimum 700 mm required for maintenance and 1 200 mm
+                                                                                                                                         in public use areas
+                                                                                                                                       • Door-mounted panel only available for front door and
+                                                                                                                                         frame door with minimum 120 mm width
+                                                                                                                                       • Wall-mounted panel also available on the side wall of
+                                                                                                                                         the shaft
+
+
+
+
+KES 100 with frame width 100 mm       KES 202, 602    KES 800 with              KES 202, 602 and       KES 202, 602 with               Consult your local KONE sales representative.
+                                      and 800 with    window for                800 with frame         front door                      We will be happy to advise you personally. All dimensions are
+                                      narrow frame    firefighter lifts         (120 mm side and                                       in mm unless otherwise stated. All information is for project
+                                      (width 50 mm                              150 mm top)
+                                                                                                                                       planning purposes only. Subject to change without notice.
+                                      all-round)
+10 KONE MONOSPACE® 4 DX CORE & PRO / 300 & 500 DX
+
+
+
+
+Successful planning
+with KONE
+Whether you project involves a new build, conversion,
+modernization or operation, you can be assured of success
+with us as your partners. We not only advise you on finding
+and implementing solutions, but also help you with our expert
+knowledge of standards, safety and sustainability, as well as
+future-proofing.
+
+Planning                            Construction                    Operation
+SUSTAINABLE • FUTURE-PROOF •        SAFETY • TIME • COST            AVAILABILITY • ACCESSIBILITY •
+INDIVIDUAL                          Our certified processes         EXPERTISE
+We can work with you                and quality criteria at every   We can assist with the
+to analyse the building             stage of installation mean      commissioning and operation
+requirements and your needs         you can rest assured of the     of the systems. Our services
+in order to find the best           compliance of your plans. Our   are modular in structure and
+possible solution. We consider      unique installation method      can be used digitally. We
+standards & regulations,            inside the shaft saves time     guarantee availability and
+energy efficiency, technology,      and money and reduces the       safety and can be reached 24
+digitalisation, comfort and         need to coordinate with other   hours a day / 365 days a year.
+your ideas regarding design         tradespeople.
+and equipment.
+
+
+
+
+   KONE Studio
+   Get all the technical data you need in one
+   easy-to-use tool, including downloadable
+   CAD and BIM models, as well as detailed
+   elevator specifications.
+KONE provides innovative and eco-efficient solutions for elevators, escalators,
+automatic building doors and the systems that integrate them with today’s
+intelligent buildings. We support our customers every step of the way: from
+design, manufacturing and installation to maintenance and modernization. KONE
+is a global leader in managing the smooth flow of people and goods throughout
+buildings. This makes us a reliable partner throughout the life cycle of buildings.
+We are fast, flexible, and we have a well-deserved reputation as a technology
+leader, with such innovations as KONE 24/7 Connected Services and KONE
+UltraRope®. KONE employs over 63,000 dedicated experts to serve you globally
+and locally.
+
+
+
+
+KONE Corporation
+
+Corporate offices
+Keilasatama 3
+P.O. Box 7
+Espoo, 02150
+Finland
+
+Tel.: +358 (0)204 75 1
+Fax: +358 (0)204 75 4496
+
+Business Identity Code: 1927400-1
+
+
+
+
+This publication is for general informational purposes only and we reserve the right at any time to alter the product design and specifications. No
+statement this publication contains shall be construed as a warranty or condition, express or implied, as to any product, its fitness for any particular
+purpose, merchantability, quality or representation of the terms of any purchase agreement. Minor differences between printed and actual colors may
+exist. KONE MonoSpace® DX, KONE EcoDisc® and People Flow® are registered trademarks of KONE Corporation. Copyright © 2024 KONE Corporation.
+
+www.kone.com
+

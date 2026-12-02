@@ -1,0 +1,42 @@
+{
+  "seed": 20260916,
+  "weight_step": 0.005,
+  "bootstrap": 10000,
+  "queue_development_scenarios": 352,
+  "queue_validation_scenarios": 88,
+  "queue_test_scenarios": 220,
+  "queue_test_origin_counts": {
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20,
+    "6": 20,
+    "7": 20,
+    "8": 20,
+    "9": 20,
+    "10": 20,
+    "11": 20
+  },
+  "queue_split_hash_overlap": {
+    "development_validation": 0,
+    "development_test": 0,
+    "validation_test": 0
+  },
+  "station_development_groups": 31,
+  "station_test_groups": 7,
+  "station_test_group_ids": [
+    5,
+    11,
+    13,
+    17,
+    23,
+    35,
+    37
+  ],
+  "station_group_overlap": 0,
+  "queue_flat_min": 0.53,
+  "queue_flat_max": 0.54,
+  "station_plateau_min": 0.925,
+  "station_plateau_max": 0.995
+}

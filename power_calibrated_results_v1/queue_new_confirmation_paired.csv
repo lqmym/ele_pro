@@ -1,0 +1,5 @@
+method_key,method,delta_time_vs_original,ci_low,ci_high
+recalibrated_linear,Recalibrated linear model,0.0,0.0,0.0
+shared_common_power,Shared common-exponent model,0.0,0.0,0.0
+shared_term_power,Shared term-specific power model,-2.79228855721393,-7.746361940298507,1.9366604477611926
+queue_specific_power,Queue-specific power upper bound,-4.743781094527363,-8.982742537313433,-1.0546641791044786

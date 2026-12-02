@@ -1,0 +1,46 @@
+{
+  "queue": {
+    "two_term_minus_three_term": {
+      "mean_delta": 0.2409090909090909,
+      "ci_low": -3.1763636363636363,
+      "ci_high": 3.7397727272727272
+    },
+    "two_term_minus_access_only": {
+      "mean_delta": -0.035227272727272725,
+      "ci_low": -3.426164772727273,
+      "ci_high": 3.405710227272727
+    },
+    "two_term_minus_occupancy_only": {
+      "mean_delta": -12.652272727272727,
+      "ci_low": -19.102386363636363,
+      "ci_high": -6.286250000000002
+    },
+    "two_term_minus_learning": {
+      "mean_delta": 5.322727272727272,
+      "ci_low": 0.7511363636363636,
+      "ci_high": 10.194403409090906
+    }
+  },
+  "station": {
+    "two_term_minus_three_term": {
+      "mean_delta": -0.06538482530568422,
+      "ci_low": -0.1454117917158773,
+      "ci_high": 0.006501218043348284
+    },
+    "two_term_minus_access_only": {
+      "mean_delta": 0.19764204397552776,
+      "ci_low": 0.04215887239198975,
+      "ci_high": 0.35306752504441863
+    },
+    "two_term_minus_social_only": {
+      "mean_delta": 0.04507898377430942,
+      "ci_low": -0.058624996501944436,
+      "ci_high": 0.15986048537623473
+    },
+    "two_term_minus_learning_ltr": {
+      "mean_delta": -0.06852003460310148,
+      "ci_low": -0.11833884392449272,
+      "ci_high": -0.02183199167373616
+    }
+  }
+}

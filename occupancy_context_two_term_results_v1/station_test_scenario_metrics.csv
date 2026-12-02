@@ -1,0 +1,85 @@
+scenario_id,geometry_group,grid_size,ndcg_at_3,choice_regret,top1_accuracy,weighted_pairwise_accuracy,method_key,method
+Q3,5,2x2,0.9260385882453311,0.17647058823529416,0.5,0.5,new_two_term,New occupancy + context two-term model
+Q5,17,3x2,0.8641961453854926,0.0,1.0,0.7765957446808511,new_two_term,New occupancy + context two-term model
+Q6,11,2x3,1.0,0.0,1.0,1.0,new_two_term,New occupancy + context two-term model
+Q13,35,3x3,0.9065978384002052,0.007352941176470618,0.5,0.7986111111111113,new_two_term,New occupancy + context two-term model
+Q14,37,3x3,0.8175370081354532,0.2205882352941178,0.0,0.8740601503759399,new_two_term,New occupancy + context two-term model
+Q23,13,2x3,0.820275991122057,0.3088235294117648,0.0,0.673076923076923,new_two_term,New occupancy + context two-term model
+Q24,23,3x3,0.7468494796100126,0.0,1.0,0.7659574468085107,new_two_term,New occupancy + context two-term model
+Q41,5,2x2,0.935966259871646,0.15116279069767447,0.5,0.5,new_two_term,New occupancy + context two-term model
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,new_two_term,New occupancy + context two-term model
+Q44,11,2x3,1.0,0.0,1.0,1.0,new_two_term,New occupancy + context two-term model
+Q51,35,3x3,0.6954217238288751,0.11627906976744196,0.5,0.6754385964912281,new_two_term,New occupancy + context two-term model
+Q52,37,3x3,0.7757206519477732,0.3333333333333335,0.0,0.8868421052631575,new_two_term,New occupancy + context two-term model
+Q61,13,2x3,0.7887370283676474,0.302325581395349,0.0,0.6558441558441558,new_two_term,New occupancy + context two-term model
+Q62,23,3x3,0.9775905656371832,0.0,1.0,0.9514563106796116,new_two_term,New occupancy + context two-term model
+Q3,5,2x2,0.9260385882453311,0.17647058823529416,0.5,0.5,occupancy_only,Ablation: occupancy pressure only
+Q5,17,3x2,0.8641961453854926,0.0,1.0,0.7340425531914895,occupancy_only,Ablation: occupancy pressure only
+Q6,11,2x3,1.0,0.0,1.0,0.986842105263158,occupancy_only,Ablation: occupancy pressure only
+Q13,35,3x3,0.9065978384002052,0.007352941176470618,0.5,0.7708333333333335,occupancy_only,Ablation: occupancy pressure only
+Q14,37,3x3,0.4618386337222552,0.2205882352941178,0.0,0.6616541353383457,occupancy_only,Ablation: occupancy pressure only
+Q23,13,2x3,0.6769249224307871,0.3088235294117648,0.0,0.48076923076923067,occupancy_only,Ablation: occupancy pressure only
+Q24,23,3x3,0.8144524114614601,0.0,1.0,0.7686170212765958,occupancy_only,Ablation: occupancy pressure only
+Q41,5,2x2,0.935966259871646,0.15116279069767447,0.5,0.5,occupancy_only,Ablation: occupancy pressure only
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,occupancy_only,Ablation: occupancy pressure only
+Q44,11,2x3,1.0,0.0,1.0,1.0,occupancy_only,Ablation: occupancy pressure only
+Q51,35,3x3,0.6954217238288751,0.11627906976744196,0.5,0.6403508771929823,occupancy_only,Ablation: occupancy pressure only
+Q52,37,3x3,0.3632210942988883,0.3333333333333335,0.0,0.6605263157894734,occupancy_only,Ablation: occupancy pressure only
+Q61,13,2x3,0.685145541726439,0.302325581395349,0.0,0.5324675324675324,occupancy_only,Ablation: occupancy pressure only
+Q62,23,3x3,0.9775905656371832,0.0,1.0,0.9611650485436892,occupancy_only,Ablation: occupancy pressure only
+Q3,5,2x2,0.9260385882453311,0.17647058823529416,0.5,0.5,context_only,Ablation: context conflict only
+Q5,17,3x2,0.7274356941886749,0.12745098039215694,0.3333333333333333,0.5585106382978724,context_only,Ablation: context conflict only
+Q6,11,2x3,0.8881363718633942,0.1421568627450981,0.3333333333333333,0.8114035087719299,context_only,Ablation: context conflict only
+Q13,35,3x3,0.796875,0.06250000000000003,0.25,0.8495370370370372,context_only,Ablation: context conflict only
+Q14,37,3x3,0.8420674047077293,0.18627450980392168,0.3333333333333333,0.8853383458646616,context_only,Ablation: context conflict only
+Q23,13,2x3,0.8392892501116497,0.19117647058823534,0.5,0.7692307692307693,context_only,Ablation: context conflict only
+Q24,23,3x3,0.7660297167977375,0.2132352941176471,0.5,0.7606382978723405,context_only,Ablation: context conflict only
+Q41,5,2x2,0.935966259871646,0.15116279069767447,0.5,0.5,context_only,Ablation: context conflict only
+Q43,17,3x2,0.6295996810558412,0.2170542635658915,0.3333333333333333,0.5060975609756099,context_only,Ablation: context conflict only
+Q44,11,2x3,0.7778592612027586,0.27131782945736443,0.3333333333333333,0.7277777777777777,context_only,Ablation: context conflict only
+Q51,35,3x3,0.6901213718930063,0.13953488372093034,0.25,0.780701754385965,context_only,Ablation: context conflict only
+Q52,37,3x3,0.854967636803701,0.21428571428571436,0.3333333333333333,0.9052631578947367,context_only,Ablation: context conflict only
+Q61,13,2x3,0.7525797195899749,0.26744186046511637,0.5,0.6428571428571429,context_only,Ablation: context conflict only
+Q62,23,3x3,0.8530581173732942,0.22093023255813965,0.5,0.8543689320388349,context_only,Ablation: context conflict only
+Q3,5,2x2,0.9260385882453311,0.17647058823529416,0.5,0.5,equal_two_term,Reference: equal two-term weights
+Q5,17,3x2,0.8046548496007818,0.0,1.0,0.7234042553191491,equal_two_term,Reference: equal two-term weights
+Q6,11,2x3,1.0,0.0,1.0,1.0,equal_two_term,Reference: equal two-term weights
+Q13,35,3x3,0.9212627985884164,0.007352941176470618,0.5,0.9189814814814816,equal_two_term,Reference: equal two-term weights
+Q14,37,3x3,0.8175370081354532,0.2205882352941178,0.0,0.8778195488721805,equal_two_term,Reference: equal two-term weights
+Q23,13,2x3,0.8963290270804282,0.19117647058823534,0.5,0.8269230769230769,equal_two_term,Reference: equal two-term weights
+Q24,23,3x3,0.881798787327892,0.0,1.0,0.824468085106383,equal_two_term,Reference: equal two-term weights
+Q41,5,2x2,0.935966259871646,0.15116279069767447,0.5,0.5,equal_two_term,Reference: equal two-term weights
+Q43,17,3x2,0.7723259123125191,0.0,1.0,0.7560975609756098,equal_two_term,Reference: equal two-term weights
+Q44,11,2x3,0.9516868348808808,0.0,1.0,0.9666666666666666,equal_two_term,Reference: equal two-term weights
+Q51,35,3x3,0.7359041336042534,0.11627906976744196,0.5,0.804093567251462,equal_two_term,Reference: equal two-term weights
+Q52,37,3x3,0.7757206519477732,0.3333333333333335,0.0,0.8815789473684208,equal_two_term,Reference: equal two-term weights
+Q61,13,2x3,0.8104314136342508,0.26744186046511637,0.5,0.6948051948051948,equal_two_term,Reference: equal two-term weights
+Q62,23,3x3,0.9775905656371832,0.0,1.0,0.9514563106796116,equal_two_term,Reference: equal two-term weights
+Q3,5,2x2,1.0,0.0,1.0,1.0,old_three_term,Previous unified three-term formula
+Q5,17,3x2,0.8046548496007818,0.0,1.0,0.7234042553191491,old_three_term,Previous unified three-term formula
+Q6,11,2x3,0.9244871899007471,0.13235294117647067,0.0,0.9210526315789475,old_three_term,Previous unified three-term formula
+Q13,35,3x3,1.0,0.0,1.0,0.9861111111111112,old_three_term,Previous unified three-term formula
+Q14,37,3x3,0.9395156654734899,0.0,1.0,0.9473684210526315,old_three_term,Previous unified three-term formula
+Q23,13,2x3,1.0,0.0,1.0,1.0,old_three_term,Previous unified three-term formula
+Q24,23,3x3,1.0,0.0,1.0,0.9680851063829788,old_three_term,Previous unified three-term formula
+Q41,5,2x2,1.0,0.0,1.0,1.0,old_three_term,Previous unified three-term formula
+Q43,17,3x2,0.7723259123125191,0.0,1.0,0.7560975609756098,old_three_term,Previous unified three-term formula
+Q44,11,2x3,0.7733773173183194,0.3488372093023257,0.0,0.7999999999999998,old_three_term,Previous unified three-term formula
+Q51,35,3x3,0.782647098171288,0.2325581395348839,0.0,0.8713450292397662,old_three_term,Previous unified three-term formula
+Q52,37,3x3,0.885801294527852,0.0,1.0,0.931578947368421,old_three_term,Previous unified three-term formula
+Q61,13,2x3,0.971074152977862,0.0,1.0,0.974025974025974,old_three_term,Previous unified three-term formula
+Q62,23,3x3,0.9598315090734649,0.0,1.0,0.9320388349514565,old_three_term,Previous unified three-term formula
+Q3,5,2x2,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q5,17,3x2,0.8641961453854924,0.0,1.0,0.7765957446808511,learning_ltr,Pairwise learning-to-rank
+Q6,11,2x3,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q13,35,3x3,0.9120102388707332,0.0,1.0,0.9583333333333336,learning_ltr,Pairwise learning-to-rank
+Q14,37,3x3,0.8660621905074072,0.2205882352941178,0.0,0.9097744360902256,learning_ltr,Pairwise learning-to-rank
+Q23,13,2x3,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q24,23,3x3,0.945917654518842,0.0,1.0,0.9148936170212768,learning_ltr,Pairwise learning-to-rank
+Q41,5,2x2,1.0,0.0,1.0,1.0,learning_ltr,Pairwise learning-to-rank
+Q43,17,3x2,0.9598279372278504,0.0,1.0,0.8902439024390244,learning_ltr,Pairwise learning-to-rank
+Q44,11,2x3,0.9516868348808808,0.0,1.0,0.9666666666666666,learning_ltr,Pairwise learning-to-rank
+Q51,35,3x3,0.6207174590697745,0.2325581395348838,0.0,0.8245614035087718,learning_ltr,Pairwise learning-to-rank
+Q52,37,3x3,0.7885247404441398,0.3333333333333335,0.0,0.8842105263157891,learning_ltr,Pairwise learning-to-rank
+Q61,13,2x3,0.971074152977862,0.0,1.0,0.974025974025974,learning_ltr,Pairwise learning-to-rank
+Q62,23,3x3,0.9775905656371832,0.0,1.0,0.9514563106796116,learning_ltr,Pairwise learning-to-rank

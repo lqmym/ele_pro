@@ -1,0 +1,28 @@
+method_key,method,parameters,selection_mean_trip_time,selection_mean_regret,selection_oracle_choice_accuracy,candidate_mae,selected
+ridge,Linear trip-time predictor (Ridge),"{""alpha"": 0.01}",73.67638888888887,12.579166666666667,0.6833333333333333,26.356732882028236,True
+ridge,Linear trip-time predictor (Ridge),"{""alpha"": 0.1}",73.67638888888887,12.579166666666667,0.6833333333333333,26.35735922769296,False
+ridge,Linear trip-time predictor (Ridge),"{""alpha"": 1.0}",74.02777777777776,12.930555555555555,0.6555555555555556,26.36823365423891,False
+ridge,Linear trip-time predictor (Ridge),"{""alpha"": 10.0}",74.30555555555553,13.208333333333334,0.65,26.525718173434694,False
+ridge,Linear trip-time predictor (Ridge),"{""alpha"": 100.0}",77.11111111111109,16.01388888888889,0.6611111111111111,27.78733938803657,False
+random_forest,Random Forest trip-time predictor,"{""max_depth"": 4, ""min_samples_leaf"": 3}",71.84999999999998,10.752777777777778,0.75,25.285339994098763,False
+random_forest,Random Forest trip-time predictor,"{""max_depth"": 4, ""min_samples_leaf"": 8}",71.73055555555554,10.633333333333333,0.7555555555555555,25.377969028390037,False
+random_forest,Random Forest trip-time predictor,"{""max_depth"": 8, ""min_samples_leaf"": 3}",71.74305555555553,10.645833333333334,0.6611111111111111,25.13202099068829,False
+random_forest,Random Forest trip-time predictor,"{""max_depth"": 8, ""min_samples_leaf"": 8}",72.4347222222222,11.3375,0.7166666666666667,24.91704330418512,False
+random_forest,Random Forest trip-time predictor,"{""max_depth"": null, ""min_samples_leaf"": 3}",71.65138888888887,10.554166666666667,0.6666666666666666,25.21063766119593,True
+random_forest,Random Forest trip-time predictor,"{""max_depth"": null, ""min_samples_leaf"": 8}",72.3361111111111,11.238888888888889,0.7277777777777777,24.91533961683099,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 0.0, ""learning_rate"": 0.03, ""max_leaf_nodes"": 7}",73.16249999999998,12.065277777777778,0.6666666666666666,26.123149552139537,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 1.0, ""learning_rate"": 0.03, ""max_leaf_nodes"": 7}",73.22499999999998,12.127777777777778,0.6666666666666666,26.092366480374732,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 0.0, ""learning_rate"": 0.03, ""max_leaf_nodes"": 15}",72.36249999999998,11.265277777777778,0.6666666666666666,26.894733329113254,True
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 1.0, ""learning_rate"": 0.03, ""max_leaf_nodes"": 15}",72.46805555555554,11.370833333333334,0.6666666666666666,26.824936904572915,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 0.0, ""learning_rate"": 0.08, ""max_leaf_nodes"": 7}",73.59583333333332,12.498611111111112,0.6611111111111111,27.14910718422932,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 1.0, ""learning_rate"": 0.08, ""max_leaf_nodes"": 7}",73.97638888888886,12.879166666666666,0.6666666666666666,26.90576752150402,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 0.0, ""learning_rate"": 0.08, ""max_leaf_nodes"": 15}",73.60138888888886,12.504166666666666,0.6222222222222222,27.68919403385043,False
+hist_gradient_boosting,Gradient-boosted tree predictor,"{""l2_regularization"": 1.0, ""learning_rate"": 0.08, ""max_leaf_nodes"": 15}",72.92777777777776,11.830555555555556,0.6388888888888888,28.04460842605513,False
+mlp,MLP candidate predictor,"{""alpha"": 0.001, ""hidden_layer_sizes"": [16]}",76.52499999999998,15.427777777777777,0.5944444444444444,27.93911871176157,False
+mlp,MLP candidate predictor,"{""alpha"": 0.01, ""hidden_layer_sizes"": [16]}",74.56944444444443,13.472222222222221,0.6055555555555555,26.67551099285647,False
+mlp,MLP candidate predictor,"{""alpha"": 0.001, ""hidden_layer_sizes"": [32, 16]}",75.38472222222221,14.2875,0.5722222222222222,26.773858320407317,False
+mlp,MLP candidate predictor,"{""alpha"": 0.01, ""hidden_layer_sizes"": [32, 16]}",73.72083333333332,12.623611111111112,0.6111111111111112,26.821496746661236,True
+pairwise_ltr,Pairwise linear learning-to-rank,"{""C"": 0.01}",76.48749999999998,15.390277777777778,0.6611111111111111,,False
+pairwise_ltr,Pairwise linear learning-to-rank,"{""C"": 0.1}",74.53888888888886,13.441666666666666,0.7222222222222222,,False
+pairwise_ltr,Pairwise linear learning-to-rank,"{""C"": 1.0}",74.30694444444443,13.209722222222222,0.7333333333333333,,False
+pairwise_ltr,Pairwise linear learning-to-rank,"{""C"": 10.0}",74.28333333333332,13.186111111111112,0.7277777777777777,,True

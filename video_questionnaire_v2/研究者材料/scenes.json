@@ -1,0 +1,170 @@
+[
+  {
+    "id": "Q01",
+    "stage": "Q",
+    "title": "大厅候梯",
+    "current_floor": 6,
+    "target_floor": 10,
+    "floors": [
+      2,
+      5,
+      9
+    ],
+    "directions": [
+      1,
+      1,
+      -1
+    ],
+    "counts": [
+      1,
+      4,
+      2
+    ]
+  },
+  {
+    "id": "Q02",
+    "stage": "Q",
+    "title": "大厅候梯",
+    "current_floor": 6,
+    "target_floor": 2,
+    "floors": [
+      7,
+      10,
+      4
+    ],
+    "directions": [
+      -1,
+      -1,
+      1
+    ],
+    "counts": [
+      4,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Q03",
+    "stage": "Q",
+    "title": "大厅候梯",
+    "current_floor": 3,
+    "target_floor": 9,
+    "floors": [
+      2,
+      7,
+      1
+    ],
+    "directions": [
+      1,
+      -1,
+      1
+    ],
+    "counts": [
+      3,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "Q04",
+    "stage": "Q",
+    "title": "大厅候梯",
+    "current_floor": 10,
+    "target_floor": 4,
+    "floors": [
+      6,
+      11,
+      9
+    ],
+    "directions": [
+      1,
+      -1,
+      -1
+    ],
+    "counts": [
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "P01",
+    "stage": "P",
+    "title": "轿厢站位",
+    "occupied": [
+      3
+    ],
+    "flow": false
+  },
+  {
+    "id": "P02",
+    "stage": "P",
+    "title": "轿厢站位",
+    "occupied": [
+      1
+    ],
+    "flow": false
+  },
+  {
+    "id": "P03",
+    "stage": "P",
+    "title": "轿厢站位",
+    "occupied": [
+      9,
+      4
+    ],
+    "flow": true,
+    "flow_goal": [
+      1.5,
+      2.65
+    ]
+  },
+  {
+    "id": "P04",
+    "stage": "P",
+    "title": "轿厢站位",
+    "occupied": [
+      3,
+      8,
+      4
+    ],
+    "flow": true,
+    "flow_goal": [
+      1.5,
+      1.5
+    ]
+  },
+  {
+    "id": "Q00",
+    "stage": "Q",
+    "title": "大厅练习",
+    "current_floor": 6,
+    "target_floor": 11,
+    "floors": [
+      4,
+      8,
+      10
+    ],
+    "directions": [
+      1,
+      -1,
+      -1
+    ],
+    "counts": [
+      2,
+      1,
+      2
+    ],
+    "practice_choice": 1
+  },
+  {
+    "id": "P00",
+    "stage": "P",
+    "title": "站位练习",
+    "occupied": [
+      9
+    ],
+    "flow": false,
+    "practice_choice": 4
+  }
+]

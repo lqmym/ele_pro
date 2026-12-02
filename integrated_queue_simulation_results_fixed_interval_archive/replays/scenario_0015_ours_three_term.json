@@ -1,0 +1,99 @@
+{
+  "scenario_id": 15,
+  "scenario_hash": "2d755eb959aa1c4c",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: three-term formula",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_interval": 45.0,
+  "simulation_end_time": 403.5,
+  "robots": [
+    {
+      "robot_id": "S0015_R01",
+      "release_time": 0.0,
+      "destination": -1,
+      "chosen_elevator": 1,
+      "board_time": 187.5,
+      "exit_time": 222.5,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0015_R02",
+      "release_time": 45.0,
+      "destination": 9,
+      "chosen_elevator": 2,
+      "board_time": 162.0,
+      "exit_time": 177.5,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0015_R03",
+      "release_time": 90.0,
+      "destination": 10,
+      "chosen_elevator": 1,
+      "board_time": 249.5,
+      "exit_time": 275.5,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0015_R04",
+      "release_time": 135.0,
+      "destination": 12,
+      "chosen_elevator": 2,
+      "board_time": 290.0,
+      "exit_time": 325.0,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0015_R05",
+      "release_time": 180.0,
+      "destination": 1,
+      "chosen_elevator": 1,
+      "board_time": 187.5,
+      "exit_time": 216.0,
+      "station_position": 1
+    },
+    {
+      "robot_id": "S0015_R06",
+      "release_time": 225.0,
+      "destination": 9,
+      "chosen_elevator": 1,
+      "board_time": 377.5,
+      "exit_time": 397.0,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0015_R07",
+      "release_time": 270.0,
+      "destination": 10,
+      "chosen_elevator": 2,
+      "board_time": 290.0,
+      "exit_time": 312.0,
+      "station_position": 2
+    },
+    {
+      "robot_id": "S0015_R08",
+      "release_time": 315.0,
+      "destination": 10,
+      "chosen_elevator": 1,
+      "board_time": 377.5,
+      "exit_time": 403.5,
+      "station_position": 2
+    }
+  ],
+  "video": "scenario_0015_ours_three_term.mp4",
+  "snapshot": "scenario_0015_ours_three_term_snapshot.png"
+}

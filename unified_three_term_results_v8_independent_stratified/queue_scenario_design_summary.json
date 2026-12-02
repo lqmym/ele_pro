@@ -1,0 +1,83 @@
+{
+  "development": {
+    "scenario_count": 180,
+    "unique_seed_count": 180,
+    "unique_content_hash_count": 180,
+    "load_counts": {
+      "high": 60,
+      "low": 60,
+      "medium": 60
+    },
+    "traffic_counts": {
+      "balanced": 60,
+      "down_peak": 60,
+      "up_peak": 60
+    },
+    "first_robot_direction_counts": {
+      "-1": 90,
+      "1": 90
+    },
+    "direction_pattern_counts": {
+      "CCC": 22,
+      "CCX": 23,
+      "CXC": 22,
+      "CXX": 23,
+      "XCC": 22,
+      "XCX": 23,
+      "XXC": 22,
+      "XXX": 23
+    },
+    "phase_pattern_counts": {
+      "IIM": 26,
+      "IMI": 26,
+      "IMM": 25,
+      "MII": 26,
+      "MIM": 26,
+      "MMI": 26,
+      "MMM": 25
+    },
+    "mean_initial_arrival_diagnostic_spread": 22.03573190059852,
+    "median_initial_arrival_diagnostic_spread": 25.013054453614533
+  },
+  "test": {
+    "scenario_count": 201,
+    "unique_seed_count": 201,
+    "unique_content_hash_count": 201,
+    "load_counts": {
+      "high": 67,
+      "low": 67,
+      "medium": 67
+    },
+    "traffic_counts": {
+      "balanced": 67,
+      "down_peak": 67,
+      "up_peak": 67
+    },
+    "first_robot_direction_counts": {
+      "-1": 101,
+      "1": 100
+    },
+    "direction_pattern_counts": {
+      "CCC": 25,
+      "CCX": 25,
+      "CXC": 25,
+      "CXX": 25,
+      "XCC": 25,
+      "XCX": 25,
+      "XXC": 25,
+      "XXX": 26
+    },
+    "phase_pattern_counts": {
+      "IIM": 29,
+      "IMI": 29,
+      "IMM": 28,
+      "MII": 29,
+      "MIM": 29,
+      "MMI": 29,
+      "MMM": 28
+    },
+    "mean_initial_arrival_diagnostic_spread": 23.111599912101266,
+    "median_initial_arrival_diagnostic_spread": 26.044607974960336
+  },
+  "development_test_content_hash_overlap": 0
+}

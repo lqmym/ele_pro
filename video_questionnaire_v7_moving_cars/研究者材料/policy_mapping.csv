@@ -1,0 +1,25 @@
+﻿scene_id,stage,version,policy,policy_name,chosen_candidate
+Q01,Q,A,heuristic,Shortest queue,1
+Q01,Q,B,learning,LambdaMART,3
+Q01,Q,C,ours,Ours,2
+Q02,Q,A,heuristic,Shortest queue,1
+Q02,Q,B,ours,Ours,3
+Q02,Q,C,learning,LambdaMART,2
+Q03,Q,A,ours,Ours,2
+Q03,Q,B,heuristic,Shortest queue,1
+Q03,Q,C,learning,LambdaMART,3
+Q04,Q,A,learning,LambdaMART,1
+Q04,Q,B,ours,Ours,2
+Q04,Q,C,heuristic,Shortest queue,3
+P01,P,A,learning,Linear LTR,9
+P01,P,B,heuristic,Nearest button,3
+P01,P,C,ours,Ours,3
+P02,P,A,heuristic,Nearest button,2
+P02,P,B,learning,Linear LTR,9
+P02,P,C,ours,Ours,1
+P03,P,A,learning,Linear LTR,6
+P03,P,B,ours,Ours,9
+P03,P,C,heuristic,Nearest button,2
+P04,P,A,learning,Linear LTR,1
+P04,P,B,heuristic,Nearest button,2
+P04,P,C,ours,Ours,2

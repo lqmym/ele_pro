@@ -1,0 +1,9 @@
+method_key,method,mean_total_trip_time,p95_total_trip_time,mean_oracle_regret,oracle_choice_accuracy,test_scenarios
+oracle,Full-information one-step oracle,64.79431818181817,135.175,0.0,1.0,220
+learning_observable,Random Forest (full observable; validation-selected),83.78749999999998,210.13749999999993,18.993181818181817,0.5772727272727273,220
+current_three_term,Current three-term formula,88.86931818181819,214.83749999999995,24.075,0.5681818181818182,220
+two_term_tuned,Unified two-term ($\rho_D=1.4$),89.11022727272726,208.2,24.31590909090909,0.5590909090909091,220
+access_only,Ablation: access term only,89.14545454545453,209.4874999999999,24.351136363636364,0.5772727272727273,220
+two_term_rho_1,Unified two-term ($\rho_D=1$),90.18181818181816,208.2,25.3875,0.5545454545454546,220
+occupancy_only,Ablation: occupancy term only,101.76250000000002,196.4124999999999,36.96818181818182,0.37727272727272726,220
+random,Random choice (50-seed mean),103.96077272727274,177.50099999999998,39.16645454545454,,220

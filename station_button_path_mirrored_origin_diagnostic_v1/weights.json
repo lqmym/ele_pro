@@ -1,0 +1,17 @@
+{
+  "outer_fold_counts": {
+    "(0.1, 0.8, 0.1)": 24,
+    "(0.1, 0.75, 0.15)": 12,
+    "(0.15, 0.75, 0.1)": 7,
+    "(0.1, 0.55, 0.35)": 6,
+    "(0.15, 0.65, 0.2)": 1
+  },
+  "all_data_deployment_weights": [
+    0.1,
+    0.8,
+    0.1
+  ],
+  "all_data_weights_not_used_for_out_of_fold_predictions": true,
+  "eta_P": 1,
+  "grid_step": 0.05
+}

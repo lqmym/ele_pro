@@ -1,0 +1,9 @@
+training_fraction,comparison,metric,mean_delta,std_delta,ci_low,ci_high,repeats
+0.1,ours_three_term_favorable_vs_rf_observable,mean_total_trip_time,-0.005555555555558556,8.325767255711703,-5.961450659580515,5.950339548469398,10
+0.1,ours_three_term_favorable_vs_rf_terms,mean_total_trip_time,-0.8351851851851819,7.462037234909011,-6.173205053919479,4.502834683549115,10
+0.2,ours_three_term_favorable_vs_rf_observable,mean_total_trip_time,-1.1999999999999986,11.293784042304349,-9.279086409403325,6.879086409403327,10
+0.2,ours_three_term_favorable_vs_rf_terms,mean_total_trip_time,0.12962962962963331,8.90970534940406,-6.243989622387817,6.5032488816470835,10
+0.5,ours_three_term_favorable_vs_rf_observable,mean_total_trip_time,-4.6203703703703685,8.237098654179345,-10.512835777944826,1.272095037204088,10
+0.5,ours_three_term_favorable_vs_rf_terms,mean_total_trip_time,-1.976851851851849,7.251720714607278,-7.164420345344865,3.210716641641168,10
+1.0,ours_three_term_favorable_vs_rf_observable,mean_total_trip_time,-7.321296296296296,4.888378453369628,-10.81823158199886,-3.8243610105937322,10
+1.0,ours_three_term_favorable_vs_rf_terms,mean_total_trip_time,-3.924074074074073,6.968097988315039,-8.908751091618695,1.060602943470549,10

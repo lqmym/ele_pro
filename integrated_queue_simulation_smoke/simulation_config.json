@@ -1,0 +1,22 @@
+{
+  "floors": 12,
+  "elevator_count": 3,
+  "elevator_capacity": 8,
+  "floor_travel_time": 2.5,
+  "door_dwell_time": 4.0,
+  "time_step": 0.25,
+  "max_time": 300.0,
+  "robot_speed": 1.0,
+  "robot_start_y": -6.0,
+  "queue_spacing": 0.8,
+  "safe_distance": 1.0,
+  "future_arrival_horizon": 120.0,
+  "future_arrival_rate": 0.12,
+  "cabin_rows": 3,
+  "cabin_cols": 3,
+  "formula_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

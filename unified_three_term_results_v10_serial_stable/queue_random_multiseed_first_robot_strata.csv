@@ -1,0 +1,4 @@
+stratum,scenarios,random_mean_total_trip_time,ours_mean_total_trip_time,random_minus_ours
+all_compatible,25,61.86150000000001,61.97,-0.10849999999999937
+mixed_compatibility,150,103.35908333333333,73.78833333333333,29.57075
+none_compatible,26,130.26201923076923,124.12115384615385,6.140865384615381

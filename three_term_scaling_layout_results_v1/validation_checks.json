@@ -1,0 +1,95 @@
+{
+  "seed": 20260916,
+  "elevator_counts": [
+    2,
+    3,
+    4
+  ],
+  "door_spacings": [
+    2.0,
+    2.5,
+    3.0
+  ],
+  "origin_floors": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "building_floor_levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "test_per_stratum": 4,
+  "queue_development_scenarios": 720,
+  "queue_validation_scenarios": 360,
+  "queue_test_scenarios": 360,
+  "queue_development_unique": 720,
+  "queue_validation_unique": 360,
+  "queue_test_unique": 360,
+  "development_validation_overlap": 0,
+  "development_test_overlap": 0,
+  "validation_test_overlap": 0,
+  "queue_candidate_count_valid": true,
+  "test_load_counts": {
+    "high": 69,
+    "low": 136,
+    "medium": 155
+  },
+  "test_traffic_counts": {
+    "balanced": 180,
+    "down_peak": 90,
+    "up_peak": 90
+  },
+  "test_robot_direction_counts": {
+    "-1": 180,
+    "1": 180
+  },
+  "test_compatible_elevator_count": {
+    "0": 48,
+    "1": 133,
+    "2": 126,
+    "3": 48,
+    "4": 5
+  },
+  "test_moving_elevator_count": {
+    "1": 166,
+    "2": 140,
+    "3": 49,
+    "4": 5
+  },
+  "test_direction_pattern_coverage": {
+    "2": 4,
+    "3": 8,
+    "4": 16
+  },
+  "test_phase_pattern_coverage": {
+    "2": 3,
+    "3": 7,
+    "4": 15
+  },
+  "station_scenarios": 76,
+  "station_geometry_groups": 38,
+  "station_grid_sizes": [
+    "2x2",
+    "2x3",
+    "3x2",
+    "3x3"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "records": 60,
+  "min_body_chars": 277,
+  "max_body_chars": 345,
+  "total_body_chars": 18516,
+  "missing_dates": 60,
+  "sources_exist": true,
+  "docx_explicit_page_breaks": 59,
+  "pdf_pages": 60,
+  "pdf_has_one_record_per_page": true,
+  "pdf_has_one_date_field_per_page": true,
+  "docx_reopens": true,
+  "pdf_all_sections_present": true,
+  "docx_render_note": "Word设置59个显式分页；环境缺少Writer转换器，未做Word渲染核验；PDF已逐页文字核查。"
+}

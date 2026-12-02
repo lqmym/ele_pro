@@ -1,0 +1,5 @@
+held_out_grid,train_grids,weight_accessibility,weight_social,weight_future_flow,source_validation_ndcg_at_3,source_validation_popularity_regret,test_scenarios,test_geometry_groups
+2x2,"2x3, 3x2, 3x3",0.15,0.6,0.25,0.885861655956,0.060069648014,12,6
+2x3,"2x2, 3x2, 3x3",0.25,0.35,0.4,0.890273016098,0.053385990055,18,9
+3x2,"2x2, 2x3, 3x3",0.25,0.35,0.4,0.912885628956,0.049674831173,14,7
+3x3,"2x2, 2x3, 3x2",0.15,0.6,0.25,0.939600858678,0.042371751026,32,16

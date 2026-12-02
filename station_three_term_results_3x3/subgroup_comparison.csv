@@ -1,0 +1,43 @@
+category,method,dimension,subgroup,top1_accuracy,top2_hit_rate,mrr,ndcg,mean_spearman,n_scenarios
+Three-term formula,Formula: nested-CV weights,floor_difference,2.0,0.625,0.875,0.78125,0.9518745690891114,0.6596896492926652,16
+Three-term formula,Formula: equal weights,floor_difference,2.0,0.625,0.875,0.78125,0.9451744105479953,0.6487471499860098,16
+Leave-one-term-out ablation,Ablation: without future flow,floor_difference,2.0,0.625,0.8125,0.7708333333333333,0.9344375227928796,0.6079651386265007,16
+ML/neural comparison,kNN: latest 3 terms,floor_difference,2.0,0.5625,0.8125,0.728125,0.939766221314353,0.5636479204164971,16
+ML/neural comparison,Random Forest: latest 3 terms,floor_difference,2.0,0.5625,0.75,0.734375,0.9355059732430753,0.5742668192801959,16
+ML/neural comparison,Extra Trees: latest 3 terms,floor_difference,2.0,0.5625,0.75,0.7291666666666666,0.9318337967670445,0.529931629196878,16
+Single-term baseline,Only social distance,floor_difference,2.0,0.5625,0.6875,0.7135416666666666,0.916588518404762,0.30819883418920746,16
+ML/neural comparison,Ridge: latest 3 terms,floor_difference,2.0,0.5,0.6875,0.6875,0.9153867426140918,0.5869015166526647,16
+ML/neural comparison,Histogram GBDT: latest 3 terms,floor_difference,2.0,0.5,0.6875,0.6875,0.9127849027879543,0.5079528772379889,16
+ML/neural comparison,MLP (32-16): latest 3 terms,floor_difference,2.0,0.5,0.6875,0.68125,0.9070714145128794,0.4420434840642166,16
+Leave-one-term-out ablation,Ablation: without social,floor_difference,2.0,0.5,0.5625,0.6364583333333333,0.8954665746255104,0.4119198159475055,16
+Single-term baseline,Only accessibility,floor_difference,2.0,0.5,0.5625,0.6427083333333333,0.8908363705678706,0.4063456172791092,16
+Leave-one-term-out ablation,Ablation: without accessibility,floor_difference,2.0,0.4375,0.5,0.6114583333333333,0.861501577407811,0.24008624019272312,16
+Single-term baseline,Only future flow,floor_difference,2.0,0.3125,0.4375,0.5010416666666666,0.8055827301300551,-0.06264842345295993,16
+ML/neural comparison,MLP (32-16): latest 3 terms,floor_difference,10.0,0.6875,0.75,0.7797619047619048,0.9335243272476185,0.537115951161513,16
+Three-term formula,Formula: nested-CV weights,floor_difference,10.0,0.6875,0.6875,0.7645833333333334,0.9218286374113631,0.4406146372189241,16
+Three-term formula,Formula: equal weights,floor_difference,10.0,0.625,0.75,0.7541666666666667,0.9323421817284965,0.5045731740986502,16
+ML/neural comparison,Random Forest: latest 3 terms,floor_difference,10.0,0.625,0.75,0.7520833333333333,0.931631232426807,0.5481122806258983,16
+ML/neural comparison,Histogram GBDT: latest 3 terms,floor_difference,10.0,0.625,0.6875,0.746875,0.9212865063518941,0.5239913551721003,16
+ML/neural comparison,Ridge: latest 3 terms,floor_difference,10.0,0.625,0.75,0.7489583333333334,0.9101572303134564,0.4238534511339483,16
+ML/neural comparison,Extra Trees: latest 3 terms,floor_difference,10.0,0.5625,0.6875,0.7052083333333333,0.9333628339814934,0.5116882000687248,16
+ML/neural comparison,kNN: latest 3 terms,floor_difference,10.0,0.5625,0.6875,0.7135416666666666,0.920708582392241,0.45599235713558844,16
+Leave-one-term-out ablation,Ablation: without social,floor_difference,10.0,0.5625,0.625,0.6927083333333333,0.8803208830264052,0.257449703639869,16
+Leave-one-term-out ablation,Ablation: without future flow,floor_difference,10.0,0.5,0.6875,0.6604166666666667,0.9118677499110991,0.4015139911138522,16
+Single-term baseline,Only accessibility,floor_difference,10.0,0.5,0.5625,0.6161458333333334,0.8564636593898058,0.12285156232910358,16
+Single-term baseline,Only social distance,floor_difference,10.0,0.4375,0.625,0.621875,0.8995913506905329,0.3561008596591021,16
+Leave-one-term-out ablation,Ablation: without accessibility,floor_difference,10.0,0.375,0.5,0.5718749999999999,0.8888322212154258,0.40555865991536905,16
+Single-term baseline,Only future flow,floor_difference,10.0,0.25,0.4375,0.4895833333333333,0.8184613110807823,0.13275377415558032,16
+Three-term formula,Formula: nested-CV weights,grid_size,3x3,0.65625,0.78125,0.7729166666666667,0.9368516032502372,0.5501521432557945,32
+Three-term formula,Formula: equal weights,grid_size,3x3,0.625,0.8125,0.7677083333333334,0.938758296138246,0.5766601620423301,32
+ML/neural comparison,Random Forest: latest 3 terms,grid_size,3x3,0.59375,0.75,0.7432291666666666,0.9335686028349411,0.561189549953047,32
+ML/neural comparison,MLP (32-16): latest 3 terms,grid_size,3x3,0.59375,0.71875,0.7305059523809523,0.920297870880249,0.48957971761286484,32
+ML/neural comparison,Extra Trees: latest 3 terms,grid_size,3x3,0.5625,0.71875,0.7171875,0.932598315374269,0.5208099146328014,32
+ML/neural comparison,kNN: latest 3 terms,grid_size,3x3,0.5625,0.75,0.7208333333333334,0.930237401853297,0.5098201387760428,32
+Leave-one-term-out ablation,Ablation: without future flow,grid_size,3x3,0.5625,0.75,0.715625,0.9231526363519893,0.5047395648701765,32
+ML/neural comparison,Histogram GBDT: latest 3 terms,grid_size,3x3,0.5625,0.6875,0.7171875,0.9170357045699242,0.5159721162050446,32
+ML/neural comparison,Ridge: latest 3 terms,grid_size,3x3,0.5625,0.71875,0.7182291666666667,0.9127719864637742,0.5053774838933065,32
+Leave-one-term-out ablation,Ablation: without social,grid_size,3x3,0.53125,0.59375,0.6645833333333333,0.8878937288259579,0.3346847597936873,32
+Single-term baseline,Only social distance,grid_size,3x3,0.5,0.65625,0.6677083333333333,0.9080899345476474,0.3321498469241548,32
+Single-term baseline,Only accessibility,grid_size,3x3,0.5,0.5625,0.6294270833333333,0.8736500149788382,0.2645985898041064,32
+Leave-one-term-out ablation,Ablation: without accessibility,grid_size,3x3,0.40625,0.5,0.5916666666666667,0.8751668993116184,0.3228224500540461,32
+Single-term baseline,Only future flow,grid_size,3x3,0.28125,0.4375,0.49531249999999993,0.8120220206054187,0.035052675351310195,32

@@ -1,0 +1,1006 @@
+scenario_id,load_level,traffic_regime,method_key,method,chosen_elevator,total_trip_time,social_exposure,oracle_time,oracle_regret,oracle_choice
+10001,medium,balanced,original_linear,Original linear Ours,1,44.9,0.0,44.9,0.0,True
+10002,low,up_peak,original_linear,Original linear Ours,2,30.4,1.8806068150645736,30.4,0.0,True
+10003,medium,balanced,original_linear,Original linear Ours,2,51.15,0.6428023577337316,51.15,0.0,True
+10004,medium,balanced,original_linear,Original linear Ours,0,35.65,0.4802245113397909,35.65,0.0,True
+10005,medium,balanced,original_linear,Original linear Ours,1,62.65,1.1806068150645732,41.4,21.25,False
+10006,medium,balanced,original_linear,Original linear Ours,0,57.9,1.3518147009503625,50.65,7.25,False
+10007,high,down_peak,original_linear,Original linear Ours,1,200.15,26.13060681506481,146.15,54.0,False
+10008,high,balanced,original_linear,Original linear Ours,1,156.65,7.430606815064555,130.65,26.0,False
+10009,low,down_peak,original_linear,Original linear Ours,1,34.4,2.322376213425378,34.4,0.0,True
+10010,medium,down_peak,original_linear,Original linear Ours,2,47.4,1.4223762134253786,47.4,0.0,True
+10011,low,down_peak,original_linear,Original linear Ours,1,49.9,1.5784581269201212,49.9,0.0,True
+10012,high,balanced,original_linear,Original linear Ours,1,58.65,1.1806068150645732,58.65,0.0,True
+10013,low,balanced,original_linear,Original linear Ours,1,40.15,0.7806068150645729,40.15,0.0,True
+10014,medium,balanced,original_linear,Original linear Ours,0,72.4,0.0685616717611643,72.4,0.0,True
+10015,medium,balanced,original_linear,Original linear Ours,2,67.4,1.34280235773373,67.4,0.0,True
+10016,medium,balanced,original_linear,Original linear Ours,1,25.15,0.0,25.15,0.0,True
+10017,medium,up_peak,original_linear,Original linear Ours,2,71.15,2.0428023577337275,71.15,0.0,True
+10018,low,balanced,original_linear,Original linear Ours,1,52.4,0.6223762134253779,52.4,0.0,True
+10019,high,balanced,original_linear,Original linear Ours,0,41.65,1.7398156659273865,31.15,10.5,False
+10020,low,balanced,original_linear,Original linear Ours,0,25.4,0.1398156659273855,25.4,0.0,True
+10021,medium,down_peak,original_linear,Original linear Ours,1,198.4,3.872376213425373,96.15,102.25,False
+10022,low,balanced,original_linear,Original linear Ours,0,31.9,0.0,31.9,0.0,True
+10023,low,down_peak,original_linear,Original linear Ours,0,174.9,12.48612334734373,59.65,115.25,False
+10024,low,balanced,original_linear,Original linear Ours,0,33.65,1.86856167176116,33.65,0.0,True
+10025,low,up_peak,original_linear,Original linear Ours,0,48.4,0.1511363617359611,48.4,0.0,True
+10026,low,balanced,original_linear,Original linear Ours,2,45.65,0.0,45.65,0.0,True
+10027,high,up_peak,original_linear,Original linear Ours,0,156.65,23.65716843017239,156.65,0.0,True
+10028,high,up_peak,original_linear,Original linear Ours,0,240.9,25.751136361736197,125.65,115.25,False
+10029,medium,up_peak,original_linear,Original linear Ours,2,32.15,0.6223762134253779,32.15,0.0,True
+10030,medium,balanced,original_linear,Original linear Ours,1,47.15,3.08060681506457,47.15,0.0,True
+10031,medium,up_peak,original_linear,Original linear Ours,1,175.4,25.72237621342561,110.65,64.75,False
+10032,high,up_peak,original_linear,Original linear Ours,2,39.15,0.5284581269201203,39.15,0.0,True
+10033,low,up_peak,original_linear,Original linear Ours,1,59.15,1.0223762134253782,59.15,0.0,True
+10034,low,down_peak,original_linear,Original linear Ours,2,70.9,3.487647050666105,70.9,0.0,True
+10035,medium,down_peak,original_linear,Original linear Ours,0,170.15,12.350931937436696,39.15,131.0,False
+10036,medium,down_peak,original_linear,Original linear Ours,2,68.4,3.122376213425375,68.4,0.0,True
+10037,low,down_peak,original_linear,Original linear Ours,0,42.15,1.7879799240250285,26.4,15.75,False
+10038,high,balanced,original_linear,Original linear Ours,1,50.65,0.2306068150645727,32.4,18.25,False
+10039,medium,balanced,original_linear,Original linear Ours,2,29.4,1.1806068150645732,29.4,0.0,True
+10040,high,up_peak,original_linear,Original linear Ours,0,52.9,1.251136361735962,52.9,0.0,True
+10041,low,up_peak,original_linear,Original linear Ours,2,61.15,1.2928023577337302,53.4,7.75,False
+10042,medium,down_peak,original_linear,Original linear Ours,2,123.15,0.0428023577337323,101.4,21.75,False
+10043,low,balanced,original_linear,Original linear Ours,1,31.15,0.1928023577337321,31.15,0.0,True
+10044,low,down_peak,original_linear,Original linear Ours,2,26.9,1.0223762134253782,26.9,0.0,True
+10045,medium,balanced,original_linear,Original linear Ours,2,161.65,24.32237621342559,116.4,45.25,False
+10046,low,up_peak,original_linear,Original linear Ours,1,60.65,3.330606815064569,42.4,18.25,False
+10047,medium,balanced,original_linear,Original linear Ours,2,58.65,2.1306068150645734,58.65,0.0,True
+10048,medium,balanced,original_linear,Original linear Ours,2,52.4,3.4428023577337226,52.4,0.0,True
+10049,high,balanced,original_linear,Original linear Ours,1,170.15,0.0,58.15,112.0,False
+10050,medium,up_peak,original_linear,Original linear Ours,0,95.4,12.85113636173601,85.4,10.0,False
+10051,low,up_peak,original_linear,Original linear Ours,1,74.9,7.642802357733708,65.15,9.75,False
+10052,low,balanced,original_linear,Original linear Ours,1,58.15,5.4806068150645615,58.15,0.0,True
+10053,medium,balanced,original_linear,Original linear Ours,1,24.4,0.0,24.4,0.0,True
+10054,high,down_peak,original_linear,Original linear Ours,1,227.65,33.992802357733936,196.65,31.0,False
+10055,medium,balanced,original_linear,Original linear Ours,2,32.15,0.4928023577337317,32.15,0.0,True
+10056,low,down_peak,original_linear,Original linear Ours,0,80.65,10.686123347343704,48.15,32.50000000000001,False
+10057,medium,up_peak,original_linear,Original linear Ours,2,234.9,33.378458126920364,71.4,163.5,False
+10058,medium,down_peak,original_linear,Original linear Ours,1,161.15,11.542802357733756,31.4,129.75,False
+10059,high,up_peak,original_linear,Original linear Ours,1,72.4,3.2723762134253747,72.4,0.0,True
+10060,high,balanced,original_linear,Original linear Ours,1,150.65,13.930606815064635,98.4,52.25,False
+10061,medium,balanced,original_linear,Original linear Ours,1,60.4,0.4723762134253777,60.4,0.0,True
+10062,medium,down_peak,original_linear,Original linear Ours,2,58.9,2.7723762134253764,58.9,0.0,True
+10063,medium,balanced,original_linear,Original linear Ours,0,164.15,1.1155714198088351,153.65,10.5,False
+10064,medium,down_peak,original_linear,Original linear Ours,2,68.4,1.4223762134253786,68.4,0.0,True
+10065,high,down_peak,original_linear,Original linear Ours,0,196.9,17.800931937436772,34.15,162.75,False
+10066,high,balanced,original_linear,Original linear Ours,1,175.4,25.780606815064804,161.65,13.75,False
+10067,low,up_peak,original_linear,Original linear Ours,0,85.15,3.8506528234488178,85.15,0.0,True
+10068,low,up_peak,original_linear,Original linear Ours,2,50.4,0.937647050666114,50.4,0.0,True
+10069,low,balanced,original_linear,Original linear Ours,2,41.15,3.042802357733724,41.15,0.0,True
+10070,high,up_peak,original_linear,Original linear Ours,2,213.15,34.3376470506663,126.15,87.0,False
+10071,high,balanced,original_linear,Original linear Ours,1,43.15,0.3806068150645727,43.15,0.0,True
+10072,high,up_peak,original_linear,Original linear Ours,2,238.4,26.37845812692036,189.15,49.25,False
+10073,medium,down_peak,original_linear,Original linear Ours,1,56.15,0.8928023577337313,56.15,0.0,True
+10074,low,balanced,original_linear,Original linear Ours,1,43.65,2.180606815064573,43.65,0.0,True
+10075,low,balanced,original_linear,Original linear Ours,1,32.65,0.3806068150645727,22.15,10.5,False
+10076,medium,balanced,original_linear,Original linear Ours,0,130.65,14.63981566592746,130.65,0.0,True
+10077,medium,up_peak,original_linear,Original linear Ours,2,68.9,2.8428023577337247,68.9,0.0,True
+10078,low,down_peak,original_linear,Original linear Ours,0,33.4,0.0685616717611643,33.4,0.0,True
+10079,low,up_peak,original_linear,Original linear Ours,0,148.4,10.956132454964424,38.65,109.75,False
+10080,high,balanced,original_linear,Original linear Ours,1,55.4,0.0,55.4,0.0,True
+10081,medium,balanced,original_linear,Original linear Ours,2,99.4,13.172376213425432,77.4,22.0,False
+10082,low,balanced,original_linear,Original linear Ours,0,58.65,4.451814700950354,52.15,6.5,False
+10083,low,down_peak,original_linear,Original linear Ours,2,47.4,0.1723762134253774,47.4,0.0,True
+10084,high,balanced,original_linear,Original linear Ours,0,71.9,0.0,71.9,0.0,True
+10085,medium,down_peak,original_linear,Original linear Ours,2,67.9,0.7784581269201205,61.9,6.000000000000007,False
+10086,low,balanced,original_linear,Original linear Ours,2,33.15,0.3806068150645727,33.15,0.0,True
+10087,medium,balanced,original_linear,Original linear Ours,2,115.15,0.0306068150645727,106.65,8.5,False
+10088,medium,balanced,original_linear,Original linear Ours,0,147.65,0.0,112.9,34.75,False
+10089,medium,down_peak,original_linear,Original linear Ours,0,56.65,2.907168430172189,56.65,0.0,True
+10090,medium,balanced,original_linear,Original linear Ours,2,64.65,1.7806068150645735,54.4,10.250000000000007,False
+10091,medium,balanced,original_linear,Original linear Ours,0,55.9,3.7018147009503566,55.9,0.0,True
+10092,low,balanced,original_linear,Original linear Ours,1,49.9,1.4928023577337295,49.9,0.0,True
+10093,low,up_peak,original_linear,Original linear Ours,1,102.15,7.37237621342536,102.15,0.0,True
+10094,high,balanced,original_linear,Original linear Ours,2,89.65,5.242802357733717,65.65,24.0,False
+10095,low,balanced,original_linear,Original linear Ours,0,42.4,0.0518147009503616,42.4,0.0,True
+10096,medium,up_peak,original_linear,Original linear Ours,2,29.65,0.3223762134253776,29.65,0.0,True
+10097,low,up_peak,original_linear,Original linear Ours,0,71.9,7.301814700950344,69.15,2.75,False
+10098,high,balanced,original_linear,Original linear Ours,2,63.15,2.3928023577337263,63.15,0.0,True
+10099,low,down_peak,original_linear,Original linear Ours,1,60.15,1.842802357733728,60.15,0.0,True
+10100,high,balanced,original_linear,Original linear Ours,1,46.9,1.3806068150645734,46.9,0.0,True
+10101,medium,up_peak,original_linear,Original linear Ours,2,53.4,4.128458126920115,53.4,0.0,True
+10102,low,balanced,original_linear,Original linear Ours,1,41.15,3.2428023577337237,41.15,0.0,True
+10103,medium,down_peak,original_linear,Original linear Ours,0,202.9,16.868633994875314,66.9,136.0,False
+10104,high,balanced,original_linear,Original linear Ours,2,29.9,1.5806068150645736,29.9,0.0,True
+10105,medium,down_peak,original_linear,Original linear Ours,1,67.15,3.5223762134253738,67.15,0.0,True
+10106,high,down_peak,original_linear,Original linear Ours,2,59.65,1.2928023577337302,59.65,0.0,True
+10107,low,down_peak,original_linear,Original linear Ours,0,83.4,0.1185616717611643,83.4,0.0,True
+10108,low,balanced,original_linear,Original linear Ours,0,39.9,0.6898156659273855,39.9,0.0,True
+10109,medium,balanced,original_linear,Original linear Ours,0,25.4,0.0518147009503616,25.4,0.0,True
+10110,low,up_peak,original_linear,Original linear Ours,1,66.15,3.5876470506661047,66.15,0.0,True
+10111,low,up_peak,original_linear,Original linear Ours,1,34.15,0.3806068150645727,34.15,0.0,True
+10112,medium,down_peak,original_linear,Original linear Ours,2,57.65,0.8784581269201206,49.4,8.25,False
+10113,medium,balanced,original_linear,Original linear Ours,1,49.4,0.0,49.4,0.0,True
+10114,medium,down_peak,original_linear,Original linear Ours,2,38.15,1.1806068150645732,32.9,5.25,False
+10115,medium,up_peak,original_linear,Original linear Ours,1,50.65,2.1723762134253786,50.65,0.0,True
+10116,high,down_peak,original_linear,Original linear Ours,2,46.65,3.0784581269201183,46.65,0.0,True
+10117,medium,balanced,original_linear,Original linear Ours,1,60.65,1.6806068150645737,60.65,0.0,True
+10118,low,balanced,original_linear,Original linear Ours,2,62.4,5.042802357733717,62.4,0.0,True
+10119,medium,balanced,original_linear,Original linear Ours,1,170.9,16.680606815064674,57.4,113.5,False
+10120,low,balanced,original_linear,Original linear Ours,1,77.4,4.24280235773372,77.4,0.0,True
+10121,low,down_peak,original_linear,Original linear Ours,0,42.15,1.2009319374366554,42.15,0.0,True
+10122,high,up_peak,original_linear,Original linear Ours,1,43.15,0.1723762134253774,43.15,0.0,True
+10123,medium,up_peak,original_linear,Original linear Ours,1,43.9,1.0223762134253782,43.9,0.0,True
+10124,low,balanced,original_linear,Original linear Ours,2,42.65,0.3928023577337319,42.65,0.0,True
+10125,medium,balanced,original_linear,Original linear Ours,0,57.4,4.7018147009503535,57.4,0.0,True
+10126,medium,balanced,original_linear,Original linear Ours,1,80.9,4.842802357733718,73.4,7.5,False
+10127,medium,balanced,original_linear,Original linear Ours,0,185.65,14.95181470095044,54.4,131.25,False
+10128,high,up_peak,original_linear,Original linear Ours,0,205.65,36.72193119896101,42.65,163.0,False
+10129,medium,balanced,original_linear,Original linear Ours,0,69.65,1.8185616717611603,69.65,0.0,True
+10130,medium,down_peak,original_linear,Original linear Ours,1,49.4,1.4784581269201211,49.4,0.0,True
+10131,high,balanced,original_linear,Original linear Ours,0,69.15,2.0398156659273865,53.4,15.750000000000007,False
+10132,low,up_peak,original_linear,Original linear Ours,1,57.9,0.4428023577337318,57.9,0.0,True
+10133,medium,up_peak,original_linear,Original linear Ours,0,48.65,2.145461833658384,48.65,0.0,True
+10134,low,down_peak,original_linear,Original linear Ours,0,68.9,0.5009319374366545,63.15,5.750000000000007,False
+10135,medium,balanced,original_linear,Original linear Ours,0,30.4,0.0,30.4,0.0,True
+10136,low,balanced,original_linear,Original linear Ours,1,165.65,11.98060681506461,44.65,121.0,False
+10137,low,down_peak,original_linear,Original linear Ours,1,81.65,5.722376213425366,81.65,0.0,True
+10138,medium,balanced,original_linear,Original linear Ours,0,71.65,0.9011363617359618,71.65,0.0,True
+10139,medium,balanced,original_linear,Original linear Ours,1,36.15,1.0806068150645731,36.15,0.0,True
+10140,medium,balanced,original_linear,Original linear Ours,0,52.4,1.2185616717611625,52.4,0.0,True
+10141,high,down_peak,original_linear,Original linear Ours,2,216.65,18.922376213425505,132.4,84.25,False
+10142,low,balanced,original_linear,Original linear Ours,1,69.9,5.622376213425366,34.4,35.50000000000001,False
+10143,high,balanced,original_linear,Original linear Ours,2,61.15,4.030606815064567,61.15,0.0,True
+10144,low,down_peak,original_linear,Original linear Ours,2,92.65,9.928458126920129,49.15,43.50000000000001,False
+10145,low,balanced,original_linear,Original linear Ours,1,131.15,0.0,97.9,33.25,False
+10146,low,up_peak,original_linear,Original linear Ours,1,30.9,2.092802357733728,29.9,1.0,False
+10147,high,down_peak,original_linear,Original linear Ours,2,175.15,28.32237621342564,137.15,38.0,False
+10148,medium,balanced,original_linear,Original linear Ours,0,52.4,0.7518147009503617,52.4,0.0,True
+10149,low,down_peak,original_linear,Original linear Ours,1,45.65,0.3723762134253776,41.65,4.0,False
+10150,medium,balanced,original_linear,Original linear Ours,0,56.15,3.851814700950356,56.15,0.0,True
+10151,high,up_peak,original_linear,Original linear Ours,2,72.4,2.2223762134253784,72.4,0.0,True
+10152,low,balanced,original_linear,Original linear Ours,2,27.15,0.2999999999999999,27.15,0.0,True
+10153,medium,down_peak,original_linear,Original linear Ours,0,141.9,0.4509319374366546,141.9,0.0,True
+10154,high,balanced,original_linear,Original linear Ours,2,110.15,12.330606815064614,110.15,0.0,True
+10155,low,balanced,original_linear,Original linear Ours,2,58.4,4.130606815064566,58.4,0.0,True
+10156,low,balanced,original_linear,Original linear Ours,2,89.65,8.94280235773372,89.65,0.0,True
+10157,low,balanced,original_linear,Original linear Ours,0,67.4,0.1185616717611643,67.4,0.0,True
+10158,low,balanced,original_linear,Original linear Ours,2,47.9,0.0,47.9,0.0,True
+10159,low,balanced,original_linear,Original linear Ours,1,43.65,2.292802357733726,43.65,0.0,True
+10160,low,balanced,original_linear,Original linear Ours,2,32.15,1.842802357733728,32.15,0.0,True
+10161,medium,up_peak,original_linear,Original linear Ours,0,39.9,0.8061324549644064,39.9,0.0,True
+10162,medium,down_peak,original_linear,Original linear Ours,1,176.65,28.737647050666386,90.15,86.5,False
+10163,medium,balanced,original_linear,Original linear Ours,0,185.15,14.301814700950432,146.65,38.5,False
+10164,low,balanced,original_linear,Original linear Ours,2,58.9,0.0,58.9,0.0,True
+10165,high,balanced,original_linear,Original linear Ours,2,74.65,0.0928023577337323,74.65,0.0,True
+10166,high,balanced,original_linear,Original linear Ours,1,151.65,0.0,124.4,27.25,False
+10167,low,balanced,original_linear,Original linear Ours,2,49.9,0.0,39.15,10.75,False
+10168,low,up_peak,original_linear,Original linear Ours,2,42.15,1.4784581269201211,42.15,0.0,True
+10169,low,up_peak,original_linear,Original linear Ours,1,29.15,0.0928023577337323,23.9,5.25,False
+10170,high,down_peak,original_linear,Original linear Ours,1,193.15,19.172376213425515,109.9,83.25,False
+10171,high,up_peak,original_linear,Original linear Ours,1,39.65,0.9928023577337312,38.4,1.25,False
+10172,medium,balanced,original_linear,Original linear Ours,0,167.4,9.95181470095037,53.4,114.0,False
+10173,medium,balanced,original_linear,Original linear Ours,0,99.4,15.039815665927463,93.65,5.75,False
+10174,medium,balanced,original_linear,Original linear Ours,1,190.4,0.0,61.65,128.75,False
+10175,medium,balanced,original_linear,Original linear Ours,0,86.4,2.9398156659273837,71.65,14.75,False
+10176,low,balanced,original_linear,Original linear Ours,0,63.4,5.068561671761149,63.4,0.0,True
+10177,medium,up_peak,original_linear,Original linear Ours,2,38.65,1.0223762134253782,38.65,0.0,True
+10178,low,down_peak,original_linear,Original linear Ours,1,126.15,6.1223762134253645,96.4,29.75,False
+10179,low,balanced,original_linear,Original linear Ours,0,54.9,0.0,28.4,26.5,False
+10180,low,balanced,original_linear,Original linear Ours,1,39.65,0.0,39.65,0.0,True
+10181,medium,down_peak,original_linear,Original linear Ours,2,61.65,3.03060681506457,61.65,0.0,True
+10182,low,balanced,original_linear,Original linear Ours,2,91.15,3.592802357733722,91.15,0.0,True
+10183,low,balanced,original_linear,Original linear Ours,2,27.4,0.7806068150645729,25.9,1.5,False
+10184,low,down_peak,original_linear,Original linear Ours,1,20.4,0.1928023577337321,20.4,0.0,True
+10185,low,balanced,original_linear,Original linear Ours,1,57.15,1.0223762134253782,57.15,0.0,True
+10186,low,up_peak,original_linear,Original linear Ours,2,56.9,2.3806068150645725,56.9,0.0,True
+10187,low,balanced,original_linear,Original linear Ours,2,71.9,5.022376213425368,69.9,2.0,False
+10188,medium,down_peak,original_linear,Original linear Ours,2,77.15,1.1428023577337307,77.15,0.0,True
+10189,low,balanced,original_linear,Original linear Ours,0,40.65,1.151814700950362,40.65,0.0,True
+10190,medium,down_peak,original_linear,Original linear Ours,0,180.9,29.945461833658676,49.65,131.25,False
+10191,low,down_peak,original_linear,Original linear Ours,1,38.15,0.937647050666114,38.15,0.0,True
+10192,low,up_peak,original_linear,Original linear Ours,2,59.4,0.3428023577337319,54.9,4.5,False
+10193,low,down_peak,original_linear,Original linear Ours,1,194.9,29.57845812692041,106.65,88.25,False
+10194,low,up_peak,original_linear,Original linear Ours,1,41.15,2.622376213425377,38.65,2.5,False
+10195,medium,down_peak,original_linear,Original linear Ours,2,67.65,2.2223762134253784,67.65,0.0,True
+10196,medium,up_peak,original_linear,Original linear Ours,1,33.9,0.3723762134253776,33.9,0.0,True
+10197,medium,up_peak,original_linear,Original linear Ours,0,68.15,2.3396347196821305,68.15,0.0,True
+10198,medium,up_peak,original_linear,Original linear Ours,2,114.65,11.79280235773376,114.65,0.0,True
+10199,low,up_peak,original_linear,Original linear Ours,1,40.4,0.3723762134253776,40.4,0.0,True
+10200,high,up_peak,original_linear,Original linear Ours,1,199.15,27.522376213425638,169.9,29.25,False
+10201,high,up_peak,original_linear,Original linear Ours,2,26.65,0.8284581269201206,26.65,0.0,True
+10001,medium,balanced,recalibrated_linear,Recalibrated linear model,1,44.9,0.0,44.9,0.0,True
+10002,low,up_peak,recalibrated_linear,Recalibrated linear model,2,30.4,1.8806068150645736,30.4,0.0,True
+10003,medium,balanced,recalibrated_linear,Recalibrated linear model,2,51.15,0.6428023577337316,51.15,0.0,True
+10004,medium,balanced,recalibrated_linear,Recalibrated linear model,0,35.65,0.4802245113397909,35.65,0.0,True
+10005,medium,balanced,recalibrated_linear,Recalibrated linear model,1,62.65,1.1806068150645732,41.4,21.25,False
+10006,medium,balanced,recalibrated_linear,Recalibrated linear model,0,57.9,1.3518147009503625,50.65,7.25,False
+10007,high,down_peak,recalibrated_linear,Recalibrated linear model,1,200.15,26.13060681506481,146.15,54.0,False
+10008,high,balanced,recalibrated_linear,Recalibrated linear model,1,156.65,7.430606815064555,130.65,26.0,False
+10009,low,down_peak,recalibrated_linear,Recalibrated linear model,1,34.4,2.322376213425378,34.4,0.0,True
+10010,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,47.4,1.4223762134253786,47.4,0.0,True
+10011,low,down_peak,recalibrated_linear,Recalibrated linear model,1,49.9,1.5784581269201212,49.9,0.0,True
+10012,high,balanced,recalibrated_linear,Recalibrated linear model,1,58.65,1.1806068150645732,58.65,0.0,True
+10013,low,balanced,recalibrated_linear,Recalibrated linear model,1,40.15,0.7806068150645729,40.15,0.0,True
+10014,medium,balanced,recalibrated_linear,Recalibrated linear model,0,72.4,0.0685616717611643,72.4,0.0,True
+10015,medium,balanced,recalibrated_linear,Recalibrated linear model,2,67.4,1.34280235773373,67.4,0.0,True
+10016,medium,balanced,recalibrated_linear,Recalibrated linear model,1,25.15,0.0,25.15,0.0,True
+10017,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,71.15,2.0428023577337275,71.15,0.0,True
+10018,low,balanced,recalibrated_linear,Recalibrated linear model,1,52.4,0.6223762134253779,52.4,0.0,True
+10019,high,balanced,recalibrated_linear,Recalibrated linear model,0,41.65,1.7398156659273865,31.15,10.5,False
+10020,low,balanced,recalibrated_linear,Recalibrated linear model,0,25.4,0.1398156659273855,25.4,0.0,True
+10021,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,198.4,3.872376213425373,96.15,102.25,False
+10022,low,balanced,recalibrated_linear,Recalibrated linear model,0,31.9,0.0,31.9,0.0,True
+10023,low,down_peak,recalibrated_linear,Recalibrated linear model,0,174.9,12.48612334734373,59.65,115.25,False
+10024,low,balanced,recalibrated_linear,Recalibrated linear model,0,33.65,1.86856167176116,33.65,0.0,True
+10025,low,up_peak,recalibrated_linear,Recalibrated linear model,0,48.4,0.1511363617359611,48.4,0.0,True
+10026,low,balanced,recalibrated_linear,Recalibrated linear model,2,45.65,0.0,45.65,0.0,True
+10027,high,up_peak,recalibrated_linear,Recalibrated linear model,0,156.65,23.65716843017239,156.65,0.0,True
+10028,high,up_peak,recalibrated_linear,Recalibrated linear model,0,240.9,25.751136361736197,125.65,115.25,False
+10029,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,32.15,0.6223762134253779,32.15,0.0,True
+10030,medium,balanced,recalibrated_linear,Recalibrated linear model,1,47.15,3.08060681506457,47.15,0.0,True
+10031,medium,up_peak,recalibrated_linear,Recalibrated linear model,1,175.4,25.72237621342561,110.65,64.75,False
+10032,high,up_peak,recalibrated_linear,Recalibrated linear model,2,39.15,0.5284581269201203,39.15,0.0,True
+10033,low,up_peak,recalibrated_linear,Recalibrated linear model,1,59.15,1.0223762134253782,59.15,0.0,True
+10034,low,down_peak,recalibrated_linear,Recalibrated linear model,2,70.9,3.487647050666105,70.9,0.0,True
+10035,medium,down_peak,recalibrated_linear,Recalibrated linear model,0,170.15,12.350931937436696,39.15,131.0,False
+10036,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,68.4,3.122376213425375,68.4,0.0,True
+10037,low,down_peak,recalibrated_linear,Recalibrated linear model,0,42.15,1.7879799240250285,26.4,15.75,False
+10038,high,balanced,recalibrated_linear,Recalibrated linear model,1,50.65,0.2306068150645727,32.4,18.25,False
+10039,medium,balanced,recalibrated_linear,Recalibrated linear model,2,29.4,1.1806068150645732,29.4,0.0,True
+10040,high,up_peak,recalibrated_linear,Recalibrated linear model,0,52.9,1.251136361735962,52.9,0.0,True
+10041,low,up_peak,recalibrated_linear,Recalibrated linear model,2,61.15,1.2928023577337302,53.4,7.75,False
+10042,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,123.15,0.0428023577337323,101.4,21.75,False
+10043,low,balanced,recalibrated_linear,Recalibrated linear model,1,31.15,0.1928023577337321,31.15,0.0,True
+10044,low,down_peak,recalibrated_linear,Recalibrated linear model,2,26.9,1.0223762134253782,26.9,0.0,True
+10045,medium,balanced,recalibrated_linear,Recalibrated linear model,2,161.65,24.32237621342559,116.4,45.25,False
+10046,low,up_peak,recalibrated_linear,Recalibrated linear model,1,60.65,3.330606815064569,42.4,18.25,False
+10047,medium,balanced,recalibrated_linear,Recalibrated linear model,2,58.65,2.1306068150645734,58.65,0.0,True
+10048,medium,balanced,recalibrated_linear,Recalibrated linear model,2,52.4,3.4428023577337226,52.4,0.0,True
+10049,high,balanced,recalibrated_linear,Recalibrated linear model,1,170.15,0.0,58.15,112.0,False
+10050,medium,up_peak,recalibrated_linear,Recalibrated linear model,0,95.4,12.85113636173601,85.4,10.0,False
+10051,low,up_peak,recalibrated_linear,Recalibrated linear model,1,74.9,7.642802357733708,65.15,9.75,False
+10052,low,balanced,recalibrated_linear,Recalibrated linear model,1,58.15,5.4806068150645615,58.15,0.0,True
+10053,medium,balanced,recalibrated_linear,Recalibrated linear model,1,24.4,0.0,24.4,0.0,True
+10054,high,down_peak,recalibrated_linear,Recalibrated linear model,1,227.65,33.992802357733936,196.65,31.0,False
+10055,medium,balanced,recalibrated_linear,Recalibrated linear model,2,32.15,0.4928023577337317,32.15,0.0,True
+10056,low,down_peak,recalibrated_linear,Recalibrated linear model,0,80.65,10.686123347343704,48.15,32.50000000000001,False
+10057,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,234.9,33.378458126920364,71.4,163.5,False
+10058,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,161.15,11.542802357733756,31.4,129.75,False
+10059,high,up_peak,recalibrated_linear,Recalibrated linear model,1,72.4,3.2723762134253747,72.4,0.0,True
+10060,high,balanced,recalibrated_linear,Recalibrated linear model,1,150.65,13.930606815064635,98.4,52.25,False
+10061,medium,balanced,recalibrated_linear,Recalibrated linear model,1,60.4,0.4723762134253777,60.4,0.0,True
+10062,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,58.9,2.7723762134253764,58.9,0.0,True
+10063,medium,balanced,recalibrated_linear,Recalibrated linear model,0,164.15,1.1155714198088351,153.65,10.5,False
+10064,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,68.4,1.4223762134253786,68.4,0.0,True
+10065,high,down_peak,recalibrated_linear,Recalibrated linear model,0,196.9,17.800931937436772,34.15,162.75,False
+10066,high,balanced,recalibrated_linear,Recalibrated linear model,1,175.4,25.780606815064804,161.65,13.75,False
+10067,low,up_peak,recalibrated_linear,Recalibrated linear model,0,85.15,3.8506528234488178,85.15,0.0,True
+10068,low,up_peak,recalibrated_linear,Recalibrated linear model,2,50.4,0.937647050666114,50.4,0.0,True
+10069,low,balanced,recalibrated_linear,Recalibrated linear model,2,41.15,3.042802357733724,41.15,0.0,True
+10070,high,up_peak,recalibrated_linear,Recalibrated linear model,2,213.15,34.3376470506663,126.15,87.0,False
+10071,high,balanced,recalibrated_linear,Recalibrated linear model,1,43.15,0.3806068150645727,43.15,0.0,True
+10072,high,up_peak,recalibrated_linear,Recalibrated linear model,2,238.4,26.37845812692036,189.15,49.25,False
+10073,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,56.15,0.8928023577337313,56.15,0.0,True
+10074,low,balanced,recalibrated_linear,Recalibrated linear model,1,43.65,2.180606815064573,43.65,0.0,True
+10075,low,balanced,recalibrated_linear,Recalibrated linear model,1,32.65,0.3806068150645727,22.15,10.5,False
+10076,medium,balanced,recalibrated_linear,Recalibrated linear model,0,130.65,14.63981566592746,130.65,0.0,True
+10077,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,68.9,2.8428023577337247,68.9,0.0,True
+10078,low,down_peak,recalibrated_linear,Recalibrated linear model,0,33.4,0.0685616717611643,33.4,0.0,True
+10079,low,up_peak,recalibrated_linear,Recalibrated linear model,0,148.4,10.956132454964424,38.65,109.75,False
+10080,high,balanced,recalibrated_linear,Recalibrated linear model,1,55.4,0.0,55.4,0.0,True
+10081,medium,balanced,recalibrated_linear,Recalibrated linear model,2,99.4,13.172376213425432,77.4,22.0,False
+10082,low,balanced,recalibrated_linear,Recalibrated linear model,0,58.65,4.451814700950354,52.15,6.5,False
+10083,low,down_peak,recalibrated_linear,Recalibrated linear model,2,47.4,0.1723762134253774,47.4,0.0,True
+10084,high,balanced,recalibrated_linear,Recalibrated linear model,0,71.9,0.0,71.9,0.0,True
+10085,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,67.9,0.7784581269201205,61.9,6.000000000000007,False
+10086,low,balanced,recalibrated_linear,Recalibrated linear model,2,33.15,0.3806068150645727,33.15,0.0,True
+10087,medium,balanced,recalibrated_linear,Recalibrated linear model,2,115.15,0.0306068150645727,106.65,8.5,False
+10088,medium,balanced,recalibrated_linear,Recalibrated linear model,0,147.65,0.0,112.9,34.75,False
+10089,medium,down_peak,recalibrated_linear,Recalibrated linear model,0,56.65,2.907168430172189,56.65,0.0,True
+10090,medium,balanced,recalibrated_linear,Recalibrated linear model,2,64.65,1.7806068150645735,54.4,10.250000000000007,False
+10091,medium,balanced,recalibrated_linear,Recalibrated linear model,0,55.9,3.7018147009503566,55.9,0.0,True
+10092,low,balanced,recalibrated_linear,Recalibrated linear model,1,49.9,1.4928023577337295,49.9,0.0,True
+10093,low,up_peak,recalibrated_linear,Recalibrated linear model,1,102.15,7.37237621342536,102.15,0.0,True
+10094,high,balanced,recalibrated_linear,Recalibrated linear model,2,89.65,5.242802357733717,65.65,24.0,False
+10095,low,balanced,recalibrated_linear,Recalibrated linear model,0,42.4,0.0518147009503616,42.4,0.0,True
+10096,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,29.65,0.3223762134253776,29.65,0.0,True
+10097,low,up_peak,recalibrated_linear,Recalibrated linear model,0,71.9,7.301814700950344,69.15,2.75,False
+10098,high,balanced,recalibrated_linear,Recalibrated linear model,2,63.15,2.3928023577337263,63.15,0.0,True
+10099,low,down_peak,recalibrated_linear,Recalibrated linear model,1,60.15,1.842802357733728,60.15,0.0,True
+10100,high,balanced,recalibrated_linear,Recalibrated linear model,1,46.9,1.3806068150645734,46.9,0.0,True
+10101,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,53.4,4.128458126920115,53.4,0.0,True
+10102,low,balanced,recalibrated_linear,Recalibrated linear model,1,41.15,3.2428023577337237,41.15,0.0,True
+10103,medium,down_peak,recalibrated_linear,Recalibrated linear model,0,202.9,16.868633994875314,66.9,136.0,False
+10104,high,balanced,recalibrated_linear,Recalibrated linear model,2,29.9,1.5806068150645736,29.9,0.0,True
+10105,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,67.15,3.5223762134253738,67.15,0.0,True
+10106,high,down_peak,recalibrated_linear,Recalibrated linear model,2,59.65,1.2928023577337302,59.65,0.0,True
+10107,low,down_peak,recalibrated_linear,Recalibrated linear model,0,83.4,0.1185616717611643,83.4,0.0,True
+10108,low,balanced,recalibrated_linear,Recalibrated linear model,0,39.9,0.6898156659273855,39.9,0.0,True
+10109,medium,balanced,recalibrated_linear,Recalibrated linear model,0,25.4,0.0518147009503616,25.4,0.0,True
+10110,low,up_peak,recalibrated_linear,Recalibrated linear model,1,66.15,3.5876470506661047,66.15,0.0,True
+10111,low,up_peak,recalibrated_linear,Recalibrated linear model,1,34.15,0.3806068150645727,34.15,0.0,True
+10112,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,57.65,0.8784581269201206,49.4,8.25,False
+10113,medium,balanced,recalibrated_linear,Recalibrated linear model,1,49.4,0.0,49.4,0.0,True
+10114,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,38.15,1.1806068150645732,32.9,5.25,False
+10115,medium,up_peak,recalibrated_linear,Recalibrated linear model,1,50.65,2.1723762134253786,50.65,0.0,True
+10116,high,down_peak,recalibrated_linear,Recalibrated linear model,2,46.65,3.0784581269201183,46.65,0.0,True
+10117,medium,balanced,recalibrated_linear,Recalibrated linear model,1,60.65,1.6806068150645737,60.65,0.0,True
+10118,low,balanced,recalibrated_linear,Recalibrated linear model,2,62.4,5.042802357733717,62.4,0.0,True
+10119,medium,balanced,recalibrated_linear,Recalibrated linear model,1,170.9,16.680606815064674,57.4,113.5,False
+10120,low,balanced,recalibrated_linear,Recalibrated linear model,1,77.4,4.24280235773372,77.4,0.0,True
+10121,low,down_peak,recalibrated_linear,Recalibrated linear model,0,42.15,1.2009319374366554,42.15,0.0,True
+10122,high,up_peak,recalibrated_linear,Recalibrated linear model,1,43.15,0.1723762134253774,43.15,0.0,True
+10123,medium,up_peak,recalibrated_linear,Recalibrated linear model,1,43.9,1.0223762134253782,43.9,0.0,True
+10124,low,balanced,recalibrated_linear,Recalibrated linear model,2,42.65,0.3928023577337319,42.65,0.0,True
+10125,medium,balanced,recalibrated_linear,Recalibrated linear model,0,57.4,4.7018147009503535,57.4,0.0,True
+10126,medium,balanced,recalibrated_linear,Recalibrated linear model,1,80.9,4.842802357733718,73.4,7.5,False
+10127,medium,balanced,recalibrated_linear,Recalibrated linear model,0,185.65,14.95181470095044,54.4,131.25,False
+10128,high,up_peak,recalibrated_linear,Recalibrated linear model,0,205.65,36.72193119896101,42.65,163.0,False
+10129,medium,balanced,recalibrated_linear,Recalibrated linear model,0,69.65,1.8185616717611603,69.65,0.0,True
+10130,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,49.4,1.4784581269201211,49.4,0.0,True
+10131,high,balanced,recalibrated_linear,Recalibrated linear model,0,69.15,2.0398156659273865,53.4,15.750000000000007,False
+10132,low,up_peak,recalibrated_linear,Recalibrated linear model,1,57.9,0.4428023577337318,57.9,0.0,True
+10133,medium,up_peak,recalibrated_linear,Recalibrated linear model,0,48.65,2.145461833658384,48.65,0.0,True
+10134,low,down_peak,recalibrated_linear,Recalibrated linear model,0,68.9,0.5009319374366545,63.15,5.750000000000007,False
+10135,medium,balanced,recalibrated_linear,Recalibrated linear model,0,30.4,0.0,30.4,0.0,True
+10136,low,balanced,recalibrated_linear,Recalibrated linear model,1,165.65,11.98060681506461,44.65,121.0,False
+10137,low,down_peak,recalibrated_linear,Recalibrated linear model,1,81.65,5.722376213425366,81.65,0.0,True
+10138,medium,balanced,recalibrated_linear,Recalibrated linear model,0,71.65,0.9011363617359618,71.65,0.0,True
+10139,medium,balanced,recalibrated_linear,Recalibrated linear model,1,36.15,1.0806068150645731,36.15,0.0,True
+10140,medium,balanced,recalibrated_linear,Recalibrated linear model,0,52.4,1.2185616717611625,52.4,0.0,True
+10141,high,down_peak,recalibrated_linear,Recalibrated linear model,2,216.65,18.922376213425505,132.4,84.25,False
+10142,low,balanced,recalibrated_linear,Recalibrated linear model,1,69.9,5.622376213425366,34.4,35.50000000000001,False
+10143,high,balanced,recalibrated_linear,Recalibrated linear model,2,61.15,4.030606815064567,61.15,0.0,True
+10144,low,down_peak,recalibrated_linear,Recalibrated linear model,2,92.65,9.928458126920129,49.15,43.50000000000001,False
+10145,low,balanced,recalibrated_linear,Recalibrated linear model,1,131.15,0.0,97.9,33.25,False
+10146,low,up_peak,recalibrated_linear,Recalibrated linear model,1,30.9,2.092802357733728,29.9,1.0,False
+10147,high,down_peak,recalibrated_linear,Recalibrated linear model,2,175.15,28.32237621342564,137.15,38.0,False
+10148,medium,balanced,recalibrated_linear,Recalibrated linear model,0,52.4,0.7518147009503617,52.4,0.0,True
+10149,low,down_peak,recalibrated_linear,Recalibrated linear model,1,45.65,0.3723762134253776,41.65,4.0,False
+10150,medium,balanced,recalibrated_linear,Recalibrated linear model,0,56.15,3.851814700950356,56.15,0.0,True
+10151,high,up_peak,recalibrated_linear,Recalibrated linear model,2,72.4,2.2223762134253784,72.4,0.0,True
+10152,low,balanced,recalibrated_linear,Recalibrated linear model,2,27.15,0.2999999999999999,27.15,0.0,True
+10153,medium,down_peak,recalibrated_linear,Recalibrated linear model,0,141.9,0.4509319374366546,141.9,0.0,True
+10154,high,balanced,recalibrated_linear,Recalibrated linear model,2,110.15,12.330606815064614,110.15,0.0,True
+10155,low,balanced,recalibrated_linear,Recalibrated linear model,2,58.4,4.130606815064566,58.4,0.0,True
+10156,low,balanced,recalibrated_linear,Recalibrated linear model,2,89.65,8.94280235773372,89.65,0.0,True
+10157,low,balanced,recalibrated_linear,Recalibrated linear model,0,67.4,0.1185616717611643,67.4,0.0,True
+10158,low,balanced,recalibrated_linear,Recalibrated linear model,2,47.9,0.0,47.9,0.0,True
+10159,low,balanced,recalibrated_linear,Recalibrated linear model,1,43.65,2.292802357733726,43.65,0.0,True
+10160,low,balanced,recalibrated_linear,Recalibrated linear model,2,32.15,1.842802357733728,32.15,0.0,True
+10161,medium,up_peak,recalibrated_linear,Recalibrated linear model,0,39.9,0.8061324549644064,39.9,0.0,True
+10162,medium,down_peak,recalibrated_linear,Recalibrated linear model,1,176.65,28.737647050666386,90.15,86.5,False
+10163,medium,balanced,recalibrated_linear,Recalibrated linear model,0,185.15,14.301814700950432,146.65,38.5,False
+10164,low,balanced,recalibrated_linear,Recalibrated linear model,2,58.9,0.0,58.9,0.0,True
+10165,high,balanced,recalibrated_linear,Recalibrated linear model,2,74.65,0.0928023577337323,74.65,0.0,True
+10166,high,balanced,recalibrated_linear,Recalibrated linear model,1,151.65,0.0,124.4,27.25,False
+10167,low,balanced,recalibrated_linear,Recalibrated linear model,2,49.9,0.0,39.15,10.75,False
+10168,low,up_peak,recalibrated_linear,Recalibrated linear model,2,42.15,1.4784581269201211,42.15,0.0,True
+10169,low,up_peak,recalibrated_linear,Recalibrated linear model,1,29.15,0.0928023577337323,23.9,5.25,False
+10170,high,down_peak,recalibrated_linear,Recalibrated linear model,1,193.15,19.172376213425515,109.9,83.25,False
+10171,high,up_peak,recalibrated_linear,Recalibrated linear model,1,39.65,0.9928023577337312,38.4,1.25,False
+10172,medium,balanced,recalibrated_linear,Recalibrated linear model,0,167.4,9.95181470095037,53.4,114.0,False
+10173,medium,balanced,recalibrated_linear,Recalibrated linear model,0,99.4,15.039815665927463,93.65,5.75,False
+10174,medium,balanced,recalibrated_linear,Recalibrated linear model,1,190.4,0.0,61.65,128.75,False
+10175,medium,balanced,recalibrated_linear,Recalibrated linear model,0,86.4,2.9398156659273837,71.65,14.75,False
+10176,low,balanced,recalibrated_linear,Recalibrated linear model,0,63.4,5.068561671761149,63.4,0.0,True
+10177,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,38.65,1.0223762134253782,38.65,0.0,True
+10178,low,down_peak,recalibrated_linear,Recalibrated linear model,1,126.15,6.1223762134253645,96.4,29.75,False
+10179,low,balanced,recalibrated_linear,Recalibrated linear model,0,54.9,0.0,28.4,26.5,False
+10180,low,balanced,recalibrated_linear,Recalibrated linear model,1,39.65,0.0,39.65,0.0,True
+10181,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,61.65,3.03060681506457,61.65,0.0,True
+10182,low,balanced,recalibrated_linear,Recalibrated linear model,2,91.15,3.592802357733722,91.15,0.0,True
+10183,low,balanced,recalibrated_linear,Recalibrated linear model,2,27.4,0.7806068150645729,25.9,1.5,False
+10184,low,down_peak,recalibrated_linear,Recalibrated linear model,1,20.4,0.1928023577337321,20.4,0.0,True
+10185,low,balanced,recalibrated_linear,Recalibrated linear model,1,57.15,1.0223762134253782,57.15,0.0,True
+10186,low,up_peak,recalibrated_linear,Recalibrated linear model,2,56.9,2.3806068150645725,56.9,0.0,True
+10187,low,balanced,recalibrated_linear,Recalibrated linear model,2,71.9,5.022376213425368,69.9,2.0,False
+10188,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,77.15,1.1428023577337307,77.15,0.0,True
+10189,low,balanced,recalibrated_linear,Recalibrated linear model,0,40.65,1.151814700950362,40.65,0.0,True
+10190,medium,down_peak,recalibrated_linear,Recalibrated linear model,0,180.9,29.945461833658676,49.65,131.25,False
+10191,low,down_peak,recalibrated_linear,Recalibrated linear model,1,38.15,0.937647050666114,38.15,0.0,True
+10192,low,up_peak,recalibrated_linear,Recalibrated linear model,2,59.4,0.3428023577337319,54.9,4.5,False
+10193,low,down_peak,recalibrated_linear,Recalibrated linear model,1,194.9,29.57845812692041,106.65,88.25,False
+10194,low,up_peak,recalibrated_linear,Recalibrated linear model,1,41.15,2.622376213425377,38.65,2.5,False
+10195,medium,down_peak,recalibrated_linear,Recalibrated linear model,2,67.65,2.2223762134253784,67.65,0.0,True
+10196,medium,up_peak,recalibrated_linear,Recalibrated linear model,1,33.9,0.3723762134253776,33.9,0.0,True
+10197,medium,up_peak,recalibrated_linear,Recalibrated linear model,0,68.15,2.3396347196821305,68.15,0.0,True
+10198,medium,up_peak,recalibrated_linear,Recalibrated linear model,2,114.65,11.79280235773376,114.65,0.0,True
+10199,low,up_peak,recalibrated_linear,Recalibrated linear model,1,40.4,0.3723762134253776,40.4,0.0,True
+10200,high,up_peak,recalibrated_linear,Recalibrated linear model,1,199.15,27.522376213425638,169.9,29.25,False
+10201,high,up_peak,recalibrated_linear,Recalibrated linear model,2,26.65,0.8284581269201206,26.65,0.0,True
+10001,medium,balanced,shared_common_power,Shared common-exponent model,1,44.9,0.0,44.9,0.0,True
+10002,low,up_peak,shared_common_power,Shared common-exponent model,2,30.4,1.8806068150645736,30.4,0.0,True
+10003,medium,balanced,shared_common_power,Shared common-exponent model,2,51.15,0.6428023577337316,51.15,0.0,True
+10004,medium,balanced,shared_common_power,Shared common-exponent model,0,35.65,0.4802245113397909,35.65,0.0,True
+10005,medium,balanced,shared_common_power,Shared common-exponent model,1,62.65,1.1806068150645732,41.4,21.25,False
+10006,medium,balanced,shared_common_power,Shared common-exponent model,0,57.9,1.3518147009503625,50.65,7.25,False
+10007,high,down_peak,shared_common_power,Shared common-exponent model,1,200.15,26.13060681506481,146.15,54.0,False
+10008,high,balanced,shared_common_power,Shared common-exponent model,1,156.65,7.430606815064555,130.65,26.0,False
+10009,low,down_peak,shared_common_power,Shared common-exponent model,1,34.4,2.322376213425378,34.4,0.0,True
+10010,medium,down_peak,shared_common_power,Shared common-exponent model,2,47.4,1.4223762134253786,47.4,0.0,True
+10011,low,down_peak,shared_common_power,Shared common-exponent model,1,49.9,1.5784581269201212,49.9,0.0,True
+10012,high,balanced,shared_common_power,Shared common-exponent model,1,58.65,1.1806068150645732,58.65,0.0,True
+10013,low,balanced,shared_common_power,Shared common-exponent model,1,40.15,0.7806068150645729,40.15,0.0,True
+10014,medium,balanced,shared_common_power,Shared common-exponent model,0,72.4,0.0685616717611643,72.4,0.0,True
+10015,medium,balanced,shared_common_power,Shared common-exponent model,2,67.4,1.34280235773373,67.4,0.0,True
+10016,medium,balanced,shared_common_power,Shared common-exponent model,1,25.15,0.0,25.15,0.0,True
+10017,medium,up_peak,shared_common_power,Shared common-exponent model,2,71.15,2.0428023577337275,71.15,0.0,True
+10018,low,balanced,shared_common_power,Shared common-exponent model,1,52.4,0.6223762134253779,52.4,0.0,True
+10019,high,balanced,shared_common_power,Shared common-exponent model,0,41.65,1.7398156659273865,31.15,10.5,False
+10020,low,balanced,shared_common_power,Shared common-exponent model,0,25.4,0.1398156659273855,25.4,0.0,True
+10021,medium,down_peak,shared_common_power,Shared common-exponent model,1,198.4,3.872376213425373,96.15,102.25,False
+10022,low,balanced,shared_common_power,Shared common-exponent model,0,31.9,0.0,31.9,0.0,True
+10023,low,down_peak,shared_common_power,Shared common-exponent model,0,174.9,12.48612334734373,59.65,115.25,False
+10024,low,balanced,shared_common_power,Shared common-exponent model,0,33.65,1.86856167176116,33.65,0.0,True
+10025,low,up_peak,shared_common_power,Shared common-exponent model,0,48.4,0.1511363617359611,48.4,0.0,True
+10026,low,balanced,shared_common_power,Shared common-exponent model,2,45.65,0.0,45.65,0.0,True
+10027,high,up_peak,shared_common_power,Shared common-exponent model,0,156.65,23.65716843017239,156.65,0.0,True
+10028,high,up_peak,shared_common_power,Shared common-exponent model,0,240.9,25.751136361736197,125.65,115.25,False
+10029,medium,up_peak,shared_common_power,Shared common-exponent model,2,32.15,0.6223762134253779,32.15,0.0,True
+10030,medium,balanced,shared_common_power,Shared common-exponent model,1,47.15,3.08060681506457,47.15,0.0,True
+10031,medium,up_peak,shared_common_power,Shared common-exponent model,1,175.4,25.72237621342561,110.65,64.75,False
+10032,high,up_peak,shared_common_power,Shared common-exponent model,2,39.15,0.5284581269201203,39.15,0.0,True
+10033,low,up_peak,shared_common_power,Shared common-exponent model,1,59.15,1.0223762134253782,59.15,0.0,True
+10034,low,down_peak,shared_common_power,Shared common-exponent model,2,70.9,3.487647050666105,70.9,0.0,True
+10035,medium,down_peak,shared_common_power,Shared common-exponent model,0,170.15,12.350931937436696,39.15,131.0,False
+10036,medium,down_peak,shared_common_power,Shared common-exponent model,2,68.4,3.122376213425375,68.4,0.0,True
+10037,low,down_peak,shared_common_power,Shared common-exponent model,0,42.15,1.7879799240250285,26.4,15.75,False
+10038,high,balanced,shared_common_power,Shared common-exponent model,1,50.65,0.2306068150645727,32.4,18.25,False
+10039,medium,balanced,shared_common_power,Shared common-exponent model,2,29.4,1.1806068150645732,29.4,0.0,True
+10040,high,up_peak,shared_common_power,Shared common-exponent model,0,52.9,1.251136361735962,52.9,0.0,True
+10041,low,up_peak,shared_common_power,Shared common-exponent model,2,61.15,1.2928023577337302,53.4,7.75,False
+10042,medium,down_peak,shared_common_power,Shared common-exponent model,2,123.15,0.0428023577337323,101.4,21.75,False
+10043,low,balanced,shared_common_power,Shared common-exponent model,1,31.15,0.1928023577337321,31.15,0.0,True
+10044,low,down_peak,shared_common_power,Shared common-exponent model,2,26.9,1.0223762134253782,26.9,0.0,True
+10045,medium,balanced,shared_common_power,Shared common-exponent model,2,161.65,24.32237621342559,116.4,45.25,False
+10046,low,up_peak,shared_common_power,Shared common-exponent model,1,60.65,3.330606815064569,42.4,18.25,False
+10047,medium,balanced,shared_common_power,Shared common-exponent model,2,58.65,2.1306068150645734,58.65,0.0,True
+10048,medium,balanced,shared_common_power,Shared common-exponent model,2,52.4,3.4428023577337226,52.4,0.0,True
+10049,high,balanced,shared_common_power,Shared common-exponent model,1,170.15,0.0,58.15,112.0,False
+10050,medium,up_peak,shared_common_power,Shared common-exponent model,0,95.4,12.85113636173601,85.4,10.0,False
+10051,low,up_peak,shared_common_power,Shared common-exponent model,1,74.9,7.642802357733708,65.15,9.75,False
+10052,low,balanced,shared_common_power,Shared common-exponent model,1,58.15,5.4806068150645615,58.15,0.0,True
+10053,medium,balanced,shared_common_power,Shared common-exponent model,1,24.4,0.0,24.4,0.0,True
+10054,high,down_peak,shared_common_power,Shared common-exponent model,1,227.65,33.992802357733936,196.65,31.0,False
+10055,medium,balanced,shared_common_power,Shared common-exponent model,2,32.15,0.4928023577337317,32.15,0.0,True
+10056,low,down_peak,shared_common_power,Shared common-exponent model,0,80.65,10.686123347343704,48.15,32.50000000000001,False
+10057,medium,up_peak,shared_common_power,Shared common-exponent model,2,234.9,33.378458126920364,71.4,163.5,False
+10058,medium,down_peak,shared_common_power,Shared common-exponent model,1,161.15,11.542802357733756,31.4,129.75,False
+10059,high,up_peak,shared_common_power,Shared common-exponent model,1,72.4,3.2723762134253747,72.4,0.0,True
+10060,high,balanced,shared_common_power,Shared common-exponent model,1,150.65,13.930606815064635,98.4,52.25,False
+10061,medium,balanced,shared_common_power,Shared common-exponent model,1,60.4,0.4723762134253777,60.4,0.0,True
+10062,medium,down_peak,shared_common_power,Shared common-exponent model,2,58.9,2.7723762134253764,58.9,0.0,True
+10063,medium,balanced,shared_common_power,Shared common-exponent model,0,164.15,1.1155714198088351,153.65,10.5,False
+10064,medium,down_peak,shared_common_power,Shared common-exponent model,2,68.4,1.4223762134253786,68.4,0.0,True
+10065,high,down_peak,shared_common_power,Shared common-exponent model,0,196.9,17.800931937436772,34.15,162.75,False
+10066,high,balanced,shared_common_power,Shared common-exponent model,1,175.4,25.780606815064804,161.65,13.75,False
+10067,low,up_peak,shared_common_power,Shared common-exponent model,0,85.15,3.8506528234488178,85.15,0.0,True
+10068,low,up_peak,shared_common_power,Shared common-exponent model,2,50.4,0.937647050666114,50.4,0.0,True
+10069,low,balanced,shared_common_power,Shared common-exponent model,2,41.15,3.042802357733724,41.15,0.0,True
+10070,high,up_peak,shared_common_power,Shared common-exponent model,2,213.15,34.3376470506663,126.15,87.0,False
+10071,high,balanced,shared_common_power,Shared common-exponent model,1,43.15,0.3806068150645727,43.15,0.0,True
+10072,high,up_peak,shared_common_power,Shared common-exponent model,2,238.4,26.37845812692036,189.15,49.25,False
+10073,medium,down_peak,shared_common_power,Shared common-exponent model,1,56.15,0.8928023577337313,56.15,0.0,True
+10074,low,balanced,shared_common_power,Shared common-exponent model,1,43.65,2.180606815064573,43.65,0.0,True
+10075,low,balanced,shared_common_power,Shared common-exponent model,1,32.65,0.3806068150645727,22.15,10.5,False
+10076,medium,balanced,shared_common_power,Shared common-exponent model,0,130.65,14.63981566592746,130.65,0.0,True
+10077,medium,up_peak,shared_common_power,Shared common-exponent model,2,68.9,2.8428023577337247,68.9,0.0,True
+10078,low,down_peak,shared_common_power,Shared common-exponent model,0,33.4,0.0685616717611643,33.4,0.0,True
+10079,low,up_peak,shared_common_power,Shared common-exponent model,0,148.4,10.956132454964424,38.65,109.75,False
+10080,high,balanced,shared_common_power,Shared common-exponent model,1,55.4,0.0,55.4,0.0,True
+10081,medium,balanced,shared_common_power,Shared common-exponent model,2,99.4,13.172376213425432,77.4,22.0,False
+10082,low,balanced,shared_common_power,Shared common-exponent model,0,58.65,4.451814700950354,52.15,6.5,False
+10083,low,down_peak,shared_common_power,Shared common-exponent model,2,47.4,0.1723762134253774,47.4,0.0,True
+10084,high,balanced,shared_common_power,Shared common-exponent model,0,71.9,0.0,71.9,0.0,True
+10085,medium,down_peak,shared_common_power,Shared common-exponent model,2,67.9,0.7784581269201205,61.9,6.000000000000007,False
+10086,low,balanced,shared_common_power,Shared common-exponent model,2,33.15,0.3806068150645727,33.15,0.0,True
+10087,medium,balanced,shared_common_power,Shared common-exponent model,2,115.15,0.0306068150645727,106.65,8.5,False
+10088,medium,balanced,shared_common_power,Shared common-exponent model,0,147.65,0.0,112.9,34.75,False
+10089,medium,down_peak,shared_common_power,Shared common-exponent model,0,56.65,2.907168430172189,56.65,0.0,True
+10090,medium,balanced,shared_common_power,Shared common-exponent model,2,64.65,1.7806068150645735,54.4,10.250000000000007,False
+10091,medium,balanced,shared_common_power,Shared common-exponent model,0,55.9,3.7018147009503566,55.9,0.0,True
+10092,low,balanced,shared_common_power,Shared common-exponent model,1,49.9,1.4928023577337295,49.9,0.0,True
+10093,low,up_peak,shared_common_power,Shared common-exponent model,1,102.15,7.37237621342536,102.15,0.0,True
+10094,high,balanced,shared_common_power,Shared common-exponent model,2,89.65,5.242802357733717,65.65,24.0,False
+10095,low,balanced,shared_common_power,Shared common-exponent model,0,42.4,0.0518147009503616,42.4,0.0,True
+10096,medium,up_peak,shared_common_power,Shared common-exponent model,2,29.65,0.3223762134253776,29.65,0.0,True
+10097,low,up_peak,shared_common_power,Shared common-exponent model,0,71.9,7.301814700950344,69.15,2.75,False
+10098,high,balanced,shared_common_power,Shared common-exponent model,2,63.15,2.3928023577337263,63.15,0.0,True
+10099,low,down_peak,shared_common_power,Shared common-exponent model,1,60.15,1.842802357733728,60.15,0.0,True
+10100,high,balanced,shared_common_power,Shared common-exponent model,1,46.9,1.3806068150645734,46.9,0.0,True
+10101,medium,up_peak,shared_common_power,Shared common-exponent model,2,53.4,4.128458126920115,53.4,0.0,True
+10102,low,balanced,shared_common_power,Shared common-exponent model,1,41.15,3.2428023577337237,41.15,0.0,True
+10103,medium,down_peak,shared_common_power,Shared common-exponent model,0,202.9,16.868633994875314,66.9,136.0,False
+10104,high,balanced,shared_common_power,Shared common-exponent model,2,29.9,1.5806068150645736,29.9,0.0,True
+10105,medium,down_peak,shared_common_power,Shared common-exponent model,1,67.15,3.5223762134253738,67.15,0.0,True
+10106,high,down_peak,shared_common_power,Shared common-exponent model,2,59.65,1.2928023577337302,59.65,0.0,True
+10107,low,down_peak,shared_common_power,Shared common-exponent model,0,83.4,0.1185616717611643,83.4,0.0,True
+10108,low,balanced,shared_common_power,Shared common-exponent model,0,39.9,0.6898156659273855,39.9,0.0,True
+10109,medium,balanced,shared_common_power,Shared common-exponent model,0,25.4,0.0518147009503616,25.4,0.0,True
+10110,low,up_peak,shared_common_power,Shared common-exponent model,1,66.15,3.5876470506661047,66.15,0.0,True
+10111,low,up_peak,shared_common_power,Shared common-exponent model,1,34.15,0.3806068150645727,34.15,0.0,True
+10112,medium,down_peak,shared_common_power,Shared common-exponent model,2,57.65,0.8784581269201206,49.4,8.25,False
+10113,medium,balanced,shared_common_power,Shared common-exponent model,1,49.4,0.0,49.4,0.0,True
+10114,medium,down_peak,shared_common_power,Shared common-exponent model,2,38.15,1.1806068150645732,32.9,5.25,False
+10115,medium,up_peak,shared_common_power,Shared common-exponent model,1,50.65,2.1723762134253786,50.65,0.0,True
+10116,high,down_peak,shared_common_power,Shared common-exponent model,2,46.65,3.0784581269201183,46.65,0.0,True
+10117,medium,balanced,shared_common_power,Shared common-exponent model,1,60.65,1.6806068150645737,60.65,0.0,True
+10118,low,balanced,shared_common_power,Shared common-exponent model,2,62.4,5.042802357733717,62.4,0.0,True
+10119,medium,balanced,shared_common_power,Shared common-exponent model,1,170.9,16.680606815064674,57.4,113.5,False
+10120,low,balanced,shared_common_power,Shared common-exponent model,1,77.4,4.24280235773372,77.4,0.0,True
+10121,low,down_peak,shared_common_power,Shared common-exponent model,0,42.15,1.2009319374366554,42.15,0.0,True
+10122,high,up_peak,shared_common_power,Shared common-exponent model,1,43.15,0.1723762134253774,43.15,0.0,True
+10123,medium,up_peak,shared_common_power,Shared common-exponent model,1,43.9,1.0223762134253782,43.9,0.0,True
+10124,low,balanced,shared_common_power,Shared common-exponent model,2,42.65,0.3928023577337319,42.65,0.0,True
+10125,medium,balanced,shared_common_power,Shared common-exponent model,0,57.4,4.7018147009503535,57.4,0.0,True
+10126,medium,balanced,shared_common_power,Shared common-exponent model,1,80.9,4.842802357733718,73.4,7.5,False
+10127,medium,balanced,shared_common_power,Shared common-exponent model,0,185.65,14.95181470095044,54.4,131.25,False
+10128,high,up_peak,shared_common_power,Shared common-exponent model,0,205.65,36.72193119896101,42.65,163.0,False
+10129,medium,balanced,shared_common_power,Shared common-exponent model,0,69.65,1.8185616717611603,69.65,0.0,True
+10130,medium,down_peak,shared_common_power,Shared common-exponent model,1,49.4,1.4784581269201211,49.4,0.0,True
+10131,high,balanced,shared_common_power,Shared common-exponent model,0,69.15,2.0398156659273865,53.4,15.750000000000007,False
+10132,low,up_peak,shared_common_power,Shared common-exponent model,1,57.9,0.4428023577337318,57.9,0.0,True
+10133,medium,up_peak,shared_common_power,Shared common-exponent model,0,48.65,2.145461833658384,48.65,0.0,True
+10134,low,down_peak,shared_common_power,Shared common-exponent model,0,68.9,0.5009319374366545,63.15,5.750000000000007,False
+10135,medium,balanced,shared_common_power,Shared common-exponent model,0,30.4,0.0,30.4,0.0,True
+10136,low,balanced,shared_common_power,Shared common-exponent model,1,165.65,11.98060681506461,44.65,121.0,False
+10137,low,down_peak,shared_common_power,Shared common-exponent model,1,81.65,5.722376213425366,81.65,0.0,True
+10138,medium,balanced,shared_common_power,Shared common-exponent model,0,71.65,0.9011363617359618,71.65,0.0,True
+10139,medium,balanced,shared_common_power,Shared common-exponent model,1,36.15,1.0806068150645731,36.15,0.0,True
+10140,medium,balanced,shared_common_power,Shared common-exponent model,0,52.4,1.2185616717611625,52.4,0.0,True
+10141,high,down_peak,shared_common_power,Shared common-exponent model,2,216.65,18.922376213425505,132.4,84.25,False
+10142,low,balanced,shared_common_power,Shared common-exponent model,1,69.9,5.622376213425366,34.4,35.50000000000001,False
+10143,high,balanced,shared_common_power,Shared common-exponent model,2,61.15,4.030606815064567,61.15,0.0,True
+10144,low,down_peak,shared_common_power,Shared common-exponent model,2,92.65,9.928458126920129,49.15,43.50000000000001,False
+10145,low,balanced,shared_common_power,Shared common-exponent model,1,131.15,0.0,97.9,33.25,False
+10146,low,up_peak,shared_common_power,Shared common-exponent model,1,30.9,2.092802357733728,29.9,1.0,False
+10147,high,down_peak,shared_common_power,Shared common-exponent model,2,175.15,28.32237621342564,137.15,38.0,False
+10148,medium,balanced,shared_common_power,Shared common-exponent model,0,52.4,0.7518147009503617,52.4,0.0,True
+10149,low,down_peak,shared_common_power,Shared common-exponent model,1,45.65,0.3723762134253776,41.65,4.0,False
+10150,medium,balanced,shared_common_power,Shared common-exponent model,0,56.15,3.851814700950356,56.15,0.0,True
+10151,high,up_peak,shared_common_power,Shared common-exponent model,2,72.4,2.2223762134253784,72.4,0.0,True
+10152,low,balanced,shared_common_power,Shared common-exponent model,2,27.15,0.2999999999999999,27.15,0.0,True
+10153,medium,down_peak,shared_common_power,Shared common-exponent model,0,141.9,0.4509319374366546,141.9,0.0,True
+10154,high,balanced,shared_common_power,Shared common-exponent model,2,110.15,12.330606815064614,110.15,0.0,True
+10155,low,balanced,shared_common_power,Shared common-exponent model,2,58.4,4.130606815064566,58.4,0.0,True
+10156,low,balanced,shared_common_power,Shared common-exponent model,2,89.65,8.94280235773372,89.65,0.0,True
+10157,low,balanced,shared_common_power,Shared common-exponent model,0,67.4,0.1185616717611643,67.4,0.0,True
+10158,low,balanced,shared_common_power,Shared common-exponent model,2,47.9,0.0,47.9,0.0,True
+10159,low,balanced,shared_common_power,Shared common-exponent model,1,43.65,2.292802357733726,43.65,0.0,True
+10160,low,balanced,shared_common_power,Shared common-exponent model,2,32.15,1.842802357733728,32.15,0.0,True
+10161,medium,up_peak,shared_common_power,Shared common-exponent model,0,39.9,0.8061324549644064,39.9,0.0,True
+10162,medium,down_peak,shared_common_power,Shared common-exponent model,1,176.65,28.737647050666386,90.15,86.5,False
+10163,medium,balanced,shared_common_power,Shared common-exponent model,0,185.15,14.301814700950432,146.65,38.5,False
+10164,low,balanced,shared_common_power,Shared common-exponent model,2,58.9,0.0,58.9,0.0,True
+10165,high,balanced,shared_common_power,Shared common-exponent model,2,74.65,0.0928023577337323,74.65,0.0,True
+10166,high,balanced,shared_common_power,Shared common-exponent model,1,151.65,0.0,124.4,27.25,False
+10167,low,balanced,shared_common_power,Shared common-exponent model,2,49.9,0.0,39.15,10.75,False
+10168,low,up_peak,shared_common_power,Shared common-exponent model,2,42.15,1.4784581269201211,42.15,0.0,True
+10169,low,up_peak,shared_common_power,Shared common-exponent model,1,29.15,0.0928023577337323,23.9,5.25,False
+10170,high,down_peak,shared_common_power,Shared common-exponent model,1,193.15,19.172376213425515,109.9,83.25,False
+10171,high,up_peak,shared_common_power,Shared common-exponent model,1,39.65,0.9928023577337312,38.4,1.25,False
+10172,medium,balanced,shared_common_power,Shared common-exponent model,0,167.4,9.95181470095037,53.4,114.0,False
+10173,medium,balanced,shared_common_power,Shared common-exponent model,0,99.4,15.039815665927463,93.65,5.75,False
+10174,medium,balanced,shared_common_power,Shared common-exponent model,1,190.4,0.0,61.65,128.75,False
+10175,medium,balanced,shared_common_power,Shared common-exponent model,0,86.4,2.9398156659273837,71.65,14.75,False
+10176,low,balanced,shared_common_power,Shared common-exponent model,0,63.4,5.068561671761149,63.4,0.0,True
+10177,medium,up_peak,shared_common_power,Shared common-exponent model,2,38.65,1.0223762134253782,38.65,0.0,True
+10178,low,down_peak,shared_common_power,Shared common-exponent model,1,126.15,6.1223762134253645,96.4,29.75,False
+10179,low,balanced,shared_common_power,Shared common-exponent model,0,54.9,0.0,28.4,26.5,False
+10180,low,balanced,shared_common_power,Shared common-exponent model,1,39.65,0.0,39.65,0.0,True
+10181,medium,down_peak,shared_common_power,Shared common-exponent model,2,61.65,3.03060681506457,61.65,0.0,True
+10182,low,balanced,shared_common_power,Shared common-exponent model,2,91.15,3.592802357733722,91.15,0.0,True
+10183,low,balanced,shared_common_power,Shared common-exponent model,2,27.4,0.7806068150645729,25.9,1.5,False
+10184,low,down_peak,shared_common_power,Shared common-exponent model,1,20.4,0.1928023577337321,20.4,0.0,True
+10185,low,balanced,shared_common_power,Shared common-exponent model,1,57.15,1.0223762134253782,57.15,0.0,True
+10186,low,up_peak,shared_common_power,Shared common-exponent model,2,56.9,2.3806068150645725,56.9,0.0,True
+10187,low,balanced,shared_common_power,Shared common-exponent model,2,71.9,5.022376213425368,69.9,2.0,False
+10188,medium,down_peak,shared_common_power,Shared common-exponent model,2,77.15,1.1428023577337307,77.15,0.0,True
+10189,low,balanced,shared_common_power,Shared common-exponent model,0,40.65,1.151814700950362,40.65,0.0,True
+10190,medium,down_peak,shared_common_power,Shared common-exponent model,0,180.9,29.945461833658676,49.65,131.25,False
+10191,low,down_peak,shared_common_power,Shared common-exponent model,1,38.15,0.937647050666114,38.15,0.0,True
+10192,low,up_peak,shared_common_power,Shared common-exponent model,2,59.4,0.3428023577337319,54.9,4.5,False
+10193,low,down_peak,shared_common_power,Shared common-exponent model,1,194.9,29.57845812692041,106.65,88.25,False
+10194,low,up_peak,shared_common_power,Shared common-exponent model,1,41.15,2.622376213425377,38.65,2.5,False
+10195,medium,down_peak,shared_common_power,Shared common-exponent model,2,67.65,2.2223762134253784,67.65,0.0,True
+10196,medium,up_peak,shared_common_power,Shared common-exponent model,1,33.9,0.3723762134253776,33.9,0.0,True
+10197,medium,up_peak,shared_common_power,Shared common-exponent model,0,68.15,2.3396347196821305,68.15,0.0,True
+10198,medium,up_peak,shared_common_power,Shared common-exponent model,2,114.65,11.79280235773376,114.65,0.0,True
+10199,low,up_peak,shared_common_power,Shared common-exponent model,1,40.4,0.3723762134253776,40.4,0.0,True
+10200,high,up_peak,shared_common_power,Shared common-exponent model,1,199.15,27.522376213425638,169.9,29.25,False
+10201,high,up_peak,shared_common_power,Shared common-exponent model,2,26.65,0.8284581269201206,26.65,0.0,True
+10001,medium,balanced,shared_term_power,Shared term-specific power model,1,44.9,0.0,44.9,0.0,True
+10002,low,up_peak,shared_term_power,Shared term-specific power model,2,30.4,1.8806068150645736,30.4,0.0,True
+10003,medium,balanced,shared_term_power,Shared term-specific power model,2,51.15,0.6428023577337316,51.15,0.0,True
+10004,medium,balanced,shared_term_power,Shared term-specific power model,0,35.65,0.4802245113397909,35.65,0.0,True
+10005,medium,balanced,shared_term_power,Shared term-specific power model,1,62.65,1.1806068150645732,41.4,21.25,False
+10006,medium,balanced,shared_term_power,Shared term-specific power model,1,50.65,2.6806068150645714,50.65,0.0,True
+10007,high,down_peak,shared_term_power,Shared term-specific power model,1,200.15,26.13060681506481,146.15,54.0,False
+10008,high,balanced,shared_term_power,Shared term-specific power model,1,156.65,7.430606815064555,130.65,26.0,False
+10009,low,down_peak,shared_term_power,Shared term-specific power model,1,34.4,2.322376213425378,34.4,0.0,True
+10010,medium,down_peak,shared_term_power,Shared term-specific power model,2,47.4,1.4223762134253786,47.4,0.0,True
+10011,low,down_peak,shared_term_power,Shared term-specific power model,1,49.9,1.5784581269201212,49.9,0.0,True
+10012,high,balanced,shared_term_power,Shared term-specific power model,1,58.65,1.1806068150645732,58.65,0.0,True
+10013,low,balanced,shared_term_power,Shared term-specific power model,1,40.15,0.7806068150645729,40.15,0.0,True
+10014,medium,balanced,shared_term_power,Shared term-specific power model,0,72.4,0.0685616717611643,72.4,0.0,True
+10015,medium,balanced,shared_term_power,Shared term-specific power model,2,67.4,1.34280235773373,67.4,0.0,True
+10016,medium,balanced,shared_term_power,Shared term-specific power model,1,25.15,0.0,25.15,0.0,True
+10017,medium,up_peak,shared_term_power,Shared term-specific power model,2,71.15,2.0428023577337275,71.15,0.0,True
+10018,low,balanced,shared_term_power,Shared term-specific power model,1,52.4,0.6223762134253779,52.4,0.0,True
+10019,high,balanced,shared_term_power,Shared term-specific power model,0,41.65,1.7398156659273865,31.15,10.5,False
+10020,low,balanced,shared_term_power,Shared term-specific power model,0,25.4,0.1398156659273855,25.4,0.0,True
+10021,medium,down_peak,shared_term_power,Shared term-specific power model,1,198.4,3.872376213425373,96.15,102.25,False
+10022,low,balanced,shared_term_power,Shared term-specific power model,0,31.9,0.0,31.9,0.0,True
+10023,low,down_peak,shared_term_power,Shared term-specific power model,2,59.65,5.192802357733717,59.65,0.0,True
+10024,low,balanced,shared_term_power,Shared term-specific power model,2,94.4,0.1806068150645727,33.65,60.75000000000001,False
+10025,low,up_peak,shared_term_power,Shared term-specific power model,0,48.4,0.1511363617359611,48.4,0.0,True
+10026,low,balanced,shared_term_power,Shared term-specific power model,2,45.65,0.0,45.65,0.0,True
+10027,high,up_peak,shared_term_power,Shared term-specific power model,2,196.65,26.02845812692036,156.65,40.0,False
+10028,high,up_peak,shared_term_power,Shared term-specific power model,0,240.9,25.751136361736197,125.65,115.25,False
+10029,medium,up_peak,shared_term_power,Shared term-specific power model,2,32.15,0.6223762134253779,32.15,0.0,True
+10030,medium,balanced,shared_term_power,Shared term-specific power model,1,47.15,3.08060681506457,47.15,0.0,True
+10031,medium,up_peak,shared_term_power,Shared term-specific power model,1,175.4,25.72237621342561,110.65,64.75,False
+10032,high,up_peak,shared_term_power,Shared term-specific power model,2,39.15,0.5284581269201203,39.15,0.0,True
+10033,low,up_peak,shared_term_power,Shared term-specific power model,1,59.15,1.0223762134253782,59.15,0.0,True
+10034,low,down_peak,shared_term_power,Shared term-specific power model,0,78.65,5.2009319374366445,70.9,7.75,False
+10035,medium,down_peak,shared_term_power,Shared term-specific power model,1,39.15,0.922376213425378,39.15,0.0,True
+10036,medium,down_peak,shared_term_power,Shared term-specific power model,2,68.4,3.122376213425375,68.4,0.0,True
+10037,low,down_peak,shared_term_power,Shared term-specific power model,1,26.4,1.0223762134253782,26.4,0.0,True
+10038,high,balanced,shared_term_power,Shared term-specific power model,1,50.65,0.2306068150645727,32.4,18.25,False
+10039,medium,balanced,shared_term_power,Shared term-specific power model,2,29.4,1.1806068150645732,29.4,0.0,True
+10040,high,up_peak,shared_term_power,Shared term-specific power model,0,52.9,1.251136361735962,52.9,0.0,True
+10041,low,up_peak,shared_term_power,Shared term-specific power model,2,61.15,1.2928023577337302,53.4,7.75,False
+10042,medium,down_peak,shared_term_power,Shared term-specific power model,2,123.15,0.0428023577337323,101.4,21.75,False
+10043,low,balanced,shared_term_power,Shared term-specific power model,1,31.15,0.1928023577337321,31.15,0.0,True
+10044,low,down_peak,shared_term_power,Shared term-specific power model,2,26.9,1.0223762134253782,26.9,0.0,True
+10045,medium,balanced,shared_term_power,Shared term-specific power model,1,183.15,10.180606815064584,116.4,66.75,False
+10046,low,up_peak,shared_term_power,Shared term-specific power model,1,60.65,3.330606815064569,42.4,18.25,False
+10047,medium,balanced,shared_term_power,Shared term-specific power model,2,58.65,2.1306068150645734,58.65,0.0,True
+10048,medium,balanced,shared_term_power,Shared term-specific power model,2,52.4,3.4428023577337226,52.4,0.0,True
+10049,high,balanced,shared_term_power,Shared term-specific power model,1,170.15,0.0,58.15,112.0,False
+10050,medium,up_peak,shared_term_power,Shared term-specific power model,0,95.4,12.85113636173601,85.4,10.0,False
+10051,low,up_peak,shared_term_power,Shared term-specific power model,1,74.9,7.642802357733708,65.15,9.75,False
+10052,low,balanced,shared_term_power,Shared term-specific power model,1,58.15,5.4806068150645615,58.15,0.0,True
+10053,medium,balanced,shared_term_power,Shared term-specific power model,1,24.4,0.0,24.4,0.0,True
+10054,high,down_peak,shared_term_power,Shared term-specific power model,1,227.65,33.992802357733936,196.65,31.0,False
+10055,medium,balanced,shared_term_power,Shared term-specific power model,1,44.9,0.6806068150645728,32.15,12.75,False
+10056,low,down_peak,shared_term_power,Shared term-specific power model,0,80.65,10.686123347343704,48.15,32.50000000000001,False
+10057,medium,up_peak,shared_term_power,Shared term-specific power model,1,71.4,1.0723762134253785,71.4,0.0,True
+10058,medium,down_peak,shared_term_power,Shared term-specific power model,1,161.15,11.542802357733756,31.4,129.75,False
+10059,high,up_peak,shared_term_power,Shared term-specific power model,1,72.4,3.2723762134253747,72.4,0.0,True
+10060,high,balanced,shared_term_power,Shared term-specific power model,1,150.65,13.930606815064635,98.4,52.25,False
+10061,medium,balanced,shared_term_power,Shared term-specific power model,1,60.4,0.4723762134253777,60.4,0.0,True
+10062,medium,down_peak,shared_term_power,Shared term-specific power model,2,58.9,2.7723762134253764,58.9,0.0,True
+10063,medium,balanced,shared_term_power,Shared term-specific power model,0,164.15,1.1155714198088351,153.65,10.5,False
+10064,medium,down_peak,shared_term_power,Shared term-specific power model,2,68.4,1.4223762134253786,68.4,0.0,True
+10065,high,down_peak,shared_term_power,Shared term-specific power model,1,34.15,1.0223762134253782,34.15,0.0,True
+10066,high,balanced,shared_term_power,Shared term-specific power model,1,175.4,25.780606815064804,161.65,13.75,False
+10067,low,up_peak,shared_term_power,Shared term-specific power model,0,85.15,3.8506528234488178,85.15,0.0,True
+10068,low,up_peak,shared_term_power,Shared term-specific power model,2,50.4,0.937647050666114,50.4,0.0,True
+10069,low,balanced,shared_term_power,Shared term-specific power model,2,41.15,3.042802357733724,41.15,0.0,True
+10070,high,up_peak,shared_term_power,Shared term-specific power model,1,188.65,26.892802357733974,126.15,62.5,False
+10071,high,balanced,shared_term_power,Shared term-specific power model,1,43.15,0.3806068150645727,43.15,0.0,True
+10072,high,up_peak,shared_term_power,Shared term-specific power model,2,238.4,26.37845812692036,189.15,49.25,False
+10073,medium,down_peak,shared_term_power,Shared term-specific power model,1,56.15,0.8928023577337313,56.15,0.0,True
+10074,low,balanced,shared_term_power,Shared term-specific power model,1,43.65,2.180606815064573,43.65,0.0,True
+10075,low,balanced,shared_term_power,Shared term-specific power model,1,32.65,0.3806068150645727,22.15,10.5,False
+10076,medium,balanced,shared_term_power,Shared term-specific power model,2,132.9,12.580606815064618,130.65,2.25,False
+10077,medium,up_peak,shared_term_power,Shared term-specific power model,2,68.9,2.8428023577337247,68.9,0.0,True
+10078,low,down_peak,shared_term_power,Shared term-specific power model,1,44.9,2.530606815064572,33.4,11.5,False
+10079,low,up_peak,shared_term_power,Shared term-specific power model,0,148.4,10.956132454964424,38.65,109.75,False
+10080,high,balanced,shared_term_power,Shared term-specific power model,1,55.4,0.0,55.4,0.0,True
+10081,medium,balanced,shared_term_power,Shared term-specific power model,2,99.4,13.172376213425432,77.4,22.0,False
+10082,low,balanced,shared_term_power,Shared term-specific power model,1,62.65,1.5806068150645736,52.15,10.5,False
+10083,low,down_peak,shared_term_power,Shared term-specific power model,2,47.4,0.1723762134253774,47.4,0.0,True
+10084,high,balanced,shared_term_power,Shared term-specific power model,0,71.9,0.0,71.9,0.0,True
+10085,medium,down_peak,shared_term_power,Shared term-specific power model,1,61.9,4.34280235773372,61.9,0.0,True
+10086,low,balanced,shared_term_power,Shared term-specific power model,2,33.15,0.3806068150645727,33.15,0.0,True
+10087,medium,balanced,shared_term_power,Shared term-specific power model,2,115.15,0.0306068150645727,106.65,8.5,False
+10088,medium,balanced,shared_term_power,Shared term-specific power model,0,147.65,0.0,112.9,34.75,False
+10089,medium,down_peak,shared_term_power,Shared term-specific power model,1,207.4,13.492802357733783,56.65,150.75,False
+10090,medium,balanced,shared_term_power,Shared term-specific power model,2,64.65,1.7806068150645735,54.4,10.250000000000007,False
+10091,medium,balanced,shared_term_power,Shared term-specific power model,0,55.9,3.7018147009503566,55.9,0.0,True
+10092,low,balanced,shared_term_power,Shared term-specific power model,1,49.9,1.4928023577337295,49.9,0.0,True
+10093,low,up_peak,shared_term_power,Shared term-specific power model,1,102.15,7.37237621342536,102.15,0.0,True
+10094,high,balanced,shared_term_power,Shared term-specific power model,2,89.65,5.242802357733717,65.65,24.0,False
+10095,low,balanced,shared_term_power,Shared term-specific power model,0,42.4,0.0518147009503616,42.4,0.0,True
+10096,medium,up_peak,shared_term_power,Shared term-specific power model,2,29.65,0.3223762134253776,29.65,0.0,True
+10097,low,up_peak,shared_term_power,Shared term-specific power model,0,71.9,7.301814700950344,69.15,2.75,False
+10098,high,balanced,shared_term_power,Shared term-specific power model,2,63.15,2.3928023577337263,63.15,0.0,True
+10099,low,down_peak,shared_term_power,Shared term-specific power model,1,60.15,1.842802357733728,60.15,0.0,True
+10100,high,balanced,shared_term_power,Shared term-specific power model,1,46.9,1.3806068150645734,46.9,0.0,True
+10101,medium,up_peak,shared_term_power,Shared term-specific power model,0,65.15,5.95065282344881,53.4,11.750000000000007,False
+10102,low,balanced,shared_term_power,Shared term-specific power model,1,41.15,3.2428023577337237,41.15,0.0,True
+10103,medium,down_peak,shared_term_power,Shared term-specific power model,1,66.9,3.472376213425374,66.9,0.0,True
+10104,high,balanced,shared_term_power,Shared term-specific power model,2,29.9,1.5806068150645736,29.9,0.0,True
+10105,medium,down_peak,shared_term_power,Shared term-specific power model,1,67.15,3.5223762134253738,67.15,0.0,True
+10106,high,down_peak,shared_term_power,Shared term-specific power model,2,59.65,1.2928023577337302,59.65,0.0,True
+10107,low,down_peak,shared_term_power,Shared term-specific power model,0,83.4,0.1185616717611643,83.4,0.0,True
+10108,low,balanced,shared_term_power,Shared term-specific power model,0,39.9,0.6898156659273855,39.9,0.0,True
+10109,medium,balanced,shared_term_power,Shared term-specific power model,0,25.4,0.0518147009503616,25.4,0.0,True
+10110,low,up_peak,shared_term_power,Shared term-specific power model,1,66.15,3.5876470506661047,66.15,0.0,True
+10111,low,up_peak,shared_term_power,Shared term-specific power model,1,34.15,0.3806068150645727,34.15,0.0,True
+10112,medium,down_peak,shared_term_power,Shared term-specific power model,2,57.65,0.8784581269201206,49.4,8.25,False
+10113,medium,balanced,shared_term_power,Shared term-specific power model,1,49.4,0.0,49.4,0.0,True
+10114,medium,down_peak,shared_term_power,Shared term-specific power model,2,38.15,1.1806068150645732,32.9,5.25,False
+10115,medium,up_peak,shared_term_power,Shared term-specific power model,1,50.65,2.1723762134253786,50.65,0.0,True
+10116,high,down_peak,shared_term_power,Shared term-specific power model,2,46.65,3.0784581269201183,46.65,0.0,True
+10117,medium,balanced,shared_term_power,Shared term-specific power model,1,60.65,1.6806068150645737,60.65,0.0,True
+10118,low,balanced,shared_term_power,Shared term-specific power model,2,62.4,5.042802357733717,62.4,0.0,True
+10119,medium,balanced,shared_term_power,Shared term-specific power model,1,170.9,16.680606815064674,57.4,113.5,False
+10120,low,balanced,shared_term_power,Shared term-specific power model,1,77.4,4.24280235773372,77.4,0.0,True
+10121,low,down_peak,shared_term_power,Shared term-specific power model,2,73.9,1.892802357733728,42.15,31.750000000000007,False
+10122,high,up_peak,shared_term_power,Shared term-specific power model,1,43.15,0.1723762134253774,43.15,0.0,True
+10123,medium,up_peak,shared_term_power,Shared term-specific power model,1,43.9,1.0223762134253782,43.9,0.0,True
+10124,low,balanced,shared_term_power,Shared term-specific power model,2,42.65,0.3928023577337319,42.65,0.0,True
+10125,medium,balanced,shared_term_power,Shared term-specific power model,0,57.4,4.7018147009503535,57.4,0.0,True
+10126,medium,balanced,shared_term_power,Shared term-specific power model,1,80.9,4.842802357733718,73.4,7.5,False
+10127,medium,balanced,shared_term_power,Shared term-specific power model,1,54.4,0.7306068150645728,54.4,0.0,True
+10128,high,up_peak,shared_term_power,Shared term-specific power model,1,42.65,4.128458126920115,42.65,0.0,True
+10129,medium,balanced,shared_term_power,Shared term-specific power model,1,77.4,3.1806068150645697,69.65,7.75,False
+10130,medium,down_peak,shared_term_power,Shared term-specific power model,1,49.4,1.4784581269201211,49.4,0.0,True
+10131,high,balanced,shared_term_power,Shared term-specific power model,0,69.15,2.0398156659273865,53.4,15.750000000000007,False
+10132,low,up_peak,shared_term_power,Shared term-specific power model,1,57.9,0.4428023577337318,57.9,0.0,True
+10133,medium,up_peak,shared_term_power,Shared term-specific power model,1,244.9,28.8784581269204,48.65,196.25,False
+10134,low,down_peak,shared_term_power,Shared term-specific power model,2,63.15,3.4428023577337226,63.15,0.0,True
+10135,medium,balanced,shared_term_power,Shared term-specific power model,0,30.4,0.0,30.4,0.0,True
+10136,low,balanced,shared_term_power,Shared term-specific power model,1,165.65,11.98060681506461,44.65,121.0,False
+10137,low,down_peak,shared_term_power,Shared term-specific power model,1,81.65,5.722376213425366,81.65,0.0,True
+10138,medium,balanced,shared_term_power,Shared term-specific power model,2,115.15,0.0,71.65,43.5,False
+10139,medium,balanced,shared_term_power,Shared term-specific power model,1,36.15,1.0806068150645731,36.15,0.0,True
+10140,medium,balanced,shared_term_power,Shared term-specific power model,2,94.9,8.930606815064566,52.4,42.50000000000001,False
+10141,high,down_peak,shared_term_power,Shared term-specific power model,2,216.65,18.922376213425505,132.4,84.25,False
+10142,low,balanced,shared_term_power,Shared term-specific power model,2,41.15,0.0,34.4,6.75,False
+10143,high,balanced,shared_term_power,Shared term-specific power model,2,61.15,4.030606815064567,61.15,0.0,True
+10144,low,down_peak,shared_term_power,Shared term-specific power model,1,134.4,21.18060681506474,49.15,85.25,False
+10145,low,balanced,shared_term_power,Shared term-specific power model,1,131.15,0.0,97.9,33.25,False
+10146,low,up_peak,shared_term_power,Shared term-specific power model,1,30.9,2.092802357733728,29.9,1.0,False
+10147,high,down_peak,shared_term_power,Shared term-specific power model,2,175.15,28.32237621342564,137.15,38.0,False
+10148,medium,balanced,shared_term_power,Shared term-specific power model,1,74.9,0.0,52.4,22.500000000000007,False
+10149,low,down_peak,shared_term_power,Shared term-specific power model,1,45.65,0.3723762134253776,41.65,4.0,False
+10150,medium,balanced,shared_term_power,Shared term-specific power model,0,56.15,3.851814700950356,56.15,0.0,True
+10151,high,up_peak,shared_term_power,Shared term-specific power model,2,72.4,2.2223762134253784,72.4,0.0,True
+10152,low,balanced,shared_term_power,Shared term-specific power model,2,27.15,0.2999999999999999,27.15,0.0,True
+10153,medium,down_peak,shared_term_power,Shared term-specific power model,0,141.9,0.4509319374366546,141.9,0.0,True
+10154,high,balanced,shared_term_power,Shared term-specific power model,2,110.15,12.330606815064614,110.15,0.0,True
+10155,low,balanced,shared_term_power,Shared term-specific power model,2,58.4,4.130606815064566,58.4,0.0,True
+10156,low,balanced,shared_term_power,Shared term-specific power model,2,89.65,8.94280235773372,89.65,0.0,True
+10157,low,balanced,shared_term_power,Shared term-specific power model,1,72.4,3.4428023577337226,67.4,5.0,False
+10158,low,balanced,shared_term_power,Shared term-specific power model,2,47.9,0.0,47.9,0.0,True
+10159,low,balanced,shared_term_power,Shared term-specific power model,1,43.65,2.292802357733726,43.65,0.0,True
+10160,low,balanced,shared_term_power,Shared term-specific power model,2,32.15,1.842802357733728,32.15,0.0,True
+10161,medium,up_peak,shared_term_power,Shared term-specific power model,0,39.9,0.8061324549644064,39.9,0.0,True
+10162,medium,down_peak,shared_term_power,Shared term-specific power model,2,90.15,11.192802357733752,90.15,0.0,True
+10163,medium,balanced,shared_term_power,Shared term-specific power model,0,185.15,14.301814700950432,146.65,38.5,False
+10164,low,balanced,shared_term_power,Shared term-specific power model,2,58.9,0.0,58.9,0.0,True
+10165,high,balanced,shared_term_power,Shared term-specific power model,2,74.65,0.0928023577337323,74.65,0.0,True
+10166,high,balanced,shared_term_power,Shared term-specific power model,1,151.65,0.0,124.4,27.25,False
+10167,low,balanced,shared_term_power,Shared term-specific power model,2,49.9,0.0,39.15,10.75,False
+10168,low,up_peak,shared_term_power,Shared term-specific power model,2,42.15,1.4784581269201211,42.15,0.0,True
+10169,low,up_peak,shared_term_power,Shared term-specific power model,1,29.15,0.0928023577337323,23.9,5.25,False
+10170,high,down_peak,shared_term_power,Shared term-specific power model,1,193.15,19.172376213425515,109.9,83.25,False
+10171,high,up_peak,shared_term_power,Shared term-specific power model,1,39.65,0.9928023577337312,38.4,1.25,False
+10172,medium,balanced,shared_term_power,Shared term-specific power model,0,167.4,9.95181470095037,53.4,114.0,False
+10173,medium,balanced,shared_term_power,Shared term-specific power model,0,99.4,15.039815665927463,93.65,5.75,False
+10174,medium,balanced,shared_term_power,Shared term-specific power model,1,190.4,0.0,61.65,128.75,False
+10175,medium,balanced,shared_term_power,Shared term-specific power model,0,86.4,2.9398156659273837,71.65,14.75,False
+10176,low,balanced,shared_term_power,Shared term-specific power model,0,63.4,5.068561671761149,63.4,0.0,True
+10177,medium,up_peak,shared_term_power,Shared term-specific power model,1,50.9,1.6928023577337288,38.65,12.25,False
+10178,low,down_peak,shared_term_power,Shared term-specific power model,1,126.15,6.1223762134253645,96.4,29.75,False
+10179,low,balanced,shared_term_power,Shared term-specific power model,0,54.9,0.0,28.4,26.5,False
+10180,low,balanced,shared_term_power,Shared term-specific power model,1,39.65,0.0,39.65,0.0,True
+10181,medium,down_peak,shared_term_power,Shared term-specific power model,2,61.65,3.03060681506457,61.65,0.0,True
+10182,low,balanced,shared_term_power,Shared term-specific power model,2,91.15,3.592802357733722,91.15,0.0,True
+10183,low,balanced,shared_term_power,Shared term-specific power model,1,48.4,0.0,25.9,22.5,False
+10184,low,down_peak,shared_term_power,Shared term-specific power model,1,20.4,0.1928023577337321,20.4,0.0,True
+10185,low,balanced,shared_term_power,Shared term-specific power model,1,57.15,1.0223762134253782,57.15,0.0,True
+10186,low,up_peak,shared_term_power,Shared term-specific power model,2,56.9,2.3806068150645725,56.9,0.0,True
+10187,low,balanced,shared_term_power,Shared term-specific power model,2,71.9,5.022376213425368,69.9,2.0,False
+10188,medium,down_peak,shared_term_power,Shared term-specific power model,2,77.15,1.1428023577337307,77.15,0.0,True
+10189,low,balanced,shared_term_power,Shared term-specific power model,0,40.65,1.151814700950362,40.65,0.0,True
+10190,medium,down_peak,shared_term_power,Shared term-specific power model,2,49.65,5.042802357733717,49.65,0.0,True
+10191,low,down_peak,shared_term_power,Shared term-specific power model,1,38.15,0.937647050666114,38.15,0.0,True
+10192,low,up_peak,shared_term_power,Shared term-specific power model,2,59.4,0.3428023577337319,54.9,4.5,False
+10193,low,down_peak,shared_term_power,Shared term-specific power model,1,194.9,29.57845812692041,106.65,88.25,False
+10194,low,up_peak,shared_term_power,Shared term-specific power model,1,41.15,2.622376213425377,38.65,2.5,False
+10195,medium,down_peak,shared_term_power,Shared term-specific power model,2,67.65,2.2223762134253784,67.65,0.0,True
+10196,medium,up_peak,shared_term_power,Shared term-specific power model,1,33.9,0.3723762134253776,33.9,0.0,True
+10197,medium,up_peak,shared_term_power,Shared term-specific power model,0,68.15,2.3396347196821305,68.15,0.0,True
+10198,medium,up_peak,shared_term_power,Shared term-specific power model,2,114.65,11.79280235773376,114.65,0.0,True
+10199,low,up_peak,shared_term_power,Shared term-specific power model,1,40.4,0.3723762134253776,40.4,0.0,True
+10200,high,up_peak,shared_term_power,Shared term-specific power model,1,199.15,27.522376213425638,169.9,29.25,False
+10201,high,up_peak,shared_term_power,Shared term-specific power model,2,26.65,0.8284581269201206,26.65,0.0,True
+10001,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,44.9,0.0,44.9,0.0,True
+10002,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,30.4,1.8806068150645736,30.4,0.0,True
+10003,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,51.15,0.6428023577337316,51.15,0.0,True
+10004,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,35.65,0.4802245113397909,35.65,0.0,True
+10005,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,62.65,1.1806068150645732,41.4,21.25,False
+10006,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,50.65,2.6806068150645714,50.65,0.0,True
+10007,high,down_peak,queue_specific_power,Queue-specific power upper bound,1,200.15,26.13060681506481,146.15,54.0,False
+10008,high,balanced,queue_specific_power,Queue-specific power upper bound,1,156.65,7.430606815064555,130.65,26.0,False
+10009,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,34.4,2.322376213425378,34.4,0.0,True
+10010,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,47.4,1.4223762134253786,47.4,0.0,True
+10011,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,49.9,1.5784581269201212,49.9,0.0,True
+10012,high,balanced,queue_specific_power,Queue-specific power upper bound,1,58.65,1.1806068150645732,58.65,0.0,True
+10013,low,balanced,queue_specific_power,Queue-specific power upper bound,1,40.15,0.7806068150645729,40.15,0.0,True
+10014,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,72.4,0.0685616717611643,72.4,0.0,True
+10015,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,67.4,1.34280235773373,67.4,0.0,True
+10016,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,25.15,0.0,25.15,0.0,True
+10017,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,71.15,2.0428023577337275,71.15,0.0,True
+10018,low,balanced,queue_specific_power,Queue-specific power upper bound,1,52.4,0.6223762134253779,52.4,0.0,True
+10019,high,balanced,queue_specific_power,Queue-specific power upper bound,0,41.65,1.7398156659273865,31.15,10.5,False
+10020,low,balanced,queue_specific_power,Queue-specific power upper bound,0,25.4,0.1398156659273855,25.4,0.0,True
+10021,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,198.4,3.872376213425373,96.15,102.25,False
+10022,low,balanced,queue_specific_power,Queue-specific power upper bound,0,31.9,0.0,31.9,0.0,True
+10023,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,174.9,12.48612334734373,59.65,115.25,False
+10024,low,balanced,queue_specific_power,Queue-specific power upper bound,2,94.4,0.1806068150645727,33.65,60.75000000000001,False
+10025,low,up_peak,queue_specific_power,Queue-specific power upper bound,0,48.4,0.1511363617359611,48.4,0.0,True
+10026,low,balanced,queue_specific_power,Queue-specific power upper bound,2,45.65,0.0,45.65,0.0,True
+10027,high,up_peak,queue_specific_power,Queue-specific power upper bound,2,196.65,26.02845812692036,156.65,40.0,False
+10028,high,up_peak,queue_specific_power,Queue-specific power upper bound,0,240.9,25.751136361736197,125.65,115.25,False
+10029,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,32.15,0.6223762134253779,32.15,0.0,True
+10030,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,47.15,3.08060681506457,47.15,0.0,True
+10031,medium,up_peak,queue_specific_power,Queue-specific power upper bound,1,175.4,25.72237621342561,110.65,64.75,False
+10032,high,up_peak,queue_specific_power,Queue-specific power upper bound,2,39.15,0.5284581269201203,39.15,0.0,True
+10033,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,59.15,1.0223762134253782,59.15,0.0,True
+10034,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,78.65,5.2009319374366445,70.9,7.75,False
+10035,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,39.15,0.922376213425378,39.15,0.0,True
+10036,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,68.4,3.122376213425375,68.4,0.0,True
+10037,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,26.4,1.0223762134253782,26.4,0.0,True
+10038,high,balanced,queue_specific_power,Queue-specific power upper bound,1,50.65,0.2306068150645727,32.4,18.25,False
+10039,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,29.4,1.1806068150645732,29.4,0.0,True
+10040,high,up_peak,queue_specific_power,Queue-specific power upper bound,0,52.9,1.251136361735962,52.9,0.0,True
+10041,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,61.15,1.2928023577337302,53.4,7.75,False
+10042,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,123.15,0.0428023577337323,101.4,21.75,False
+10043,low,balanced,queue_specific_power,Queue-specific power upper bound,1,31.15,0.1928023577337321,31.15,0.0,True
+10044,low,down_peak,queue_specific_power,Queue-specific power upper bound,2,26.9,1.0223762134253782,26.9,0.0,True
+10045,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,183.15,10.180606815064584,116.4,66.75,False
+10046,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,60.65,3.330606815064569,42.4,18.25,False
+10047,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,58.65,2.1306068150645734,58.65,0.0,True
+10048,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,52.4,3.4428023577337226,52.4,0.0,True
+10049,high,balanced,queue_specific_power,Queue-specific power upper bound,1,170.15,0.0,58.15,112.0,False
+10050,medium,up_peak,queue_specific_power,Queue-specific power upper bound,0,95.4,12.85113636173601,85.4,10.0,False
+10051,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,74.9,7.642802357733708,65.15,9.75,False
+10052,low,balanced,queue_specific_power,Queue-specific power upper bound,1,58.15,5.4806068150645615,58.15,0.0,True
+10053,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,24.4,0.0,24.4,0.0,True
+10054,high,down_peak,queue_specific_power,Queue-specific power upper bound,1,227.65,33.992802357733936,196.65,31.0,False
+10055,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,44.9,0.6806068150645728,32.15,12.75,False
+10056,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,80.65,10.686123347343704,48.15,32.50000000000001,False
+10057,medium,up_peak,queue_specific_power,Queue-specific power upper bound,1,71.4,1.0723762134253785,71.4,0.0,True
+10058,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,161.15,11.542802357733756,31.4,129.75,False
+10059,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,72.4,3.2723762134253747,72.4,0.0,True
+10060,high,balanced,queue_specific_power,Queue-specific power upper bound,1,150.65,13.930606815064635,98.4,52.25,False
+10061,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,60.4,0.4723762134253777,60.4,0.0,True
+10062,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,58.9,2.7723762134253764,58.9,0.0,True
+10063,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,164.15,1.1155714198088351,153.65,10.5,False
+10064,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,68.4,1.4223762134253786,68.4,0.0,True
+10065,high,down_peak,queue_specific_power,Queue-specific power upper bound,1,34.15,1.0223762134253782,34.15,0.0,True
+10066,high,balanced,queue_specific_power,Queue-specific power upper bound,1,175.4,25.780606815064804,161.65,13.75,False
+10067,low,up_peak,queue_specific_power,Queue-specific power upper bound,0,85.15,3.8506528234488178,85.15,0.0,True
+10068,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,50.4,0.937647050666114,50.4,0.0,True
+10069,low,balanced,queue_specific_power,Queue-specific power upper bound,2,41.15,3.042802357733724,41.15,0.0,True
+10070,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,188.65,26.892802357733974,126.15,62.5,False
+10071,high,balanced,queue_specific_power,Queue-specific power upper bound,1,43.15,0.3806068150645727,43.15,0.0,True
+10072,high,up_peak,queue_specific_power,Queue-specific power upper bound,2,238.4,26.37845812692036,189.15,49.25,False
+10073,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,56.15,0.8928023577337313,56.15,0.0,True
+10074,low,balanced,queue_specific_power,Queue-specific power upper bound,1,43.65,2.180606815064573,43.65,0.0,True
+10075,low,balanced,queue_specific_power,Queue-specific power upper bound,1,32.65,0.3806068150645727,22.15,10.5,False
+10076,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,130.65,14.63981566592746,130.65,0.0,True
+10077,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,68.9,2.8428023577337247,68.9,0.0,True
+10078,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,44.9,2.530606815064572,33.4,11.5,False
+10079,low,up_peak,queue_specific_power,Queue-specific power upper bound,0,148.4,10.956132454964424,38.65,109.75,False
+10080,high,balanced,queue_specific_power,Queue-specific power upper bound,1,55.4,0.0,55.4,0.0,True
+10081,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,99.4,13.172376213425432,77.4,22.0,False
+10082,low,balanced,queue_specific_power,Queue-specific power upper bound,1,62.65,1.5806068150645736,52.15,10.5,False
+10083,low,down_peak,queue_specific_power,Queue-specific power upper bound,2,47.4,0.1723762134253774,47.4,0.0,True
+10084,high,balanced,queue_specific_power,Queue-specific power upper bound,0,71.9,0.0,71.9,0.0,True
+10085,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,61.9,4.34280235773372,61.9,0.0,True
+10086,low,balanced,queue_specific_power,Queue-specific power upper bound,2,33.15,0.3806068150645727,33.15,0.0,True
+10087,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,115.15,0.0306068150645727,106.65,8.5,False
+10088,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,147.65,0.0,112.9,34.75,False
+10089,medium,down_peak,queue_specific_power,Queue-specific power upper bound,0,56.65,2.907168430172189,56.65,0.0,True
+10090,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,64.65,1.7806068150645735,54.4,10.250000000000007,False
+10091,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,55.9,3.7018147009503566,55.9,0.0,True
+10092,low,balanced,queue_specific_power,Queue-specific power upper bound,1,49.9,1.4928023577337295,49.9,0.0,True
+10093,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,102.15,7.37237621342536,102.15,0.0,True
+10094,high,balanced,queue_specific_power,Queue-specific power upper bound,2,89.65,5.242802357733717,65.65,24.0,False
+10095,low,balanced,queue_specific_power,Queue-specific power upper bound,0,42.4,0.0518147009503616,42.4,0.0,True
+10096,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,29.65,0.3223762134253776,29.65,0.0,True
+10097,low,up_peak,queue_specific_power,Queue-specific power upper bound,0,71.9,7.301814700950344,69.15,2.75,False
+10098,high,balanced,queue_specific_power,Queue-specific power upper bound,2,63.15,2.3928023577337263,63.15,0.0,True
+10099,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,60.15,1.842802357733728,60.15,0.0,True
+10100,high,balanced,queue_specific_power,Queue-specific power upper bound,1,46.9,1.3806068150645734,46.9,0.0,True
+10101,medium,up_peak,queue_specific_power,Queue-specific power upper bound,0,65.15,5.95065282344881,53.4,11.750000000000007,False
+10102,low,balanced,queue_specific_power,Queue-specific power upper bound,1,41.15,3.2428023577337237,41.15,0.0,True
+10103,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,66.9,3.472376213425374,66.9,0.0,True
+10104,high,balanced,queue_specific_power,Queue-specific power upper bound,2,29.9,1.5806068150645736,29.9,0.0,True
+10105,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,67.15,3.5223762134253738,67.15,0.0,True
+10106,high,down_peak,queue_specific_power,Queue-specific power upper bound,2,59.65,1.2928023577337302,59.65,0.0,True
+10107,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,83.4,0.1185616717611643,83.4,0.0,True
+10108,low,balanced,queue_specific_power,Queue-specific power upper bound,0,39.9,0.6898156659273855,39.9,0.0,True
+10109,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,25.4,0.0518147009503616,25.4,0.0,True
+10110,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,66.15,3.5876470506661047,66.15,0.0,True
+10111,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,34.15,0.3806068150645727,34.15,0.0,True
+10112,medium,down_peak,queue_specific_power,Queue-specific power upper bound,0,49.4,0.7009319374366549,49.4,0.0,True
+10113,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,49.4,0.0,49.4,0.0,True
+10114,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,38.15,1.1806068150645732,32.9,5.25,False
+10115,medium,up_peak,queue_specific_power,Queue-specific power upper bound,1,50.65,2.1723762134253786,50.65,0.0,True
+10116,high,down_peak,queue_specific_power,Queue-specific power upper bound,2,46.65,3.0784581269201183,46.65,0.0,True
+10117,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,60.65,1.6806068150645737,60.65,0.0,True
+10118,low,balanced,queue_specific_power,Queue-specific power upper bound,2,62.4,5.042802357733717,62.4,0.0,True
+10119,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,170.9,16.680606815064674,57.4,113.5,False
+10120,low,balanced,queue_specific_power,Queue-specific power upper bound,1,77.4,4.24280235773372,77.4,0.0,True
+10121,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,42.15,1.2009319374366554,42.15,0.0,True
+10122,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,43.15,0.1723762134253774,43.15,0.0,True
+10123,medium,up_peak,queue_specific_power,Queue-specific power upper bound,1,43.9,1.0223762134253782,43.9,0.0,True
+10124,low,balanced,queue_specific_power,Queue-specific power upper bound,2,42.65,0.3928023577337319,42.65,0.0,True
+10125,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,57.4,4.7018147009503535,57.4,0.0,True
+10126,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,80.9,4.842802357733718,73.4,7.5,False
+10127,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,54.4,0.7306068150645728,54.4,0.0,True
+10128,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,42.65,4.128458126920115,42.65,0.0,True
+10129,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,69.65,1.8185616717611603,69.65,0.0,True
+10130,medium,down_peak,queue_specific_power,Queue-specific power upper bound,1,49.4,1.4784581269201211,49.4,0.0,True
+10131,high,balanced,queue_specific_power,Queue-specific power upper bound,0,69.15,2.0398156659273865,53.4,15.750000000000007,False
+10132,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,57.9,0.4428023577337318,57.9,0.0,True
+10133,medium,up_peak,queue_specific_power,Queue-specific power upper bound,0,48.65,2.145461833658384,48.65,0.0,True
+10134,low,down_peak,queue_specific_power,Queue-specific power upper bound,2,63.15,3.4428023577337226,63.15,0.0,True
+10135,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,30.4,0.0,30.4,0.0,True
+10136,low,balanced,queue_specific_power,Queue-specific power upper bound,1,165.65,11.98060681506461,44.65,121.0,False
+10137,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,81.65,5.722376213425366,81.65,0.0,True
+10138,medium,balanced,queue_specific_power,Queue-specific power upper bound,2,115.15,0.0,71.65,43.5,False
+10139,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,36.15,1.0806068150645731,36.15,0.0,True
+10140,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,52.4,1.2185616717611625,52.4,0.0,True
+10141,high,down_peak,queue_specific_power,Queue-specific power upper bound,2,216.65,18.922376213425505,132.4,84.25,False
+10142,low,balanced,queue_specific_power,Queue-specific power upper bound,2,41.15,0.0,34.4,6.75,False
+10143,high,balanced,queue_specific_power,Queue-specific power upper bound,2,61.15,4.030606815064567,61.15,0.0,True
+10144,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,134.4,21.18060681506474,49.15,85.25,False
+10145,low,balanced,queue_specific_power,Queue-specific power upper bound,1,131.15,0.0,97.9,33.25,False
+10146,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,30.9,2.092802357733728,29.9,1.0,False
+10147,high,down_peak,queue_specific_power,Queue-specific power upper bound,2,175.15,28.32237621342564,137.15,38.0,False
+10148,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,74.9,0.0,52.4,22.500000000000007,False
+10149,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,45.65,0.3723762134253776,41.65,4.0,False
+10150,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,56.15,3.851814700950356,56.15,0.0,True
+10151,high,up_peak,queue_specific_power,Queue-specific power upper bound,2,72.4,2.2223762134253784,72.4,0.0,True
+10152,low,balanced,queue_specific_power,Queue-specific power upper bound,2,27.15,0.2999999999999999,27.15,0.0,True
+10153,medium,down_peak,queue_specific_power,Queue-specific power upper bound,0,141.9,0.4509319374366546,141.9,0.0,True
+10154,high,balanced,queue_specific_power,Queue-specific power upper bound,2,110.15,12.330606815064614,110.15,0.0,True
+10155,low,balanced,queue_specific_power,Queue-specific power upper bound,2,58.4,4.130606815064566,58.4,0.0,True
+10156,low,balanced,queue_specific_power,Queue-specific power upper bound,2,89.65,8.94280235773372,89.65,0.0,True
+10157,low,balanced,queue_specific_power,Queue-specific power upper bound,0,67.4,0.1185616717611643,67.4,0.0,True
+10158,low,balanced,queue_specific_power,Queue-specific power upper bound,2,47.9,0.0,47.9,0.0,True
+10159,low,balanced,queue_specific_power,Queue-specific power upper bound,1,43.65,2.292802357733726,43.65,0.0,True
+10160,low,balanced,queue_specific_power,Queue-specific power upper bound,2,32.15,1.842802357733728,32.15,0.0,True
+10161,medium,up_peak,queue_specific_power,Queue-specific power upper bound,0,39.9,0.8061324549644064,39.9,0.0,True
+10162,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,90.15,11.192802357733752,90.15,0.0,True
+10163,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,185.15,14.301814700950432,146.65,38.5,False
+10164,low,balanced,queue_specific_power,Queue-specific power upper bound,2,58.9,0.0,58.9,0.0,True
+10165,high,balanced,queue_specific_power,Queue-specific power upper bound,2,74.65,0.0928023577337323,74.65,0.0,True
+10166,high,balanced,queue_specific_power,Queue-specific power upper bound,1,151.65,0.0,124.4,27.25,False
+10167,low,balanced,queue_specific_power,Queue-specific power upper bound,2,49.9,0.0,39.15,10.75,False
+10168,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,42.15,1.4784581269201211,42.15,0.0,True
+10169,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,29.15,0.0928023577337323,23.9,5.25,False
+10170,high,down_peak,queue_specific_power,Queue-specific power upper bound,1,193.15,19.172376213425515,109.9,83.25,False
+10171,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,39.65,0.9928023577337312,38.4,1.25,False
+10172,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,167.4,9.95181470095037,53.4,114.0,False
+10173,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,99.4,15.039815665927463,93.65,5.75,False
+10174,medium,balanced,queue_specific_power,Queue-specific power upper bound,1,190.4,0.0,61.65,128.75,False
+10175,medium,balanced,queue_specific_power,Queue-specific power upper bound,0,86.4,2.9398156659273837,71.65,14.75,False
+10176,low,balanced,queue_specific_power,Queue-specific power upper bound,0,63.4,5.068561671761149,63.4,0.0,True
+10177,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,38.65,1.0223762134253782,38.65,0.0,True
+10178,low,down_peak,queue_specific_power,Queue-specific power upper bound,0,96.4,0.9061324549644064,96.4,0.0,True
+10179,low,balanced,queue_specific_power,Queue-specific power upper bound,0,54.9,0.0,28.4,26.5,False
+10180,low,balanced,queue_specific_power,Queue-specific power upper bound,1,39.65,0.0,39.65,0.0,True
+10181,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,61.65,3.03060681506457,61.65,0.0,True
+10182,low,balanced,queue_specific_power,Queue-specific power upper bound,2,91.15,3.592802357733722,91.15,0.0,True
+10183,low,balanced,queue_specific_power,Queue-specific power upper bound,2,27.4,0.7806068150645729,25.9,1.5,False
+10184,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,20.4,0.1928023577337321,20.4,0.0,True
+10185,low,balanced,queue_specific_power,Queue-specific power upper bound,1,57.15,1.0223762134253782,57.15,0.0,True
+10186,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,56.9,2.3806068150645725,56.9,0.0,True
+10187,low,balanced,queue_specific_power,Queue-specific power upper bound,2,71.9,5.022376213425368,69.9,2.0,False
+10188,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,77.15,1.1428023577337307,77.15,0.0,True
+10189,low,balanced,queue_specific_power,Queue-specific power upper bound,0,40.65,1.151814700950362,40.65,0.0,True
+10190,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,49.65,5.042802357733717,49.65,0.0,True
+10191,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,38.15,0.937647050666114,38.15,0.0,True
+10192,low,up_peak,queue_specific_power,Queue-specific power upper bound,2,59.4,0.3428023577337319,54.9,4.5,False
+10193,low,down_peak,queue_specific_power,Queue-specific power upper bound,1,194.9,29.57845812692041,106.65,88.25,False
+10194,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,41.15,2.622376213425377,38.65,2.5,False
+10195,medium,down_peak,queue_specific_power,Queue-specific power upper bound,2,67.65,2.2223762134253784,67.65,0.0,True
+10196,medium,up_peak,queue_specific_power,Queue-specific power upper bound,1,33.9,0.3723762134253776,33.9,0.0,True
+10197,medium,up_peak,queue_specific_power,Queue-specific power upper bound,0,68.15,2.3396347196821305,68.15,0.0,True
+10198,medium,up_peak,queue_specific_power,Queue-specific power upper bound,2,114.65,11.79280235773376,114.65,0.0,True
+10199,low,up_peak,queue_specific_power,Queue-specific power upper bound,1,40.4,0.3723762134253776,40.4,0.0,True
+10200,high,up_peak,queue_specific_power,Queue-specific power upper bound,1,199.15,27.522376213425638,169.9,29.25,False
+10201,high,up_peak,queue_specific_power,Queue-specific power upper bound,2,26.65,0.8284581269201206,26.65,0.0,True

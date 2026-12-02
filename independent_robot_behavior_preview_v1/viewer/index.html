@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>轿厢站位行为预览</title><style>
+body{font:16px/1.7 system-ui,sans-serif;margin:32px auto;max-width:1260px;color:#233641;background:#f4f6f8;padding:0 20px}
+h1{font-size:27px}h2{font-size:21px}h3{font-size:17px}.clips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+video{width:100%;background:white;border-radius:8px}section{background:white;padding:16px 24px;border-radius:12px;margin:24px 0}
+a{color:#377d85}.note{border-left:4px solid #d7ad79;padding:10px 20px;background:#fffaf2}img{max-width:100%}
+@media(max-width:850px){.clips{grid-template-columns:1fr}}
+</style><h1>轿厢站位行为预览</h1>
+<p>门位于1、2之间正中，按钮位于门右侧。1、2靠门，3、4在后排。四个编号表示大尺寸机器人的候选停驻区域；乘客使用独立位置，不按机器人四宫格计数。</p>
+<p class="note">这是依据布局描述制作的仿真预览，不是现场复现、正式问卷素材或新实验结果。轿厢2.4×2.4 m、机器人0.9×0.9 m、门净宽1.10 m均为假设，须按实测尺寸校准。</p>
+<p>每个场景的三个版本共享人员位置、机器人速度（0.9 m/s）、静态避障规划器、镜头与12秒时长；策略名称不显示在视频中。保留不同策略做出相同选择的版本，不筛选“更有优势”的镜头。版本字母逐场景轮换，不代表固定策略。</p>
+<p>前2秒为单次观测，随后执行已冻结策略。乘客保持静止，门保持开启，不模拟未来人流或乘客让行。机器人以不旋转的矩形轮廓进行静态碰撞检查；这不是动态导航安全性验证，也没有模拟机械臂按键。</p>
+<p><strong>四宫格的验证边界：</strong>现有第三项对2×2四个候选都为0.5，不能用这些视频证明第三项有效。正式研究前还需确定问题、播放顺序、独立参与者与伦理流程。本预览不提供人类偏好评分。</p>
+<section><h2>C01 靠门左侧有一位乘客</h2><div class="clips"><div><h3>版本 A</h3><video controls preload="metadata" poster="posters/C01_A.jpg" src="clips/C01_A.mp4"></video><a href="clips/C01_A.mp4">打开视频</a></div><div><h3>版本 B</h3><video controls preload="metadata" poster="posters/C01_B.jpg" src="clips/C01_B.mp4"></video><a href="clips/C01_B.mp4">打开视频</a></div><div><h3>版本 C</h3><video controls preload="metadata" poster="posters/C01_C.jpg" src="clips/C01_C.mp4"></video><a href="clips/C01_C.mp4">打开视频</a></div></div></section>
+<section><h2>C02 靠门右侧有一位乘客</h2><div class="clips"><div><h3>版本 A</h3><video controls preload="metadata" poster="posters/C02_A.jpg" src="clips/C02_A.mp4"></video><a href="clips/C02_A.mp4">打开视频</a></div><div><h3>版本 B</h3><video controls preload="metadata" poster="posters/C02_B.jpg" src="clips/C02_B.mp4"></video><a href="clips/C02_B.mp4">打开视频</a></div><div><h3>版本 C</h3><video controls preload="metadata" poster="posters/C02_C.jpg" src="clips/C02_C.mp4"></video><a href="clips/C02_C.mp4">打开视频</a></div></div></section>
+<section><h2>C03 靠门右侧和后排左侧各有一位乘客</h2><div class="clips"><div><h3>版本 A</h3><video controls preload="metadata" poster="posters/C03_A.jpg" src="clips/C03_A.mp4"></video><a href="clips/C03_A.mp4">打开视频</a></div><div><h3>版本 B</h3><video controls preload="metadata" poster="posters/C03_B.jpg" src="clips/C03_B.mp4"></video><a href="clips/C03_B.mp4">打开视频</a></div><div><h3>版本 C</h3><video controls preload="metadata" poster="posters/C03_C.jpg" src="clips/C03_C.mp4"></video><a href="clips/C03_C.mp4">打开视频</a></div></div></section></html>

@@ -1,0 +1,37 @@
+{
+  "scenario_id": 100010,
+  "scenario_hash": "b8e48517ed091250",
+  "strategy": "ours_without_move",
+  "strategy_label": "Ablation: without movement term",
+  "floor_levels": [
+    -1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot boards plus 5.0 seconds",
+  "robot_post_board_delay": 5.0,
+  "simulation_end_time": 67.75,
+  "robots": [
+    {
+      "robot_id": "C00010_R01",
+      "release_time": 0.0,
+      "destination": 2,
+      "chosen_elevator": 0,
+      "board_time": 50.15,
+      "exit_time": 67.65,
+      "station_position": 2
+    }
+  ],
+  "video": "scenario_100010_ours_without_move.mp4",
+  "snapshot": "scenario_100010_ours_without_move_snapshot.png"
+}

@@ -1,0 +1,46 @@
+{
+  "scenario_id": 184,
+  "scenario_hash": "8a15f75d7adaf991",
+  "strategy": "ours_three_term",
+  "strategy_label": "Ours: unified three-term model",
+  "floor_levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "robot_release_rule": "first robot at t=0; each later robot arrives after the previous robot reaches its destination floor",
+  "robot_post_destination_delay": 0.0,
+  "simulation_end_time": 38.75,
+  "robots": [
+    {
+      "robot_id": "S0184_R01",
+      "release_time": 0.0,
+      "destination": 8,
+      "chosen_elevator": 1,
+      "board_time": 11.15,
+      "exit_time": 38.65,
+      "station_position": 1
+    }
+  ],
+  "video": "scenario_0184_ours_three_term.mp4",
+  "snapshot": "scenario_0184_ours_three_term_snapshot.png",
+  "case_slug": "shortest_queue_conflict",
+  "case_title": "Low load: shortest-queue conflict",
+  "selection_reason": "The selected queue contains one more visible person, but reaches the destination much earlier than either tied shortest queue.",
+  "scenario_content_hash": "b3e4afced98b6420",
+  "qualitative_display_weights": [
+    0.15,
+    0.4,
+    0.45
+  ],
+  "aggregate_metrics_recomputed_from_video": false
+}
